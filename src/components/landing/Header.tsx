@@ -65,8 +65,8 @@ const Header = () => {
             </Button>
           </div>
 
-          {/* Mobile Controls: Language Toggle + Menu Button */}
-          <div className="md:hidden flex items-center gap-2">
+          {/* Mobile Controls: Language Toggle + Get Started + Menu Button */}
+          <div className="md:hidden flex items-center gap-3">
             <div className="flex items-center border border-border rounded-md overflow-hidden divide-x divide-border">
               <button
                 onClick={() => setLanguage("el")}
@@ -89,6 +89,9 @@ const Header = () => {
                 EN
               </button>
             </div>
+            <Button asChild size="sm" className="shrink-0">
+              <a href={appUrl()} target="_blank" rel="noopener noreferrer">{t.nav.getStarted}</a>
+            </Button>
             <button
               className="p-2"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
@@ -113,9 +116,6 @@ const Header = () => {
                   {link.label}
                 </a>
               ))}
-              <Button asChild className="w-full">
-                <a href={appUrl()} target="_blank" rel="noopener noreferrer">{t.nav.getStarted}</a>
-              </Button>
             </nav>
           </div>
         )}
