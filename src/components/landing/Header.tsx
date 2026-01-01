@@ -41,20 +41,20 @@ const Header = () => {
             <div className="flex items-center border border-border rounded-md overflow-hidden">
               <button
                 onClick={() => setLanguage("el")}
-                className={`px-3 py-1.5 text-sm font-medium transition-colors ${
+                className={`px-3 py-2 text-sm font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-primary ${
                   language === "el"
                     ? "bg-primary text-primary-foreground"
-                    : "bg-background text-muted-foreground hover:text-foreground"
+                    : "bg-background text-muted-foreground hover:text-foreground hover:bg-muted"
                 }`}
               >
                 ΕΛ
               </button>
               <button
                 onClick={() => setLanguage("en")}
-                className={`px-3 py-1.5 text-sm font-medium transition-colors ${
+                className={`px-3 py-2 text-sm font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-primary ${
                   language === "en"
                     ? "bg-primary text-primary-foreground"
-                    : "bg-background text-muted-foreground hover:text-foreground"
+                    : "bg-background text-muted-foreground hover:text-foreground hover:bg-muted"
                 }`}
               >
                 EN
@@ -92,20 +92,20 @@ const Header = () => {
               <div className="flex items-center space-x-2 py-2">
                 <button
                   onClick={() => setLanguage("el")}
-                  className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${
+                  className={`px-3 py-2 text-sm font-semibold rounded-md transition-colors focus:outline-none focus:ring-2 focus:ring-primary ${
                     language === "el"
                       ? "bg-primary text-primary-foreground"
-                      : "bg-muted text-muted-foreground"
+                      : "bg-muted text-muted-foreground hover:bg-muted/70"
                   }`}
                 >
                   ΕΛ
                 </button>
                 <button
                   onClick={() => setLanguage("en")}
-                  className={`px-3 py-1.5 text-sm font-medium rounded-md transition-colors ${
+                  className={`px-3 py-2 text-sm font-semibold rounded-md transition-colors focus:outline-none focus:ring-2 focus:ring-primary ${
                     language === "en"
                       ? "bg-primary text-primary-foreground"
-                      : "bg-muted text-muted-foreground"
+                      : "bg-muted text-muted-foreground hover:bg-muted/70"
                   }`}
                 >
                   EN

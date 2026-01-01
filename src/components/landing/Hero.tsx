@@ -7,7 +7,7 @@ const Hero = () => {
   const { t } = useLanguage();
 
   return (
-    <section className="pt-24 pb-16 md:pt-32 md:pb-24">
+    <section className="pt-28 pb-20 sm:pt-32 sm:pb-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left Content */}
@@ -20,7 +20,7 @@ const Hero = () => {
               {t.hero.subtitle}
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button size="lg" asChild className="group">
+              <Button size="lg" asChild className="group shadow-lg shadow-primary/20">
                 <a href={appUrl()} target="_blank" rel="noopener noreferrer">
                   {t.hero.cta}
                   <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
@@ -54,7 +54,7 @@ const Hero = () => {
                   </div>
                 </div>
                 {/* App Content */}
-                <div className="p-6 bg-background">
+                <div className="p-6 sm:p-8 bg-background">
                   <div className="space-y-4">
                     <div className="bg-muted rounded-lg p-4">
                       <p className="text-sm font-medium text-foreground mb-2">
