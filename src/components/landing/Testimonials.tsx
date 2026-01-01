@@ -1,5 +1,6 @@
 import { Star } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
+import { Avatar, AvatarImage, AvatarFallback } from "@/components/ui/avatar";
 
 const Testimonials = () => {
   const { t } = useLanguage();
@@ -34,11 +35,17 @@ const Testimonials = () => {
                 "{testimonial.quote}"
               </blockquote>
               <div className="flex items-center">
-                <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center mr-3">
-                  <span className="text-primary font-semibold">
-                    {testimonial.author[0]}
-                  </span>
-                </div>
+                <Avatar className="w-10 h-10 mr-3">
+                  <AvatarImage
+                    src={[
+                      "https://randomuser.me/api/portraits/men/32.jpg",
+                      "https://randomuser.me/api/portraits/women/45.jpg",
+                      "https://randomuser.me/api/portraits/men/11.jpg",
+                    ][index % 3]}
+                    alt={`${testimonial.author} avatar`}
+                  />
+                  <AvatarFallback>{testimonial.author[0]}</AvatarFallback>
+                </Avatar>
                 <div>
                   <p className="font-semibold text-foreground">
                     {testimonial.author}

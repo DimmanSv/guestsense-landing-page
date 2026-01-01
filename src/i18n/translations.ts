@@ -111,7 +111,7 @@ export const translations = {
         },
         {
           question: "Is my data secure?",
-          answer: "Yes. We take data security seriously. Guest reviews you paste are processed securely and are not stored permanently or shared with third parties.",
+          answer: "Guest reviews are processed securely and are never stored unless the user interacts with them. If the user clicks 'Like' or flags a review as unfair, we store that review in the database to support moderation and analytics. Data is never shared with third parties.",
         },
       ],
     },
