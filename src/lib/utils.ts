@@ -8,5 +8,7 @@ export function cn(...inputs: ClassValue[]) {
 // Returns the correct app URL depending on environment
 export function appUrl(): string {
   const envUrl = (import.meta.env?.VITE_APP_URL as string | undefined)?.trim();
-  return envUrl || "http://localhost:8081/";
+  if (!envUrl) return "http://localhost:8081/";
+  const hasProtocol = /^https?:\/\//i.test(envUrl);
+  return hasProtocol ? envUrl : `https://${envUrl.replace(/^\/+/, "")}`;
 }
