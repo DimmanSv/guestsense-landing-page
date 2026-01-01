@@ -21,7 +21,7 @@ const Hero = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button size="lg" asChild className="group">
-                <a href={appUrl()}>
+                <a href={appUrl()} target="_blank" rel="noopener noreferrer">
                   {t.hero.cta}
                   <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
                 </a>

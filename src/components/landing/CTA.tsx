@@ -22,7 +22,7 @@ const CTA = () => {
             asChild
             className="group bg-white text-primary hover:bg-white/90"
           >
-            <a href={appUrl()}>
+            <a href={appUrl()} target="_blank" rel="noopener noreferrer">
               {t.cta.button}
               <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
             </a>

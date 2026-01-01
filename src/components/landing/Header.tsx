@@ -61,7 +61,7 @@ const Header = () => {
               </button>
             </div>
             <Button asChild>
-              <a href={appUrl()}>{t.nav.getStarted}</a>
+              <a href={appUrl()} target="_blank" rel="noopener noreferrer">{t.nav.getStarted}</a>
             </Button>
           </div>
 
@@ -112,7 +112,7 @@ const Header = () => {
                 </button>
               </div>
               <Button asChild className="w-full">
-                <a href={appUrl()}>{t.nav.getStarted}</a>
+                <a href={appUrl()} target="_blank" rel="noopener noreferrer">{t.nav.getStarted}</a>
               </Button>
             </nav>
           </div>
