@@ -13,7 +13,8 @@ export const translations = {
     hero: {
       title: "Respond to Guest Reviews with",
       titleHighlight: "Confidence",
-      subtitle: "AI-powered replies that protect your reputation, save time, and keep your responses calm, professional, and legally safe.",
+      subtitle: "Smart, professional, and fair responses powered by artificial intelligence that protect your reputation, save you time, and help you handle even the most difficult or unfair reviews — without stress and without a defensive tone.",
+      supporting: "GuestSense understands local context, detects unfairness, maintains a consistent tone, and replies in the guest's language to strengthen your reputation.",
       cta: "Try it now",
       secondaryCta: "See How It Works",
       trusted: "Free during early access",
@@ -166,8 +167,9 @@ export const translations = {
     // Hero
     hero: {
       title: "Απαντήστε σε Κριτικές Επισκεπτών με",
-      titleHighlight: "Αυτοπεποίθηση",
-      subtitle: "Απαντήσεις με τεχνητή νοημοσύνη που προστατεύουν τη φήμη σας, εξοικονομούν χρόνο και διατηρούν τις απαντήσεις σας ήρεμες και επαγγελματικές.",
+      titleHighlight: "Σιγουριά",
+      subtitle: "Έξυπνες, επαγγελματικές και δίκαιες απαντήσεις με τεχνητή νοημοσύνη που προστατεύουν τη φήμη σας, εξοικονομούν χρόνο και σας βοηθούν να διαχειριστείτε ακόμη και τις πιο δύσκολες ή άδικες κριτικές — χωρίς άγχος και χωρίς αμυντικό τόνο.",
+      supporting: "Το GuestSense καταλαβαίνει τοπικό context, εντοπίζει αδικίες, διατηρεί σταθερό ύφος και απαντά με φυσικότητα στη γλώσσα του επισκέπτη.",
       cta: "Δοκιμάστε το τώρα",
       secondaryCta: "Δείτε Πώς Λειτουργεί",
       trusted: "Δωρεάν κατά την πρώιμη πρόσβαση",

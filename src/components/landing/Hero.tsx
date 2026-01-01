@@ -19,6 +19,11 @@ const Hero = () => {
             <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-xl">
               {t.hero.subtitle}
             </p>
+            {t.hero.supporting && (
+              <p className="text-base md:text-lg text-muted-foreground mb-8 max-w-2xl">
+                {t.hero.supporting}
+              </p>
+            )}
             <div className="flex flex-col sm:flex-row gap-4">
               <Button size="lg" asChild className="group shadow-lg shadow-primary/20">
                 <a href={appUrl()} target="_blank" rel="noopener noreferrer">
