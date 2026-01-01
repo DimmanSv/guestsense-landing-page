@@ -11,8 +11,8 @@ export const translations = {
     },
     // Hero
     hero: {
-      title: "Respond to Guest Reviews with",
-      titleHighlight: "Confidence",
+      title: "Struggling with your Airbnb reviews?",
+      titleHighlight: "Get the perfect reply instantly",
       subtitle: "Smart, professional, and fair responses powered by artificial intelligence that protect your reputation, save you time, and help you handle even the most difficult or unfair reviews — without stress and without a defensive tone.",
       supporting: "GuestSense understands local context, detects unfairness, maintains a consistent tone, and replies in the guest's language to strengthen your reputation.",
       cta: "Try it now",
@@ -166,8 +166,8 @@ export const translations = {
     },
     // Hero
     hero: {
-      title: "Απαντήστε σε Κριτικές Επισκεπτών με",
-      titleHighlight: "Σιγουριά",
+      title: "Αγώνεστε με τις κριτικές στο Airbnb;",
+      titleHighlight: "Πάρτε την τέλεια απάντηση τώρα",
       subtitle: "Έξυπνες, επαγγελματικές και δίκαιες απαντήσεις με τεχνητή νοημοσύνη που προστατεύουν τη φήμη σας, εξοικονομούν χρόνο και σας βοηθούν να διαχειριστείτε ακόμη και τις πιο δύσκολες ή άδικες κριτικές — χωρίς άγχος και χωρίς αμυντικό τόνο.",
       supporting: "Το GuestSense καταλαβαίνει τοπικό context, εντοπίζει αδικίες, διατηρεί σταθερό ύφος και απαντά με φυσικότητα στη γλώσσα του επισκέπτη.",
       cta: "Δοκιμάστε το τώρα",
