@@ -1,4 +1,5 @@
 import { useLanguage } from "@/i18n/LanguageContext";
+import { Link } from "react-router-dom";
 
 const Footer = () => {
   const { t } = useLanguage();
@@ -43,27 +44,27 @@ const Footer = () => {
             <h4 className="font-semibold mb-4">{t.footer.legal}</h4>
             <ul className="space-y-2">
               <li>
-                <a
-                  href="/privacy"
+                <Link
+                  to="/privacy-policy"
                   className="text-background/70 hover:text-background transition-colors"
                 >
                   {t.footer.privacy}
-                </a>
+                </Link>
               </li>
               <li>
-                <a
-                  href="/terms"
+                <Link
+                  to="/terms-of-service"
                   className="text-background/70 hover:text-background transition-colors"
                 >
                   {t.footer.terms}
-                </a>
+                </Link>
               </li>
               <li>
                 <a
-                  href="mailto:support@guestsense.net"
+                  href="mailto:info@guestsense.net"
                   className="text-background/70 hover:text-background transition-colors"
                 >
-                  support@guestsense.net
+                  info@guestsense.net
                 </a>
               </li>
             </ul>
