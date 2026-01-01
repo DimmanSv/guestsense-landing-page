@@ -39,7 +39,7 @@ const Hero = () => {
           <div className="animate-fade-in-up animation-delay-200">
             <div className="relative">
               {/* Browser Mockup */}
-              <div className="bg-card rounded-xl shadow-2xl border border-border overflow-hidden">
+              <div className="bg-card rounded-xl shadow-2xl border border-border overflow-hidden w-full sm:max-w-xl mx-auto lg:mx-0">
                 {/* Browser Header */}
                 <div className="bg-muted px-4 py-3 flex items-center space-x-2 border-b border-border">
                   <div className="flex space-x-2">
@@ -60,7 +60,7 @@ const Hero = () => {
                       <p className="text-sm font-medium text-foreground mb-2">
                         {t.hero.guestReview}
                       </p>
-                      <p className="text-sm text-muted-foreground">
+                      <p className="text-sm text-muted-foreground text-justify">
                         {t.hero.guestReviewText}
                       </p>
                     </div>
@@ -68,7 +68,7 @@ const Hero = () => {
                       <p className="text-sm font-medium text-foreground mb-2">
                         {t.hero.aiReply}
                       </p>
-                      <p className="text-sm text-muted-foreground">
+                      <p className="text-sm text-muted-foreground text-justify">
                         {t.hero.aiReplyText}
                       </p>
                     </div>
