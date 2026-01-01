@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
+import { appUrl } from "@/lib/utils";
 
 const Hero = () => {
   const { t } = useLanguage();
@@ -20,7 +21,7 @@ const Hero = () => {
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button size="lg" asChild className="group">
-                <a href="https://app.guestsense.net">
+                <a href={appUrl()}>
                   {t.hero.cta}
                   <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
                 </a>

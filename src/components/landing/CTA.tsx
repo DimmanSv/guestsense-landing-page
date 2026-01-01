@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
+import { appUrl } from "@/lib/utils";
 
 const CTA = () => {
   const { t } = useLanguage();
@@ -21,7 +22,7 @@ const CTA = () => {
             asChild
             className="group bg-white text-primary hover:bg-white/90"
           >
-            <a href="https://app.guestsense.net">
+            <a href={appUrl()}>
               {t.cta.button}
               <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
             </a>
