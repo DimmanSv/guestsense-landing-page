@@ -111,7 +111,7 @@ export const translations = {
         },
         {
           question: "Is my data secure?",
-          answer: "Guest reviews are processed securely and are never stored unless the user interacts with them. If the user clicks 'Like' or flags a review as unfair, we store that review in the database to support moderation and analytics. Data is never shared with third parties.",
+          answer: "Guest reviews are processed securely and are never stored unless the user interacts with them. If the user clicks 'Like' or flags a review as unfair, we store that review in the database to support quality, accuracy and analytics. Data is never shared with third parties.",
         },
       ],
     },
