@@ -1,0 +1,264 @@
+export type Language = "en" | "el";
+
+export const translations = {
+  en: {
+    // Header
+    nav: {
+      features: "Features",
+      howItWorks: "How It Works",
+      faq: "FAQ",
+      getStarted: "Get Started",
+    },
+    // Hero
+    hero: {
+      title: "Respond to Guest Reviews with",
+      titleHighlight: "Confidence",
+      subtitle: "AI-powered replies that protect your reputation, save time, and keep your responses calm, professional, and legally safe.",
+      cta: "Start Writing Better Replies",
+      secondaryCta: "See How It Works",
+      trusted: "Free during early access",
+      guestReview: "Guest Review:",
+      guestReviewText: '"The place was okay but check-in was confusing and we waited 30 minutes..."',
+      aiReply: "AI-Generated Reply:",
+      aiReplyText: '"Thank you for your feedback. We sincerely apologize for the inconvenience during check-in. We\'ve updated our arrival instructions to ensure a smoother experience for future guests..."',
+      copyReply: "Copy Reply",
+      regenerate: "Regenerate",
+    },
+    // Features
+    features: {
+      title: "Everything You Need to Respond with Confidence",
+      subtitle: "GuestSense handles the hard part so you can focus on what matters most—being a great host.",
+      items: [
+        {
+          title: "Reputation Protection",
+          description: "Every reply is crafted to protect your host rating and avoid escalation. No defensive language, no risky phrases.",
+        },
+        {
+          title: "Save Hours Weekly",
+          description: "Generate professional responses in seconds instead of spending 20+ minutes crafting the perfect reply.",
+        },
+        {
+          title: "Safe, Professional Tone",
+          description: "Emotionally neutral, legally safe responses that acknowledge concerns without admitting fault.",
+        },
+        {
+          title: "AI-Powered Intelligence",
+          description: "Trained on thousands of successful host responses to understand what works and what doesn't.",
+        },
+      ],
+    },
+    // How It Works
+    howItWorks: {
+      title: "How It Works",
+      subtitle: "Three simple steps to craft the perfect response to any guest review.",
+      steps: [
+        {
+          title: "Paste the Review",
+          description: "Copy the guest review from Airbnb and paste it into GuestSense. That's all we need to get started.",
+        },
+        {
+          title: "AI Generates Your Reply",
+          description: "Our AI analyzes the review and creates a calm, professional response that protects your reputation.",
+        },
+        {
+          title: "Review & Post",
+          description: "Copy your generated reply, make any personal tweaks, and post it to Airbnb. Done in under a minute.",
+        },
+      ],
+    },
+    // Testimonials
+    testimonials: {
+      title: "Trusted by Hosts",
+      subtitle: "See what other hosts are saying about GuestSense.",
+      items: [
+        {
+          quote: "It helped me respond more calmly to a difficult comment.",
+          author: "Nikos K.",
+          location: "Athens",
+        },
+        {
+          quote: "Simple and quick. It saves me time on every response.",
+          author: "Maria P.",
+          location: "Thessaloniki",
+        },
+        {
+          quote: "I found the suggestions helpful for keeping a professional tone.",
+          author: "Giorgos D.",
+          location: "Heraklion",
+        },
+      ],
+    },
+    // FAQ
+    faq: {
+      title: "Frequently Asked Questions",
+      subtitle: "Everything you need to know about GuestSense.",
+      items: [
+        {
+          question: "How does GuestSense generate replies?",
+          answer: "GuestSense uses advanced AI trained specifically on hospitality communication. It analyzes the guest's review, identifies key concerns, and generates a response that's professional, empathetic, and reputation-safe.",
+        },
+        {
+          question: "Are the AI-generated replies safe to post?",
+          answer: "Yes. Our AI is specifically designed to avoid language that could be seen as defensive, admitting fault, or legally risky. Every reply is crafted to acknowledge guest concerns professionally while protecting your position as a host.",
+        },
+        {
+          question: "Can I edit the replies before posting?",
+          answer: "Absolutely. GuestSense gives you a starting point—a well-crafted professional response. You can copy it, customize it with personal touches, and make it your own before posting.",
+        },
+        {
+          question: "Does GuestSense work for other platforms besides Airbnb?",
+          answer: "While GuestSense is optimized for Airbnb hosts, the replies work great for VRBO, Booking.com, and other short-term rental platforms.",
+        },
+        {
+          question: "Is my data secure?",
+          answer: "Yes. We take data security seriously. Guest reviews you paste are processed securely and are not stored permanently or shared with third parties.",
+        },
+      ],
+    },
+    // CTA
+    cta: {
+      title: "Ready to Respond with Confidence?",
+      subtitle: "Join hosts who save time and protect their reputation with GuestSense. Free during early access.",
+      button: "Get Started Free",
+    },
+    // Footer
+    footer: {
+      tagline: "AI-powered review responses that protect your reputation, save time, and keep you professionally composed.",
+      product: "Product",
+      legal: "Legal",
+      privacy: "Privacy Policy",
+      terms: "Terms of Service",
+      copyright: "GuestSense. All rights reserved.",
+    },
+  },
+  el: {
+    // Header
+    nav: {
+      features: "Χαρακτηριστικά",
+      howItWorks: "Πώς Λειτουργεί",
+      faq: "Συχνές Ερωτήσεις",
+      getStarted: "Ξεκινήστε",
+    },
+    // Hero
+    hero: {
+      title: "Απαντήστε σε Κριτικές Επισκεπτών με",
+      titleHighlight: "Αυτοπεποίθηση",
+      subtitle: "Απαντήσεις με τεχνητή νοημοσύνη που προστατεύουν τη φήμη σας, εξοικονομούν χρόνο και διατηρούν τις απαντήσεις σας ήρεμες και επαγγελματικές.",
+      cta: "Ξεκινήστε Καλύτερες Απαντήσεις",
+      secondaryCta: "Δείτε Πώς Λειτουργεί",
+      trusted: "Δωρεάν κατά την πρώιμη πρόσβαση",
+      guestReview: "Κριτική Επισκέπτη:",
+      guestReviewText: '"Το μέρος ήταν εντάξει αλλά το check-in ήταν μπερδεμένο και περιμέναμε 30 λεπτά..."',
+      aiReply: "Απάντηση AI:",
+      aiReplyText: '"Σας ευχαριστούμε για τα σχόλιά σας. Ζητούμε ειλικρινά συγγνώμη για την αναστάτωση κατά την άφιξη. Έχουμε ενημερώσει τις οδηγίες άφιξης για να διασφαλίσουμε μια πιο ομαλή εμπειρία..."',
+      copyReply: "Αντιγραφή",
+      regenerate: "Νέα Απάντηση",
+    },
+    // Features
+    features: {
+      title: "Όλα Όσα Χρειάζεστε για Σίγουρες Απαντήσεις",
+      subtitle: "Το GuestSense αναλαμβάνει το δύσκολο κομμάτι ώστε να εστιάσετε σε αυτό που μετράει—να είστε εξαιρετικός οικοδεσπότης.",
+      items: [
+        {
+          title: "Προστασία Φήμης",
+          description: "Κάθε απάντηση είναι σχεδιασμένη για να προστατεύει τη βαθμολογία σας και να αποφεύγει κλιμάκωση.",
+        },
+        {
+          title: "Εξοικονόμηση Χρόνου",
+          description: "Δημιουργήστε επαγγελματικές απαντήσεις σε δευτερόλεπτα αντί να ξοδεύετε 20+ λεπτά.",
+        },
+        {
+          title: "Επαγγελματικός Τόνος",
+          description: "Ουδέτερες, ασφαλείς απαντήσεις που αναγνωρίζουν τις ανησυχίες χωρίς να παραδέχονται σφάλμα.",
+        },
+        {
+          title: "Τεχνητή Νοημοσύνη",
+          description: "Εκπαιδευμένη σε χιλιάδες επιτυχημένες απαντήσεις για να κατανοεί τι λειτουργεί.",
+        },
+      ],
+    },
+    // How It Works
+    howItWorks: {
+      title: "Πώς Λειτουργεί",
+      subtitle: "Τρία απλά βήματα για να δημιουργήσετε την τέλεια απάντηση.",
+      steps: [
+        {
+          title: "Επικολλήστε την Κριτική",
+          description: "Αντιγράψτε την κριτική του επισκέπτη από το Airbnb και επικολλήστε την στο GuestSense.",
+        },
+        {
+          title: "Το AI Δημιουργεί την Απάντηση",
+          description: "Η τεχνητή νοημοσύνη αναλύει την κριτική και δημιουργεί μια ήρεμη, επαγγελματική απάντηση.",
+        },
+        {
+          title: "Ελέγξτε & Δημοσιεύστε",
+          description: "Αντιγράψτε την απάντηση, κάντε τυχόν προσαρμογές και δημοσιεύστε. Έτοιμο σε λιγότερο από ένα λεπτό.",
+        },
+      ],
+    },
+    // Testimonials
+    testimonials: {
+      title: "Εμπιστεύονται οι Οικοδεσπότες",
+      subtitle: "Δείτε τι λένε άλλοι οικοδεσπότες για το GuestSense.",
+      items: [
+        {
+          quote: "Με βοήθησε να απαντήσω πιο ήρεμα σε ένα δύσκολο σχόλιο.",
+          author: "Νίκος Κ.",
+          location: "Αθήνα",
+        },
+        {
+          quote: "Απλό και γρήγορο. Μου εξοικονομεί χρόνο σε κάθε απάντηση.",
+          author: "Μαρία Π.",
+          location: "Θεσσαλονίκη",
+        },
+        {
+          quote: "Βρήκα τις προτάσεις χρήσιμες για να διατηρήσω επαγγελματικό τόνο.",
+          author: "Γιώργος Δ.",
+          location: "Ηράκλειο",
+        },
+      ],
+    },
+    // FAQ
+    faq: {
+      title: "Συχνές Ερωτήσεις",
+      subtitle: "Όλα όσα πρέπει να ξέρετε για το GuestSense.",
+      items: [
+        {
+          question: "Πώς δημιουργεί απαντήσεις το GuestSense;",
+          answer: "Το GuestSense χρησιμοποιεί προηγμένη τεχνητή νοημοσύνη εξειδικευμένη στην επικοινωνία φιλοξενίας. Αναλύει την κριτική του επισκέπτη και δημιουργεί μια επαγγελματική απάντηση.",
+        },
+        {
+          question: "Είναι ασφαλείς οι απαντήσεις AI;",
+          answer: "Ναι. Η τεχνητή νοημοσύνη μας είναι σχεδιασμένη να αποφεύγει γλώσσα που θα μπορούσε να θεωρηθεί αμυντική ή επικίνδυνη. Κάθε απάντηση αναγνωρίζει τις ανησυχίες επαγγελματικά.",
+        },
+        {
+          question: "Μπορώ να επεξεργαστώ τις απαντήσεις πριν τη δημοσίευση;",
+          answer: "Φυσικά. Το GuestSense σας δίνει ένα σημείο εκκίνησης. Μπορείτε να το αντιγράψετε, να το προσαρμόσετε και να το κάνετε δικό σας.",
+        },
+        {
+          question: "Λειτουργεί το GuestSense και σε άλλες πλατφόρμες;",
+          answer: "Αν και είναι βελτιστοποιημένο για Airbnb, οι απαντήσεις λειτουργούν εξίσου καλά για VRBO, Booking.com και άλλες πλατφόρμες.",
+        },
+        {
+          question: "Είναι ασφαλή τα δεδομένα μου;",
+          answer: "Ναι. Λαμβάνουμε σοβαρά υπόψη την ασφάλεια δεδομένων. Οι κριτικές επεξεργάζονται με ασφάλεια και δεν αποθηκεύονται μόνιμα.",
+        },
+      ],
+    },
+    // CTA
+    cta: {
+      title: "Έτοιμοι να Απαντάτε με Αυτοπεποίθηση;",
+      subtitle: "Γίνετε μέλος των οικοδεσποτών που εξοικονομούν χρόνο και προστατεύουν τη φήμη τους. Δωρεάν κατά την πρώιμη πρόσβαση.",
+      button: "Ξεκινήστε Δωρεάν",
+    },
+    // Footer
+    footer: {
+      tagline: "Απαντήσεις κριτικών με τεχνητή νοημοσύνη που προστατεύουν τη φήμη σας και εξοικονομούν χρόνο.",
+      product: "Προϊόν",
+      legal: "Νομικά",
+      privacy: "Πολιτική Απορρήτου",
+      terms: "Όροι Χρήσης",
+      copyright: "GuestSense. Με επιφύλαξη παντός δικαιώματος.",
+    },
+  },
+} as const;

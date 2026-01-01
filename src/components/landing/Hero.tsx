@@ -1,7 +1,10 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
+import { useLanguage } from "@/i18n/LanguageContext";
 
 const Hero = () => {
+  const { t } = useLanguage();
+
   return (
     <section className="pt-24 pb-16 md:pt-32 md:pb-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -9,26 +12,25 @@ const Hero = () => {
           {/* Left Content */}
           <div className="animate-fade-in-up">
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">
-              Respond to Guest Reviews with{" "}
-              <span className="text-primary">Confidence</span>
+              {t.hero.title}{" "}
+              <span className="text-primary">{t.hero.titleHighlight}</span>
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-xl">
-              AI-powered replies that protect your reputation, save time, and
-              keep your responses calm, professional, and legally safe.
+              {t.hero.subtitle}
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
               <Button size="lg" asChild className="group">
                 <a href="https://app.guestsense.net">
-                  Start Writing Better Replies
+                  {t.hero.cta}
                   <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
                 </a>
               </Button>
               <Button size="lg" variant="outline" asChild>
-                <a href="#how-it-works">See How It Works</a>
+                <a href="#how-it-works">{t.hero.secondaryCta}</a>
               </Button>
             </div>
             <p className="mt-6 text-sm text-muted-foreground">
-              Trusted by 2,500+ Airbnb hosts worldwide
+              {t.hero.trusted}
             </p>
           </div>
 
@@ -55,30 +57,26 @@ const Hero = () => {
                   <div className="space-y-4">
                     <div className="bg-muted rounded-lg p-4">
                       <p className="text-sm font-medium text-foreground mb-2">
-                        Guest Review:
+                        {t.hero.guestReview}
                       </p>
                       <p className="text-sm text-muted-foreground">
-                        "The place was okay but check-in was confusing and we
-                        waited 30 minutes..."
+                        {t.hero.guestReviewText}
                       </p>
                     </div>
                     <div className="bg-primary/10 rounded-lg p-4 border border-primary/20">
                       <p className="text-sm font-medium text-foreground mb-2">
-                        AI-Generated Reply:
+                        {t.hero.aiReply}
                       </p>
                       <p className="text-sm text-muted-foreground">
-                        "Thank you for your feedback. We sincerely apologize
-                        for the inconvenience during check-in. We've updated
-                        our arrival instructions to ensure a smoother
-                        experience for future guests..."
+                        {t.hero.aiReplyText}
                       </p>
                     </div>
                     <div className="flex gap-2">
                       <div className="h-9 bg-primary rounded-md flex-1 flex items-center justify-center text-primary-foreground text-sm font-medium">
-                        Copy Reply
+                        {t.hero.copyReply}
                       </div>
                       <div className="h-9 bg-muted rounded-md px-4 flex items-center text-sm text-muted-foreground">
-                        Regenerate
+                        {t.hero.regenerate}
                       </div>
                     </div>
                   </div>
