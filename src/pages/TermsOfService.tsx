@@ -14,7 +14,7 @@ const TermsOfService = () => {
         <h1 className="text-3xl md:text-4xl font-bold mb-6">{t.termsPage.title}</h1>
         <div className="space-y-4 text-muted-foreground leading-relaxed">
           {t.termsPage.paragraphs.map((p, i) => (
-            <p key={i}>{p}</p>
+            <p key={i} className="text-justify">{p}</p>
           ))}
         </div>
       </div>

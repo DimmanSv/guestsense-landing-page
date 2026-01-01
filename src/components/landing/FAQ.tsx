@@ -16,7 +16,7 @@ const FAQ = () => {
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
             {t.faq.title}
           </h2>
-          <p className="text-lg text-muted-foreground">
+          <p className="text-lg text-muted-foreground text-justify">
             {t.faq.subtitle}
           </p>
         </div>
@@ -31,7 +31,7 @@ const FAQ = () => {
               <AccordionTrigger className="text-left text-foreground hover:text-primary">
                 {faq.question}
               </AccordionTrigger>
-              <AccordionContent className="text-muted-foreground">
+              <AccordionContent className="text-muted-foreground text-justify">
                 {faq.answer}
               </AccordionContent>
             </AccordionItem>
