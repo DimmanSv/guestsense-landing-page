@@ -130,6 +130,30 @@ export const translations = {
       terms: "Terms of Service",
       copyright: "GuestSense. All rights reserved.",
     },
+    // Privacy Policy Page
+    privacyPage: {
+      title: "Privacy Policy",
+      paragraphs: [
+        "This Privacy Policy describes how we handle your information. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.",
+        "We collect information you provide directly and data generated through your use of the service. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "We use your information to provide and improve the service, communicate with you, and ensure security. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "We may share information as required by law or to protect our rights. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+        "By using the service, you agree to this Privacy Policy. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+      ],
+      back: "← Back to Home",
+    },
+    // Terms of Service Page
+    termsPage: {
+      title: "Terms of Service",
+      paragraphs: [
+        "These Terms of Service govern your use of the website and services. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam.",
+        "By accessing or using the service, you agree to be bound by these terms. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+        "You agree not to misuse the service and to comply with all applicable laws. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "We may modify these terms at any time with notice. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.",
+        "Your continued use of the service constitutes acceptance of any changes. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+      ],
+      back: "← Back to Home",
+    },
   },
   el: {
     // Header
@@ -259,6 +283,30 @@ export const translations = {
       privacy: "Πολιτική Απορρήτου",
       terms: "Όροι Χρήσης",
       copyright: "GuestSense. Με επιφύλαξη παντός δικαιώματος.",
+    },
+    // Privacy Policy Page
+    privacyPage: {
+      title: "Πολιτική Απορρήτου",
+      paragraphs: [
+        "Η παρούσα Πολιτική Απορρήτου περιγράφει πώς διαχειριζόμαστε τις πληροφορίες σας. Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+        "Συλλέγουμε πληροφορίες που παρέχετε άμεσα και δεδομένα που δημιουργούνται μέσω της χρήσης της υπηρεσίας.",
+        "Χρησιμοποιούμε τις πληροφορίες σας για την παροχή και βελτίωση της υπηρεσίας, την επικοινωνία μαζί σας και την ασφάλεια.",
+        "Ενδέχεται να κοινοποιήσουμε πληροφορίες όταν απαιτείται από τον νόμο ή για την προστασία των δικαιωμάτων μας.",
+        "Με τη χρήση της υπηρεσίας, συμφωνείτε με την Πολιτική Απορρήτου.",
+      ],
+      back: "← Επιστροφή στην Αρχική",
+    },
+    // Terms of Service Page
+    termsPage: {
+      title: "Όροι Χρήσης",
+      paragraphs: [
+        "Οι παρόντες Όροι Χρήσης διέπουν τη χρήση του ιστότοπου και των υπηρεσιών.",
+        "Με την πρόσβαση ή χρήση της υπηρεσίας, συμφωνείτε ότι δεσμεύεστε από αυτούς τους όρους.",
+        "Συμφωνείτε να μην κάνετε κατάχρηση της υπηρεσίας και να συμμορφώνεστε με όλους τους ισχύοντες νόμους.",
+        "Μπορούμε να τροποποιήσουμε τους όρους ανά πάσα στιγμή με ειδοποίηση.",
+        "Η συνεχής χρήση της υπηρεσίας συνιστά αποδοχή των αλλαγών.",
+      ],
+      back: "← Επιστροφή στην Αρχική",
     },
   },
 } as const;
