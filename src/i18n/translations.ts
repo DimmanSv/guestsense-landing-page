@@ -17,7 +17,7 @@ export const translations = {
       supporting: "GuestSense understands local context, detects unfairness, maintains a consistent tone, and replies in the guest's language to strengthen your reputation.",
       cta: "Try it now",
       secondaryCta: "See How It Works",
-      trusted: "Free during early access",
+      trusted: "Free for now",
       guestReview: "Guest Review:",
       guestReviewText: '"The place was okay but check-in was confusing and we waited 30 minutes..."',
       aiReply: "AI-Generated Reply:",
@@ -119,7 +119,7 @@ export const translations = {
     // CTA
     cta: {
       title: "Ready to Respond with Confidence?",
-      subtitle: "Join hosts who save time and protect their reputation with GuestSense. Free during early access.",
+      subtitle: "Join hosts who save time and protect their reputation with GuestSense. Free for now.",
       button: "Get Started Free",
     },
     // Footer
@@ -172,7 +172,7 @@ export const translations = {
       supporting: "Το GuestSense καταλαβαίνει τοπικό context, εντοπίζει αδικίες, διατηρεί σταθερό ύφος και απαντά με φυσικότητα στη γλώσσα του επισκέπτη.",
       cta: "Δοκιμάστε το τώρα",
       secondaryCta: "Δείτε Πώς Λειτουργεί",
-      trusted: "Δωρεάν κατά την πρώιμη πρόσβαση",
+      trusted: "Δωρεάν για τώρα",
       guestReview: "Κριτική Επισκέπτη:",
       guestReviewText: '"Το μέρος ήταν εντάξει αλλά το check-in ήταν μπερδεμένο και περιμέναμε 30 λεπτά..."',
       aiReply: "Απάντηση AI:",
@@ -274,7 +274,7 @@ export const translations = {
     // CTA
     cta: {
       title: "Έτοιμοι να Απαντάτε με Αυτοπεποίθηση;",
-      subtitle: "Γίνετε μέλος των οικοδεσποτών που εξοικονομούν χρόνο και προστατεύουν τη φήμη τους. Δωρεάν κατά την πρώιμη πρόσβαση.",
+      subtitle: "Γίνετε μέλος των οικοδεσποτών που εξοικονομούν χρόνο και προστατεύουν τη φήμη τους. Δωρεάν για τώρα.",
       button: "Ξεκινήστε Δωρεάν",
     },
     // Footer

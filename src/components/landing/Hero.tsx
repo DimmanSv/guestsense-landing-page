@@ -16,11 +16,11 @@ const Hero = () => {
               {t.hero.title}{" "}
               <span className="text-primary">{t.hero.titleHighlight}</span>
             </h1>
-            <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-xl">
+            <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-xl text-justify">
               {t.hero.subtitle}
             </p>
             {t.hero.supporting && (
-              <p className="text-base md:text-lg text-muted-foreground mb-8 max-w-2xl">
+              <p className="text-base md:text-lg text-muted-foreground mb-8 max-w-2xl text-justify">
                 {t.hero.supporting}
               </p>
             )}
