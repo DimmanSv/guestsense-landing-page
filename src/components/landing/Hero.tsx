@@ -60,6 +60,33 @@ const Hero = () => {
                 </div>
                 {/* App Content */}
                 <div className="p-6 bg-background space-y-5">
+                  {/* Listing Location */}
+                  <div>
+                    <label className="text-sm font-medium text-foreground mb-2 block">
+                      {t.hero.mockup.listingLocationLabel}
+                    </label>
+                    <div className="grid grid-cols-2 gap-3">
+                      <div>
+                        <label className="text-xs font-medium text-foreground mb-1 flex items-center gap-1">
+                          {t.hero.mockup.streetAddressLabel}
+                          <Info className="h-3 w-3 text-muted-foreground" />
+                        </label>
+                        <div className="bg-muted border border-border rounded-lg px-3 py-2">
+                          <span className="text-sm text-muted-foreground">{t.hero.mockup.streetAddressPlaceholder}</span>
+                        </div>
+                      </div>
+                      <div>
+                        <label className="text-xs font-medium text-foreground mb-1 flex items-center gap-1">
+                          {t.hero.mockup.cityLabel}
+                          <Info className="h-3 w-3 text-muted-foreground" />
+                        </label>
+                        <div className="bg-muted border border-border rounded-lg px-3 py-2">
+                          <span className="text-sm text-muted-foreground">{t.hero.mockup.cityPlaceholder}</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
                   {/* Guest Review Input */}
                   <div>
                     <label className="text-sm font-medium text-foreground mb-2 block">

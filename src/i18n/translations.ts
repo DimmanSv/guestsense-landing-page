@@ -19,6 +19,11 @@ export const translations = {
       secondaryCta: "See How It Works",
       trusted: "Free for now",
       mockup: {
+        listingLocationLabel: "Your Listing Location",
+        streetAddressLabel: "Street Address",
+        streetAddressPlaceholder: "Glyfada",
+        cityLabel: "City",
+        cityPlaceholder: "Athens",
         guestReviewLabel: "Guest Review",
         guestReviewPlaceholder: "I didn't like the area, it was noisy, so I'm giving the host a low rating.",
         dateOfStayLabel: "Date of Stay",
@@ -29,7 +34,7 @@ export const translations = {
         suggestedReplyText: "Thank you for sharing your thoughts about your stay. Glyfada is a lively suburb of Athens, which can lead to some local noise during busy times. The area's vibrant character is appreciated by many guests, but we understand preferences may vary. Please reach out directly if there's anything more we can do to improve for future visitors.",
         disputeTitle: "Dispute Text",
         disputeSubtitle: "Use this if you need to dispute the review with Airbnb",
-        disputeText: "The guest's rating is based on factors outside the host's control, such as neighborhood noise.",
+        disputeText: "This guest's low rating is based on neighborhood noise, which is outside the host's control, and we respectfully request Airbnb's review for potential removal.",
       },
     },
     // Features
@@ -244,6 +249,11 @@ export const translations = {
       secondaryCta: "Δες Πώς Λειτουργεί",
       trusted: "Δωρεάν για τώρα",
       mockup: {
+        listingLocationLabel: "Τοποθεσία Καταλύματος",
+        streetAddressLabel: "Διεύθυνση",
+        streetAddressPlaceholder: "Γλυφάδα",
+        cityLabel: "Πόλη",
+        cityPlaceholder: "Αθήνα",
         guestReviewLabel: "Κριτική Επισκέπτη",
         guestReviewPlaceholder: "Δεν μου άρεσε η περιοχή, είχε θόρυβο, γι' αυτό δίνω χαμηλή βαθμολογία στον οικοδεσπότη.",
         dateOfStayLabel: "Ημερομηνία Διαμονής",
@@ -254,7 +264,7 @@ export const translations = {
         suggestedReplyText: "Ευχαριστούμε που μοιραστήκατε τις σκέψεις σας για τη διαμονή σας. Η Γλυφάδα είναι ένα ζωντανό προάστιο της Αθήνας, που μπορεί να έχει τοπικό θόρυβο σε ώρες αιχμής. Ο ζωντανός χαρακτήρας της περιοχής εκτιμάται από πολλούς επισκέπτες, αλλά κατανοούμε ότι οι προτιμήσεις διαφέρουν. Επικοινωνήστε μαζί μας αν υπάρχει κάτι περισσότερο που μπορούμε να κάνουμε για μελλοντικούς επισκέπτες.",
         disputeTitle: "Κείμενο Προσφυγής",
         disputeSubtitle: "Χρησιμοποιήστε το αν χρειάζεται να αμφισβητήσετε την κριτική στο Airbnb",
-        disputeText: "Η βαθμολογία του επισκέπτη βασίζεται σε παράγοντες εκτός του ελέγχου του οικοδεσπότη, όπως ο θόρυβος της γειτονιάς.",
+        disputeText: "Η χαμηλή βαθμολογία αυτού του επισκέπτη βασίζεται στον θόρυβο της γειτονιάς, ο οποίος είναι εκτός ελέγχου του οικοδεσπότη, και ζητάμε ευγενικά την αξιολόγηση της Airbnb για πιθανή αφαίρεση.",
       },
     },
     // Features
