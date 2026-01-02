@@ -12,7 +12,7 @@ export const translations = {
     // Hero
     hero: {
       title: "Struggling with your Airbnb reviews?",
-      titleHighlight: "Get the perfect reply instantly",
+      titleHighlight: "Reply smart and boost your reputation now!",
       subtitle: "Smart, professional, and fair responses powered by artificial intelligence that protect your reputation, save you time, and help you handle even the most difficult or unfair reviews — without stress and without a defensive tone.",
       supporting: "GuestSense understands local context, detects unfairness, maintains a consistent tone, and replies in the guest's language to strengthen your reputation.",
       cta: "Try it now",
@@ -122,6 +122,69 @@ export const translations = {
       subtitle: "Join hosts who save time and protect their reputation with GuestSense. Free for now.",
       button: "Get Started Free",
     },
+    // Why Host-Trained Section
+    hostVsGeneric: {
+      title: "Why GuestSense outperforms generic AI",
+      subtitle: "Purpose‑built for hosting: context‑aware, calm, and platform‑safe.",
+      points: [
+        {
+          title: "Trained for Host Context",
+          description:
+            "Understands listings, house rules, local nuance, and guest expectations to stay relevant and precise.",
+        },
+        {
+          title: "Risk‑Aware Language",
+          description:
+            "Avoids escalatory or legally risky phrasing while acknowledging concerns professionally.",
+        },
+        {
+          title: "Calm & Fair Replies",
+          description:
+            "Balanced tone that de‑escalates, maintains neutrality, and protects your reputation.",
+        },
+        {
+          title: "Airbnb‑Style Insight",
+          description:
+            "Understands typical guest behavior and platform norms to keep responses aligned with expectations.",
+        },
+      ],
+      table: {
+        genericHeader: "Generic AI",
+        hostHeader: "Host‑Trained AI Tool",
+        rows: [
+          {
+            label: "Tone Safety",
+            generic: "Can sound defensive or overly apologetic.",
+            host: "Neutral, composed, and de‑escalatory by design.",
+          },
+          {
+            label: "Fairness",
+            generic: "Inconsistent; may over‑compensate or assign blame.",
+            host: "Balanced; acknowledges concerns without blame; protects reputation.",
+          },
+          {
+            label: "Platform Rules",
+            generic: "Not optimized for hosting platform guidelines.",
+            host: "Aligns with platform policies and review etiquette.",
+          },
+          {
+            label: "Reply Length",
+            generic: "Often verbose and unfocused.",
+            host: "Crisp, scannable, and right‑sized for reviews.",
+          },
+          {
+            label: "Emotional Calibration",
+            generic: "Variable; may over‑empathize or under‑react.",
+            host: "Steady, professional, and emotionally neutral.",
+          },
+        ],
+      },
+      cta: {
+        text: "GuestSense isn’t just smarter — it’s safer.",
+        button: "Try it now",
+      },
+      trustSignal: "Trained on thousands of real host scenarios",
+    },
     // Footer
     footer: {
       tagline: "AI-powered review responses that protect your reputation, save time, and keep you professionally composed.",
@@ -167,7 +230,7 @@ export const translations = {
     // Hero
     hero: {
       title: "Αγώνεστε με τις κριτικές στο Airbnb;",
-      titleHighlight: "Πάρτε την τέλεια απάντηση τώρα",
+      titleHighlight: "Απάντησε έξυπνα και ενίσχυσε τη φήμη σου τώρα!",
       subtitle: "Έξυπνες, επαγγελματικές και δίκαιες απαντήσεις με τεχνητή νοημοσύνη που προστατεύουν τη φήμη σας, εξοικονομούν χρόνο και σας βοηθούν να διαχειριστείτε ακόμη και τις πιο δύσκολες ή άδικες κριτικές — χωρίς άγχος και χωρίς αμυντικό τόνο.",
       supporting: "Το GuestSense καταλαβαίνει τοπικό context, εντοπίζει αδικίες, διατηρεί σταθερό ύφος και απαντά με φυσικότητα στη γλώσσα του επισκέπτη.",
       cta: "Δοκιμάστε το τώρα",
@@ -276,6 +339,69 @@ export const translations = {
       title: "Έτοιμοι να Απαντάτε με Αυτοπεποίθηση;",
       subtitle: "Γίνετε μέλος των οικοδεσποτών που εξοικονομούν χρόνο και προστατεύουν τη φήμη τους. Δωρεάν για τώρα.",
       button: "Ξεκινήστε Δωρεάν",
+    },
+    // Why Host-Trained Section
+    hostVsGeneric: {
+      title: "Γιατί το GuestSense υπερτερεί σε σχέση με το κοινό AI",
+      subtitle: "Σχεδιασμένο για φιλοξενία: με επίγνωση context, ήρεμο και συμβατό με κανόνες πλατφόρμας.",
+      points: [
+        {
+          title: "Εκπαίδευση στο Πλαίσιο Φιλοξενίας",
+          description:
+            "Κατανοεί καταχωρίσεις, κανόνες σπιτιού, τοπικές ιδιαιτερότητες και προσδοκίες επισκεπτών για σχετικές, ακριβείς απαντήσεις.",
+        },
+        {
+          title: "Γλώσσα με Επίγνωση Ρίσκου",
+          description:
+            "Αποφεύγει κλιμακωτικές ή νομικά επισφαλείς διατυπώσεις ενώ αναγνωρίζει επαγγελματικά τις ανησυχίες.",
+        },
+        {
+          title: "Ήρεμες & Δίκαιες Απαντήσεις",
+          description:
+            "Ισορροπημένος τόνος που αποκλιμακώνει, παραμένει ουδέτερος και προστατεύει τη φήμη σας.",
+        },
+        {
+          title: "Κατανόηση Airbnb‑Style Συμπεριφοράς",
+          description:
+            "Αντιλαμβάνεται τυπικές συμπεριφορές επισκεπτών και νόρμες πλατφόρμας για ευθυγραμμισμένες απαντήσεις.",
+        },
+      ],
+      table: {
+        genericHeader: "Generic AI",
+        hostHeader: "Εξειδικευμένο Εργαλείο για Οικοδεσπότες",
+        rows: [
+          {
+            label: "Ασφάλεια Τόνου",
+            generic: "Μπορεί να ακούγεται αμυντικό ή υπερβολικά απολογητικό.",
+            host: "Ουδέτερο, μετρημένο και αποκλιμακωτικό εξ ορισμού.",
+          },
+          {
+            label: "Δικαιοσύνη",
+            generic: "Ασταθές· μπορεί να υπερ‑αντιδρά ή να αποδίδει ευθύνη.",
+            host: "Ισορροπημένο· αναγνωρίζει χωρίς να αποδίδει ευθύνη και προστατεύει τη φήμη.",
+          },
+          {
+            label: "Κανόνες Πλατφόρμας",
+            generic: "Δεν είναι βελτιστοποιημένο για οδηγίες πλατφόρμας φιλοξενίας.",
+            host: "Ευθυγραμμίζεται με πολιτικές πλατφόρμας και εθιμοτυπία κριτικών.",
+          },
+          {
+            label: "Μήκος Απάντησης",
+            generic: "Συχνά μακροσκελές και διάχυτο.",
+            host: "Συνοπτικό, ευανάγνωστο και με σωστό μέγεθος για κριτικές.",
+          },
+          {
+            label: "Συναισθηματική Ρύθμιση",
+            generic: "Μεταβλητή· μπορεί να υπερ‑συμπονά ή να υπο‑αντιδρά.",
+            host: "Σταθερό, επαγγελματικό και συναισθηματικά ουδέτερο.",
+          },
+        ],
+      },
+      cta: {
+        text: "Το GuestSense δεν είναι απλώς πιο έξυπνο — είναι πιο ασφαλές.",
+        button: "Δοκιμάστε το τώρα",
+      },
+      trustSignal: "Εκπαιδευμένο σε χιλιάδες πραγματικά σενάρια οικοδεσποτών",
     },
     // Footer
     footer: {
