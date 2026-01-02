@@ -14,7 +14,7 @@ export const translations = {
       title: "Struggling with your Airbnb reviews?",
       titleHighlight: "Reply smart and boost your reputation now!",
       subtitle: "Smart, professional, and fair AI‑generated responses that save you time and help you handle even the most difficult or unfair reviews — without stress and without a defensive tone. Calm and structured phrasing that you can confidently submit to Airbnb for requests to remove unfair reviews.",
-      supporting: "GuestSense understands local context, detects unfairness, maintains a consistent tone, and replies in the guest's language to strengthen your reputation.",
+      supporting: "UpRevue understands local context, detects unfairness, maintains a consistent tone, and replies in the guest's language to strengthen your reputation.",
       cta: "Try it now",
       secondaryCta: "See How It Works",
       trusted: "Free for now",
@@ -40,7 +40,7 @@ export const translations = {
     // Features
     features: {
       title: "Everything You Need to Respond with Confidence",
-      subtitle: "GuestSense handles the hard part so you can focus on what matters most—being a great host.",
+      subtitle: "UpRevue handles the hard part so you can focus on what matters most—being a great host.",
       items: [
         {
           title: "Reputation Protection",
@@ -67,7 +67,7 @@ export const translations = {
       steps: [
         {
           title: "Paste the Review",
-          description: "Copy the guest review from Airbnb and paste it into GuestSense. That's all we need to get started.",
+          description: "Copy the guest review from Airbnb and paste it into UpRevue. That's all we need to get started.",
         },
         {
           title: "AI Generates Your Reply",
@@ -82,7 +82,7 @@ export const translations = {
     // Testimonials
     testimonials: {
       title: "Trusted by Hosts",
-      subtitle: "See what other hosts are saying about GuestSense.",
+      subtitle: "See what other hosts are saying about UpRevue.",
       items: [
         {
           quote: "It helped me respond more calmly to a difficult comment.",
@@ -104,11 +104,11 @@ export const translations = {
     // FAQ
     faq: {
       title: "Frequently Asked Questions",
-      subtitle: "Everything you need to know about GuestSense.",
+      subtitle: "Everything you need to know about UpRevue.",
       items: [
         {
-          question: "How does GuestSense generate replies?",
-          answer: "GuestSense uses advanced AI trained specifically on hospitality communication. It analyzes the guest's review, identifies key concerns, and generates a response that's professional, empathetic, and reputation-safe.",
+          question: "How does UpRevue generate replies?",
+          answer: "UpRevue uses advanced AI trained specifically on hospitality communication. It analyzes the guest's review, identifies key concerns, and generates a response that's professional, empathetic, and reputation-safe.",
         },
         {
           question: "Are the AI-generated replies safe to post?",
@@ -116,11 +116,11 @@ export const translations = {
         },
         {
           question: "Can I edit the replies before posting?",
-          answer: "Absolutely. GuestSense gives you a starting point—a well-crafted professional response. You can copy it, customize it with personal touches, and make it your own before posting.",
+          answer: "Absolutely. UpRevue gives you a starting point—a well-crafted professional response. You can copy it, customize it with personal touches, and make it your own before posting.",
         },
         {
-          question: "Does GuestSense work for other platforms besides Airbnb?",
-          answer: "While GuestSense is optimized for Airbnb hosts, the replies work great for VRBO, Booking.com, and other short-term rental platforms.",
+          question: "Does UpRevue work for other platforms besides Airbnb?",
+          answer: "While UpRevue is optimized for Airbnb hosts, the replies work great for VRBO, Booking.com, and other short-term rental platforms.",
         },
         {
           question: "Is my data secure?",
@@ -131,12 +131,12 @@ export const translations = {
     // CTA
     cta: {
       title: "Ready to Respond with Confidence?",
-      subtitle: "Join hosts who save time and protect their reputation with GuestSense. Free for now.",
+      subtitle: "Join hosts who save time and protect their reputation with UpRevue. Free for now.",
       button: "Get Started Free",
     },
     // Why Host-Trained Section
     hostVsGeneric: {
-      title: "Why GuestSense outperforms generic AI tools",
+      title: "Why UpRevue outperforms generic AI tools",
       subtitle: "Purpose‑built for hosting: context‑aware, calm, and platform‑safe.",
       points: [
         {
@@ -162,7 +162,7 @@ export const translations = {
       ],
       table: {
         genericHeader: "Generic AI Tools",
-        hostHeader: "GuestSense",
+        hostHeader: "UpRevue",
         rows: [
           {
             label: "Tone Safety",
@@ -192,7 +192,7 @@ export const translations = {
         ],
       },
       cta: {
-        text: "GuestSense isn’t just smarter — it’s safer.",
+        text: "UpRevue isn’t just smarter — it’s safer.",
         button: "Try it now",
       },
       trustSignal: "Trained on thousands of real host scenarios",
@@ -204,7 +204,7 @@ export const translations = {
       legal: "Legal",
       privacy: "Privacy Policy",
       terms: "Terms of Service",
-      copyright: "GuestSense. All rights reserved.",
+      copyright: "UpRevue. All rights reserved.",
     },
     // Privacy Policy Page
     privacyPage: {
@@ -244,7 +244,7 @@ export const translations = {
       title: "Αγχώνεσαι με τις κριτικές στο Airbnb;",
       titleHighlight: "Απάντησε έξυπνα και ενίσχυσε τη φήμη σου τώρα!",
       subtitle: "Έξυπνες, επαγγελματικές και δίκαιες απαντήσεις με τεχνητή νοημοσύνη που εξοικονομούν χρόνο και σε βοηθούν να διαχειριστείς ακόμη και τις πιο δύσκολες ή άδικες κριτικές — χωρίς άγχος και χωρίς αμυντικό τόνο. Ήρεμη και δομημένη φρασεολογία, την οποία μπορείς να υποβάλεις με σιγουριά στην Airbnb για αιτήματα αφαίρεσης άδικων αξιολογήσεων.",
-      supporting: "Το GuestSense καταλαβαίνει τοπικό context, εντοπίζει αδικίες, διατηρεί σταθερό ύφος και απαντά με φυσικότητα στη γλώσσα του επισκέπτη.",
+      supporting: "Το UpRevue καταλαβαίνει τοπικό context, εντοπίζει αδικίες, διατηρεί σταθερό ύφος και απαντά με φυσικότητα στη γλώσσα του επισκέπτη.",
       cta: "Δοκίμασέ το τώρα",
       secondaryCta: "Δες Πώς Λειτουργεί",
       trusted: "Δωρεάν για τώρα",
@@ -270,7 +270,7 @@ export const translations = {
     // Features
     features: {
       title: "Όλα Όσα Χρειάζεσαι για Σίγουρες Απαντήσεις",
-      subtitle: "Το GuestSense αναλαμβάνει το δύσκολο κομμάτι ώστε να εστιάσεις σε αυτό που μετράει—να είσαι εξαιρετικός οικοδεσπότης.",
+      subtitle: "Το UpRevue αναλαμβάνει το δύσκολο κομμάτι ώστε να εστιάσεις σε αυτό που μετράει—να είσαι εξαιρετικός οικοδεσπότης.",
       items: [
         {
           title: "Προστασία Φήμης",
@@ -297,7 +297,7 @@ export const translations = {
       steps: [
         {
           title: "Επικόλλησε την Κριτική",
-          description: "Αντέγραψε την κριτική του επισκέπτη από το Airbnb και επικόλλησέ την στο GuestSense.",
+          description: "Αντέγραψε την κριτική του επισκέπτη από το Airbnb και επικόλλησέ την στο UpRevue.",
         },
         {
           title: "Το AI Δημιουργεί την Απάντηση",
@@ -312,7 +312,7 @@ export const translations = {
     // Testimonials
     testimonials: {
       title: "Εμπιστεύονται οι Οικοδεσπότες",
-      subtitle: "Δες τι λένε άλλοι οικοδεσπότες για το GuestSense.",
+      subtitle: "Δες τι λένε άλλοι οικοδεσπότες για το UpRevue.",
       items: [
         {
           quote: "Με βοήθησε να απαντήσω πιο ήρεμα σε ένα δύσκολο σχόλιο.",
@@ -334,11 +334,11 @@ export const translations = {
     // FAQ
     faq: {
       title: "Συχνές Ερωτήσεις",
-      subtitle: "Όλα όσα πρέπει να ξέρεις για το GuestSense.",
+      subtitle: "Όλα όσα πρέπει να ξέρεις για το UpRevue.",
       items: [
         {
-          question: "Πώς δημιουργεί απαντήσεις το GuestSense;",
-          answer: "Το GuestSense χρησιμοποιεί προηγμένη τεχνητή νοημοσύνη, εξειδικευμένη στην επικοινωνία φιλοξενίας. Αναλύει την κριτική του επισκέπτη, εντοπίζει τα κύρια ζητήματα και δημιουργεί μια επαγγελματική, συμπονετική απάντηση που προστατεύει τη φήμη σου.",
+          question: "Πώς δημιουργεί απαντήσεις το UpRevue;",
+          answer: "Το UpRevue χρησιμοποιεί προηγμένη τεχνητή νοημοσύνη, εξειδικευμένη στην επικοινωνία φιλοξενίας. Αναλύει την κριτική του επισκέπτη, εντοπίζει τα κύρια ζητήματα και δημιουργεί μια επαγγελματική, συμπονετική απάντηση που προστατεύει τη φήμη σου.",
         },
         {
           question: "Είναι ασφαλείς οι απαντήσεις AI;",
@@ -346,11 +346,11 @@ export const translations = {
         },
         {
           question: "Μπορώ να επεξεργαστώ τις απαντήσεις πριν τη δημοσίευση;",
-          answer: "Φυσικά. Το GuestSense σου προσφέρει μια καλοδουλεμένη, επαγγελματική βάση. Μπορείς να την αντιγράψεις και να την προσαρμόσεις με προσωπικές πινελιές πριν τη δημοσίευση.",
+          answer: "Φυσικά. Το UpRevue σου προσφέρει μια καλοδουλεμένη, επαγγελματική βάση. Μπορείς να την αντιγράψεις και να την προσαρμόσεις με προσωπικές πινελιές πριν τη δημοσίευση.",
         },
         {
-          question: "Λειτουργεί το GuestSense και σε άλλες πλατφόρμες;",
-          answer: "Αν και το GuestSense είναι βελτιστοποιημένο για το Airbnb, οι απαντήσεις ταιριάζουν εξαιρετικά και σε VRBO, Booking.com και άλλες πλατφόρμες βραχυχρόνιας μίσθωσης.",
+          question: "Λειτουργεί το UpRevue και σε άλλες πλατφόρμες;",
+          answer: "Αν και το UpRevue είναι βελτιστοποιημένο για το Airbnb, οι απαντήσεις ταιριάζουν εξαιρετικά και σε VRBO, Booking.com και άλλες πλατφόρμες βραχυχρόνιας μίσθωσης.",
         },
         {
           question: "Είναι ασφαλή τα δεδομένα μου;",
@@ -366,7 +366,7 @@ export const translations = {
     },
     // Why Host-Trained Section
     hostVsGeneric: {
-      title: "Γιατί το GuestSense υπερτερεί σε σχέση με το κοινό AI",
+      title: "Γιατί το UpRevue υπερτερεί σε σχέση με το κοινό AI",
       subtitle: "Σχεδιασμένο για φιλοξενία: με επίγνωση context, ήρεμο και συμβατό με κανόνες πλατφόρμας.",
       points: [
         {
@@ -392,7 +392,7 @@ export const translations = {
       ],
       table: {
         genericHeader: "Κοινά Εργαλεία AI",
-        hostHeader: "GuestSense",
+        hostHeader: "UpRevue",
         rows: [
           {
             label: "Ασφάλεια Τόνου",
@@ -422,7 +422,7 @@ export const translations = {
         ],
       },
       cta: {
-        text: "Το GuestSense δεν είναι απλώς πιο έξυπνο — είναι πιο ασφαλές.",
+        text: "Το UpRevue δεν είναι απλώς πιο έξυπνο — είναι πιο ασφαλές.",
         button: "Δοκίμασέ το τώρα",
       },
       trustSignal: "Εκπαιδευμένο σε χιλιάδες πραγματικά σενάρια οικοδεσποτών",
@@ -434,7 +434,7 @@ export const translations = {
       legal: "Νομικά",
       privacy: "Πολιτική Απορρήτου",
       terms: "Όροι Χρήσης",
-      copyright: "GuestSense. Με επιφύλαξη παντός δικαιώματος.",
+      copyright: "UpRevue. Με επιφύλαξη παντός δικαιώματος.",
     },
     // Privacy Policy Page
     privacyPage: {

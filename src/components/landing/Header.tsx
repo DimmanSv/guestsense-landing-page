@@ -20,7 +20,7 @@ const Header = () => {
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <a href="/" className="flex items-center space-x-2">
-            <span className="text-xl font-bold text-primary">GuestSense</span>
+            <span className="text-xl font-bold text-primary">UpRevue</span>
           </a>
 
           {/* Desktop Navigation */}

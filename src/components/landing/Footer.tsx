@@ -10,7 +10,7 @@ const Footer = () => {
         <div className="grid md:grid-cols-4 gap-8">
           {/* Brand */}
           <div className="md:col-span-2">
-            <span className="text-xl font-bold text-primary">GuestSense</span>
+            <span className="text-xl font-bold text-primary">UpRevue</span>
             <p className="mt-4 text-background/70 max-w-sm">
               {t.footer.tagline}
             </p>
@@ -61,10 +61,10 @@ const Footer = () => {
               </li>
               <li>
                 <a
-                  href="mailto:info@guestsense.net"
+                  href="mailto:info@uprevue.com"
                   className="text-background/70 hover:text-background transition-colors"
                 >
-                  info@guestsense.net
+                  info@uprevue.com
                 </a>
               </li>
             </ul>

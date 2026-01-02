@@ -54,7 +54,7 @@ const Hero = () => {
                   </div>
                   <div className="flex-1 ml-4">
                     <div className="bg-background rounded-md px-3 py-1 text-xs text-muted-foreground max-w-xs">
-                      app.guestsense.net
+                      app.uprevue.com
                     </div>
                   </div>
                 </div>
