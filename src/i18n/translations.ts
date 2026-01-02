@@ -13,7 +13,7 @@ export const translations = {
     hero: {
       title: "Struggling with your Airbnb reviews?",
       titleHighlight: "Reply smart and boost your reputation now!",
-      subtitle: "Smart, professional, and fair responses powered by artificial intelligence that protect your reputation, save you time, and help you handle even the most difficult or unfair reviews — without stress and without a defensive tone.",
+      subtitle: "Smart, professional, and fair AI‑generated responses that save you time and help you handle even the most difficult or unfair reviews — without stress and without a defensive tone. Calm and structured phrasing that you can confidently submit to Airbnb for requests to remove unfair reviews.",
       supporting: "GuestSense understands local context, detects unfairness, maintains a consistent tone, and replies in the guest's language to strengthen your reputation.",
       cta: "Try it now",
       secondaryCta: "See How It Works",
@@ -231,7 +231,7 @@ export const translations = {
     hero: {
       title: "Αγχώνεσαι με τις κριτικές στο Airbnb;",
       titleHighlight: "Απάντησε έξυπνα και ενίσχυσε τη φήμη σου τώρα!",
-      subtitle: "Έξυπνες, επαγγελματικές και δίκαιες απαντήσεις με τεχνητή νοημοσύνη που προστατεύουν τη φήμη σου, εξοικονομούν χρόνο και σε βοηθούν να διαχειριστείς ακόμη και τις πιο δύσκολες ή άδικες κριτικές — χωρίς άγχος και χωρίς αμυντικό τόνο.",
+      subtitle: "Έξυπνες, επαγγελματικές και δίκαιες απαντήσεις με τεχνητή νοημοσύνη που εξοικονομούν χρόνο και σε βοηθούν να διαχειριστείς ακόμη και τις πιο δύσκολες ή άδικες κριτικές — χωρίς άγχος και χωρίς αμυντικό τόνο. Ήρεμη και δομημένη φρασεολογία, την οποία μπορείς να υποβάλεις με σιγουριά στην Airbnb για αιτήματα αφαίρεσης άδικων αξιολογήσεων.",
       supporting: "Το GuestSense καταλαβαίνει τοπικό context, εντοπίζει αδικίες, διατηρεί σταθερό ύφος και απαντά με φυσικότητα στη γλώσσα του επισκέπτη.",
       cta: "Δοκίμασέ το τώρα",
       secondaryCta: "Δες Πώς Λειτουργεί",
