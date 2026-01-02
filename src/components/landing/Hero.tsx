@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Calendar, Copy, ThumbsUp, ThumbsDown, Info } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import { appUrl } from "@/lib/utils";
 
@@ -59,32 +59,79 @@ const Hero = () => {
                   </div>
                 </div>
                 {/* App Content */}
-                <div className="p-6 sm:p-8 bg-background">
-                  <div className="space-y-4">
-                    <div className="bg-muted rounded-lg p-4">
-                      <p className="text-sm font-medium text-foreground mb-2">
-                        {t.hero.guestReview}
-                      </p>
-                      <p className="text-sm text-muted-foreground text-justify">
-                        {t.hero.guestReviewText}
-                      </p>
-                    </div>
-                    <div className="bg-primary/10 rounded-lg p-4 border border-primary/20">
-                      <p className="text-sm font-medium text-foreground mb-2">
-                        {t.hero.aiReply}
-                      </p>
-                      <p className="text-sm text-muted-foreground text-justify">
-                        {t.hero.aiReplyText}
+                <div className="p-6 bg-background space-y-5">
+                  {/* Guest Review Input */}
+                  <div>
+                    <label className="text-sm font-medium text-foreground mb-2 block">
+                      {t.hero.mockup.guestReviewLabel}
+                    </label>
+                    <div className="bg-muted border border-border rounded-lg p-3 min-h-[100px]">
+                      <p className="text-sm text-muted-foreground">
+                        {t.hero.mockup.guestReviewPlaceholder}
                       </p>
                     </div>
-                    <div className="flex gap-2">
-                      <div className="h-9 bg-primary rounded-md flex-1 flex items-center justify-center text-primary-foreground text-sm font-medium">
-                        {t.hero.copyReply}
+                  </div>
+
+                  {/* Date of Stay Input */}
+                  <div>
+                    <label className="text-sm font-medium text-foreground mb-2 flex items-center gap-1">
+                      {t.hero.mockup.dateOfStayLabel}
+                      <Info className="h-3.5 w-3.5 text-muted-foreground" />
+                    </label>
+                    <div className="bg-muted border border-border rounded-lg px-3 py-2.5 flex items-center justify-between">
+                      <span className="text-sm text-muted-foreground">04-01-2026</span>
+                      <Calendar className="h-4 w-4 text-muted-foreground" />
+                    </div>
+                  </div>
+
+                  {/* Submit Button */}
+                  <Button className="w-full" size="lg">
+                    {t.hero.mockup.tryNewResponse}
+                  </Button>
+
+                  {/* Suggested Reply Card */}
+                  <div className="bg-card border border-border rounded-lg p-4 shadow-sm">
+                    <div className="flex items-start justify-between mb-1">
+                      <div>
+                        <h4 className="text-sm font-semibold text-foreground">
+                          {t.hero.mockup.suggestedReplyTitle}
+                        </h4>
+                        <p className="text-xs text-muted-foreground">
+                          {t.hero.mockup.suggestedReplySubtitle}
+                        </p>
                       </div>
-                      <div className="h-9 bg-muted rounded-md px-4 flex items-center text-sm text-muted-foreground">
-                        {t.hero.regenerate}
-                      </div>
+                      <button className="text-muted-foreground hover:text-foreground transition-colors">
+                        <Copy className="h-4 w-4" />
+                      </button>
                     </div>
+                    <div className="flex items-center gap-2 my-2">
+                      <span className="text-xs text-muted-foreground">{t.hero.mockup.wasHelpful}</span>
+                      <ThumbsUp className="h-4 w-4 text-chart-4 cursor-pointer hover:scale-110 transition-transform" />
+                      <ThumbsDown className="h-4 w-4 text-chart-4 cursor-pointer hover:scale-110 transition-transform" />
+                    </div>
+                    <p className="text-sm text-primary">
+                      {t.hero.mockup.suggestedReplyText}
+                    </p>
+                  </div>
+
+                  {/* Evidence Card */}
+                  <div className="bg-card border border-border rounded-lg p-4 shadow-sm">
+                    <div className="flex items-start justify-between mb-1">
+                      <div>
+                        <h4 className="text-sm font-semibold text-foreground">
+                          {t.hero.mockup.evidenceTitle}
+                        </h4>
+                        <p className="text-xs text-muted-foreground">
+                          {t.hero.mockup.evidenceSubtitle}
+                        </p>
+                      </div>
+                      <button className="text-muted-foreground hover:text-foreground transition-colors">
+                        <Copy className="h-4 w-4" />
+                      </button>
+                    </div>
+                    <p className="text-sm text-primary mt-2">
+                      {t.hero.mockup.evidenceText}
+                    </p>
                   </div>
                 </div>
               </div>
