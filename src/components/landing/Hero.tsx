@@ -114,15 +114,15 @@ const Hero = () => {
                     </p>
                   </div>
 
-                  {/* Evidence Card */}
+                  {/* Dispute Card */}
                   <div className="bg-card border border-border rounded-lg p-4 shadow-sm">
                     <div className="flex items-start justify-between mb-1">
                       <div>
                         <h4 className="text-sm font-semibold text-foreground">
-                          {t.hero.mockup.evidenceTitle}
+                          {t.hero.mockup.disputeTitle}
                         </h4>
                         <p className="text-xs text-muted-foreground">
-                          {t.hero.mockup.evidenceSubtitle}
+                          {t.hero.mockup.disputeSubtitle}
                         </p>
                       </div>
                       <button className="text-muted-foreground hover:text-foreground transition-colors">
@@ -130,7 +130,7 @@ const Hero = () => {
                       </button>
                     </div>
                     <p className="text-sm text-primary mt-2">
-                      {t.hero.mockup.evidenceText}
+                      {t.hero.mockup.disputeText}
                     </p>
                   </div>
                 </div>
