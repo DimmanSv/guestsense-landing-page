@@ -32,7 +32,7 @@ export const translations = {
       items: [
         {
           title: "Reputation Protection",
-          description: "Every reply is crafted to protect your host rating and avoid escalation. No defensive language, no risky phrases.",
+          description: "Calm, structured, dispute‑ready phrasing you can confidently submit to Airbnb for review‑removal requests — especially when dealing with unfair or inaccurate reviews.",
         },
         {
           title: "Save Hours Weekly",
@@ -250,7 +250,7 @@ export const translations = {
       items: [
         {
           title: "Προστασία Φήμης",
-          description: "Κάθε απάντηση είναι σχεδιασμένη για να προστατεύει τη βαθμολογία σας και να αποφεύγει κλιμάκωση.",
+          description: "Ήρεμη και δομημένη φρασεολογία, την οποία μπορείτε να υποβάλετε με σιγουριά στην Airbnb για αιτήματα αφαίρεσης αξιολογήσεων — ιδιαίτερα όταν αντιμετωπίζετε άδικες ή ανακριβείς κριτικές.",
         },
         {
           title: "Εξοικονόμηση Χρόνου",
