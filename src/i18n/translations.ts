@@ -124,7 +124,7 @@ export const translations = {
     },
     // Why Host-Trained Section
     hostVsGeneric: {
-      title: "Why GuestSense outperforms generic AI",
+      title: "Why GuestSense outperforms generic AI tools",
       subtitle: "Purpose‑built for hosting: context‑aware, calm, and platform‑safe.",
       points: [
         {
@@ -149,8 +149,8 @@ export const translations = {
         },
       ],
       table: {
-        genericHeader: "Generic AI",
-        hostHeader: "Host‑Trained AI Tool",
+        genericHeader: "Generic AI Tools",
+        hostHeader: "GuestSense",
         rows: [
           {
             label: "Tone Safety",
@@ -367,27 +367,27 @@ export const translations = {
         },
       ],
       table: {
-        genericHeader: "Generic AI",
-        hostHeader: "Εξειδικευμένο Εργαλείο για Οικοδεσπότες",
+        genericHeader: "Κοινά Εργαλεία AI",
+        hostHeader: "GuestSense",
         rows: [
           {
             label: "Ασφάλεια Τόνου",
-            generic: "Μπορεί να ακούγεται αμυντικό ή υπερβολικά απολογητικό.",
+            generic: "Μπορεί να ακούγονται αμυντικά ή υπερβολικά απολογητικά.",
             host: "Ουδέτερο, μετρημένο και αποκλιμακωτικό εξ ορισμού.",
           },
           {
             label: "Δικαιοσύνη",
-            generic: "Ασταθές· μπορεί να υπερ‑αντιδρά ή να αποδίδει ευθύνη.",
+            generic: "Ασταθής· μπορεί να υπερ‑αντιδρούν ή να αποδίδουν ευθύνη.",
             host: "Ισορροπημένο· αναγνωρίζει χωρίς να αποδίδει ευθύνη και προστατεύει τη φήμη.",
           },
           {
             label: "Κανόνες Πλατφόρμας",
-            generic: "Δεν είναι βελτιστοποιημένο για οδηγίες πλατφόρμας φιλοξενίας.",
+            generic: "Δεν είναι βελτιστοποιημένα για οδηγίες πλατφόρμας φιλοξενίας.",
             host: "Ευθυγραμμίζεται με πολιτικές πλατφόρμας και εθιμοτυπία κριτικών.",
           },
           {
             label: "Μήκος Απάντησης",
-            generic: "Συχνά μακροσκελές και διάχυτο.",
+            generic: "Συχνά μακροσκελη και διάχυτα.",
             host: "Συνοπτικό, ευανάγνωστο και με σωστό μέγεθος για κριτικές.",
           },
           {
