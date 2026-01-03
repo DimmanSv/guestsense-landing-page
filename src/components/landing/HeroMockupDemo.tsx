@@ -3,14 +3,23 @@ import { Calendar, Copy, ThumbsUp, ThumbsDown, Info, MousePointer2 } from "lucid
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/i18n/LanguageContext";
 
-// Demo content
-const DEMO_DATA = {
+// Demo content - language-specific
+const DEMO_DATA_EN = {
+  streetAddress: "Glyfada",
+  city: "Athens",
+  guestReview: "I didn't like the area, it was noisy, so I'm giving the host a low rating.",
+  date: "04-01-2026",
+  suggestedReply: "Thank you for sharing your thoughts about your stay. Glyfada is a lively suburb of Athens, which can lead to some local noise during busy times. The area's vibrant character is appreciated by many guests, but we understand preferences may vary. Please reach out directly if there's anything more we can do to improve for future visitors.",
+  disputeText: "This guest's low rating is based on neighborhood noise, which is outside the host's control, and we respectfully request Airbnb's review for potential removal."
+};
+
+const DEMO_DATA_EL = {
   streetAddress: "Glyfada",
   city: "Athens",
   guestReview: "Δεν μου άρεσε η περιοχή, είχε θόρυβο, γι' αυτό δίνω χαμηλή βαθμολογία στον οικοδεσπότη.",
   date: "04-01-2026",
   suggestedReply: "Ευχαριστούμε που μοιραστήκατε τις σκέψεις σας για τη διαμονή σας. Η Γλυφάδα είναι ένα ζωντανό προάστιο της Αθήνας, που μπορεί να έχει τοπικό θόρυβο σε ώρες αιχμής. Ο ζωντανός χαρακτήρας της περιοχής εκτιμάται από πολλούς επισκέπτες, αλλά κατανοούμε ότι οι προτιμήσεις διαφέρουν.",
-  disputeText: "Η χαμηλή βαθμολογία αυτού του επισκέπτη βασίζεται στον θόρυβο της γειτονιάς, ο οποίος είναι εκτός ελέγχου του οικοδεσπότη, και εμείς σεβαστά ζητούμε την αξιολόγηση της Airbnb για πιθανή αφαίρεση."
+  disputeText: "Η χαμηλή βαθμολογία αυτού του επισκέπτη βασίζεται στον θόρυβο της γειτονιάς, ο οποίος είναι εκτός ελέγχου του οικοδεσπότη, και ζητάμε ευγενικά την αξιολόγηση της Airbnb για πιθανή αφαίρεση."
 };
 
 type AnimationStep = 
@@ -32,18 +41,21 @@ type AnimationStep =
   | "show-results"
   | "complete";
 
-// Field positions (relative percentages within the mockup)
+// Field positions (relative percentages within the mockup) - adjusted for better cursor alignment
 const POSITIONS = {
-  "address": { x: 25, y: 18 },
-  "city": { x: 75, y: 18 },
-  "review": { x: 50, y: 38 },
-  "date": { x: 50, y: 55 },
-  "button": { x: 50, y: 68 },
+  "address": { x: 25, y: 22 },
+  "city": { x: 75, y: 22 },
+  "review": { x: 50, y: 42 },
+  "date": { x: 50, y: 60 },
+  "button": { x: 50, y: 75 },
   "idle": { x: 85, y: 5 }
 };
 
 const HeroMockupDemo = () => {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+  
+  // Select demo data based on language
+  const DEMO_DATA = language === "el" ? DEMO_DATA_EL : DEMO_DATA_EN;
   
   const [step, setStep] = useState<AnimationStep>("idle");
   const [cursorPos, setCursorPos] = useState(POSITIONS.idle);
@@ -145,10 +157,11 @@ const HeroMockupDemo = () => {
         break;
       
       case "type-review":
-        // Faster typing for the longer review text
-        cleanup = typeText(DEMO_DATA.guestReview, setGuestReview, () => {
-          setTimeout(() => setStep("move-to-date"), 400);
-        }, 25);
+        // Paste animation - show text appearing all at once with a brief delay
+        setTimeout(() => {
+          setGuestReview(DEMO_DATA.guestReview);
+          setTimeout(() => setStep("move-to-date"), 600);
+        }, 200);
         break;
       
       case "move-to-date":
@@ -330,10 +343,9 @@ const HeroMockupDemo = () => {
             {t.hero.mockup.tryNewResponse}
           </Button>
 
-          {/* Results Section */}
-          <div className={`space-y-4 transition-all duration-500 ${
-            showResults ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"
-          }`}>
+          {/* Results Section - only takes space when visible */}
+          {showResults && (
+          <div className="space-y-4 animate-fade-in">
             {/* Suggested Reply Card */}
             <div className="bg-card border border-border rounded-lg p-4 shadow-sm">
               <div className="flex items-start justify-between mb-1">
@@ -379,6 +391,7 @@ const HeroMockupDemo = () => {
               </p>
             </div>
           </div>
+          )}
         </div>
       </div>
       
