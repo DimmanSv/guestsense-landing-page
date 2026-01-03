@@ -13,7 +13,7 @@ const Footer = () => {
             <img
               src="/footericon.png"
               alt="UpRevue"
-              className="h-32 w-auto"
+              className="h-32 w-auto pl-[31px]"
             />
             <span className="text-background/70">
               Smart Replies - Boost Your Listing's Reputation
