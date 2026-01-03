@@ -132,6 +132,14 @@
   .animation-delay-400 {
     animation-delay: 400ms;
   }
+
+  /* Brand logo mask that colors from current text color */
+  .brand-logo {
+    background-color: currentColor;
+    display: inline-block;
+    -webkit-mask: url('/brand-logo.png') no-repeat center / contain;
+    mask: url('/brand-logo.png') no-repeat center / contain;
+  }
 }
 
 @keyframes fade-in {
