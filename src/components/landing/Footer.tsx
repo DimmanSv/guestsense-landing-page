@@ -21,7 +21,7 @@ const Footer = () => {
           </div>
 
           {/* Links */}
-          <div>
+          <div className="md:justify-self-end md:ml-4">
             <h4 className="font-semibold mb-4">{t.footer.product}</h4>
             <ul className="space-y-2">
               <li>
@@ -44,7 +44,7 @@ const Footer = () => {
           </div>
 
           {/* Legal */}
-          <div>
+          <div className="md:justify-self-end">
             <h4 className="font-semibold mb-4">{t.footer.legal}</h4>
             <ul className="space-y-2">
               <li>
