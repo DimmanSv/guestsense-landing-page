@@ -21,7 +21,7 @@ const Footer = () => {
           </div>
 
           {/* Links */}
-          <div className="md:justify-self-end md:ml-4">
+          <div className="md:justify-self-end md:ml-4 md:translate-x-12 lg:translate-x-16">
             <h4 className="font-semibold mb-4">{t.footer.product}</h4>
             <ul className="space-y-2">
               <li>
