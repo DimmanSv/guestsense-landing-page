@@ -8,13 +8,16 @@ const Footer = () => {
     <footer className="bg-foreground text-background py-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-4 gap-8">
-          {/* Brand image */}
-          <div className="md:col-span-2 flex items-start">
+          {/* Brand image + tagline text next to icon */}
+          <div className="md:col-span-2 flex items-center gap-4 md:-ml-8">
             <img
               src="/footericon.png"
               alt="UpRevue"
               className="h-32 w-auto"
             />
+            <span className="text-background/70">
+              Smart Replies - Boost Your Listing's Reputation
+            </span>
           </div>
 
           {/* Links */}
