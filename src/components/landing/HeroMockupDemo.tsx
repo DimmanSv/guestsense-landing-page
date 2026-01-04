@@ -45,7 +45,11 @@ const POSITIONS = {
   "idle": { x: 85, y: 5 }
 };
 
-const HeroMockupDemo = () => {
+interface HeroMockupDemoProps {
+  isPlaying?: boolean;
+}
+
+const HeroMockupDemo = ({ isPlaying = true }: HeroMockupDemoProps) => {
   const { t, language } = useLanguage();
   
   // Select demo data based on language
@@ -59,6 +63,7 @@ const HeroMockupDemo = () => {
   const [showResults, setShowResults] = useState(false);
   const [activeField, setActiveField] = useState<string | null>(null);
   const [isClicking, setIsClicking] = useState(false);
+  const [hasStarted, setHasStarted] = useState(false);
 
   // Update field values when language changes (translate on switch)
   useEffect(() => {
@@ -102,14 +107,16 @@ const HeroMockupDemo = () => {
     }, 200);
   }, []);
 
-  // Main animation sequence
+  // Start animation when isPlaying becomes true
   useEffect(() => {
-    const startDelay = setTimeout(() => {
-      setStep("move-to-review");
-    }, 1500);
-
-    return () => clearTimeout(startDelay);
-  }, []);
+    if (isPlaying && !hasStarted) {
+      const startDelay = setTimeout(() => {
+        setHasStarted(true);
+        setStep("move-to-review");
+      }, 1500);
+      return () => clearTimeout(startDelay);
+    }
+  }, [isPlaying, hasStarted]);
 
   useEffect(() => {
     let cleanup: (() => void) | undefined;
@@ -183,7 +190,7 @@ const HeroMockupDemo = () => {
         break;
       
       case "complete":
-        // Reset after delay to loop the animation
+        // Reset after delay to loop the animation (only if still visible)
         setTimeout(() => {
           setCity("");
           setRegion("");
@@ -192,13 +199,15 @@ const HeroMockupDemo = () => {
           setActiveField(null);
           setCursorPos(POSITIONS.idle);
           setStep("idle");
-          setTimeout(() => setStep("move-to-review"), 2000);
+          if (isPlaying) {
+            setTimeout(() => setStep("move-to-review"), 2000);
+          }
         }, 8000);
         break;
     }
 
     return cleanup;
-  }, [step, moveCursor, simulateClick, typeText, DEMO_DATA]);
+  }, [step, moveCursor, simulateClick, typeText, DEMO_DATA, isPlaying]);
 
   // Get button label based on whether results are shown
   const getButtonLabel = () => {

@@ -1,14 +1,33 @@
 import { ClipboardPaste, Wand2, Send } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import HeroMockupDemo from "./HeroMockupDemo";
+import { useEffect, useRef, useState } from "react";
 
 const icons = [ClipboardPaste, Wand2, Send];
 
 const HowItWorks = () => {
   const { t } = useLanguage();
+  const sectionRef = useRef<HTMLDivElement>(null);
+  const [isVisible, setIsVisible] = useState(false);
+
+  // Intersection Observer to detect when section is visible
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        setIsVisible(entry.isIntersecting);
+      },
+      { threshold: 0.2 }
+    );
+
+    if (sectionRef.current) {
+      observer.observe(sectionRef.current);
+    }
+
+    return () => observer.disconnect();
+  }, []);
 
   return (
-    <section id="how-it-works" className="py-16 md:py-24 bg-muted/30">
+    <section ref={sectionRef} id="how-it-works" className="py-16 md:py-24 bg-muted/30">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12 md:mb-16 animate-fade-in-up">
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
@@ -23,7 +42,7 @@ const HowItWorks = () => {
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           {/* Left: Animated Demo Video */}
           <div className="animate-fade-in-up order-2 lg:order-1">
-            <HeroMockupDemo />
+            <HeroMockupDemo isPlaying={isVisible} />
           </div>
 
           {/* Right: Vertical Steps */}

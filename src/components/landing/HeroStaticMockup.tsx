@@ -8,7 +8,7 @@ const HeroStaticMockup = () => {
   return (
     <div className="relative">
       {/* Browser Mockup */}
-      <div className="bg-card rounded-xl shadow-2xl border border-border overflow-hidden w-full sm:max-w-md mx-auto lg:mx-0">
+      <div className="bg-card rounded-xl shadow-2xl border border-border overflow-hidden w-full sm:max-w-lg mx-auto lg:mx-0">
         {/* Browser Header */}
         <div className="bg-muted px-4 py-3 flex items-center space-x-2 border-b border-border">
           <div className="flex space-x-2">
