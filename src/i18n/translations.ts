@@ -212,6 +212,12 @@ export const translations = {
       terms: "Terms of Service",
       copyright: "UpRevue. All rights reserved.",
     },
+    // Cookie Banner
+    cookieBanner: {
+      text: "We use essential cookies and privacy‑friendly analytics — no tracking or advertising cookies.",
+      ok: "OK",
+      ariaLabel: "Cookie notice",
+    },
     // Privacy Policy Page
     privacyPage: {
       title: "Privacy Policy",
@@ -519,6 +525,12 @@ export const translations = {
       privacy: "Πολιτική Απορρήτου",
       terms: "Όροι Χρήσης",
       copyright: "UpRevue. Με επιφύλαξη παντός δικαιώματος.",
+    },
+    // Cookie Banner
+    cookieBanner: {
+      text: "Χρησιμοποιούμε απαραίτητα cookies και ανάλυση φιλική προς την ιδιωτικότητα — χωρίς παρακολούθηση ή διαφημιστικά cookies.",
+      ok: "ΟΚ",
+      ariaLabel: "Ειδοποίηση cookies",
     },
     // Privacy Policy Page
     privacyPage: {
