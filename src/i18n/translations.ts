@@ -15,6 +15,7 @@ export const translations = {
       titleHighlight: "Reply smart and boost your reputation now!",
       subtitle: "Smart, professional, and fair AI‑generated responses that save you time and help you handle even the most difficult or unfair reviews — without stress and without a defensive tone.",
       supporting: "UpRevue understands local context, detects unfairness, maintains a consistent tone, and replies in the guest's language to strengthen your reputation.",
+      availabilityBadge: "🇬🇷 Currently trained only for Greece",
       cta: "Try it now",
       secondaryCta: "See How It Works",
       trusted: "Free for now",
@@ -200,7 +201,7 @@ export const translations = {
     },
     // Footer
     footer: {
-      tagline: "AI-powered review responses that protect your reputation, save time, and keep you professionally composed.",
+      tagline: "Smart Replies - Strong Reputation",
       product: "Product",
       legal: "Legal",
       privacy: "Privacy Policy",
@@ -246,6 +247,7 @@ export const translations = {
       titleHighlight: "Απάντησε έξυπνα και ενίσχυσε τη φήμη σου τώρα!",
       subtitle: "Έξυπνες, επαγγελματικές και δίκαιες απαντήσεις με τεχνητή νοημοσύνη που εξοικονομούν χρόνο και σε βοηθούν να διαχειριστείς ακόμη και τις πιο δύσκολες ή άδικες κριτικές — χωρίς άγχος και χωρίς αμυντικό τόνο.",
       supporting: "Το UpRevue καταλαβαίνει τοπικό context, εντοπίζει αδικίες, διατηρεί σταθερό ύφος και απαντά με φυσικότητα στη γλώσσα του επισκέπτη.",
+        availabilityBadge: "🇬🇷 Εκπαιδευμένο μόνο για Ελλάδα για την ώρα",
       cta: "Δοκίμασέ το τώρα",
       secondaryCta: "Δες Πώς Λειτουργεί",
       trusted: "Δωρεάν για τώρα",
@@ -431,7 +433,7 @@ export const translations = {
     },
     // Footer
     footer: {
-      tagline: "Απαντήσεις κριτικών με τεχνητή νοημοσύνη που προστατεύουν τη φήμη σου και εξοικονομούν χρόνο.",
+      tagline: "Έξυπνες Απαντήσεις - Ισχυρή Φήμη",
       product: "Προϊόν",
       legal: "Νομικά",
       privacy: "Πολιτική Απορρήτου",

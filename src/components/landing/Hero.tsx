@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/button";
+import { Badge } from "@/components/ui/badge";
 import { ArrowRight } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import { appUrl } from "@/lib/utils";
@@ -13,10 +14,13 @@ const Hero = () => {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left Content */}
           <div className="animate-fade-in-up">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-2">
               {t.hero.title}{" "}
               <span className="text-primary">{t.hero.titleHighlight}</span>
             </h1>
+            <Badge variant="outline" className="mb-6">
+              {t.hero.availabilityBadge}
+            </Badge>
             <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-xl text-justify">
               {t.hero.subtitle}
             </p>

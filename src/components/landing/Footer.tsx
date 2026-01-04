@@ -1,4 +1,5 @@
 import { useLanguage } from "@/i18n/LanguageContext";
+import { Badge } from "@/components/ui/badge";
 import { Link } from "react-router-dom";
 
 const Footer = () => {
@@ -8,16 +9,21 @@ const Footer = () => {
     <footer className="bg-foreground text-background py-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid md:grid-cols-4 gap-8">
-          {/* Brand image + tagline text next to icon */}
+          {/* Brand image + tagline with availability badge */}
           <div className="md:col-span-2 flex items-center gap-4 md:-ml-8">
             <img
               src="/footericon.png"
               alt="UpRevue"
               className="h-32 w-auto pl-[31px]"
             />
-            <span className="text-background/70">
-              Smart Replies - Boost Your Listing's Reputation
-            </span>
+            <div className="flex flex-col items-start">
+              <span className="text-background/70">
+                {t.footer.tagline}
+              </span>
+              <Badge variant="outline" className="mt-2 text-background/70 border-none pl-0 pr-2 py-0">
+                {t.hero.availabilityBadge}
+              </Badge>
+            </div>
           </div>
 
           {/* Links */}
@@ -74,6 +80,8 @@ const Footer = () => {
             </ul>
           </div>
         </div>
+
+        
 
         <div className="border-t border-background/20 mt-8 pt-8 text-center">
           <p className="text-background/60 text-sm">
