@@ -70,6 +70,14 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
+                <Link
+                  to="/cookies-policy"
+                  className="text-background/70 hover:text-background transition-colors"
+                >
+                  {t.footer.cookies}
+                </Link>
+              </li>
+              <li>
                 <a
                   href="mailto:info@uprevue.com"
                   className="text-background/70 hover:text-background transition-colors"
