@@ -16,8 +16,8 @@ const Index = () => {
       <main>
         <Hero />
         <Features />
-        <WhyHostTrained />
         <HowItWorks />
+        <WhyHostTrained />
         <Testimonials />
         <FAQ />
         <CTA />
