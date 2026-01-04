@@ -128,6 +128,10 @@ export const translations = {
           question: "Is my data secure?",
           answer: "Guest reviews are processed securely and are never stored unless the user interacts with them. If the user clicks 'Like' or flags a review as unfair, we store that review in the database to support quality, accuracy and analytics. Data is never shared with third parties.",
         },
+        {
+          question: "Which countries is the model trained for?",
+          answer: "The UpRevue model is currently trained only for Greece, so it understands the tone, patterns, and nuances of Greek guest reviews with high accuracy. The service works globally, but the optimization is focused on Greece for now.",
+        },
       ],
     },
     // CTA
@@ -359,6 +363,10 @@ export const translations = {
         {
           question: "Είναι ασφαλή τα δεδομένα μου;",
           answer: "Οι κριτικές επισκεπτών επεξεργάζονται με ασφάλεια και δεν αποθηκεύονται, εκτός αν αλληλεπιδράσεις μαζί τους. Αν κάνεις «Μου αρέσει» ή επισημάνεις μια κριτική ως άδικη, αποθηκεύουμε την κριτική για σκοπούς ποιότητας, ακρίβειας και αναλυτικών μετρήσεων. Τα δεδομένα δεν κοινοποιούνται ποτέ σε τρίτους.",
+        },
+        {
+          question: "Για ποιες χώρες είναι εκπαιδευμένο το μοντέλο;",
+          answer: "Το μοντέλο του UpRevue είναι προς το παρόν εκπαιδευμένο μόνο για την Ελλάδα, ώστε να κατανοεί τον τόνο, τα μοτίβα και τις λεπτές αποχρώσεις των ελληνικών κριτικών με υψηλή ακρίβεια. Η υπηρεσία λειτουργεί παγκοσμίως, όμως η βελτιστοποίηση εστιάζει στην Ελλάδα προς το παρόν.",
         },
       ],
     },
