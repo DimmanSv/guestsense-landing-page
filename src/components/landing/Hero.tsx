@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import { appUrl } from "@/lib/utils";
-import HeroMockupDemo from "./HeroMockupDemo";
+import HeroStaticMockup from "./HeroStaticMockup";
 
 const Hero = () => {
   const { t } = useLanguage();
@@ -41,9 +41,9 @@ const Hero = () => {
             </p>
           </div>
 
-          {/* Right Content - Animated Mockup Demo */}
+          {/* Right Content - Static Mockup */}
           <div className="animate-fade-in-up animation-delay-200">
-            <HeroMockupDemo />
+            <HeroStaticMockup />
           </div>
         </div>
       </div>

@@ -1,21 +1,21 @@
 import { useState, useEffect, useCallback } from "react";
-import { Calendar, Copy, ThumbsUp, ThumbsDown, Info, MousePointer2 } from "lucide-react";
+import { Copy, ThumbsUp, ThumbsDown, Info, MousePointer2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/i18n/LanguageContext";
 
 // Demo content - language-specific
 const DEMO_DATA_EN = {
   city: "Athens",
+  region: "Glyfada",
   guestReview: "I didn't like the area, it was noisy, so I'm giving the host a low rating.",
-  date: "04-01-2026",
   suggestedReply: "Thank you for sharing your thoughts about your stay. Glyfada is a lively suburb of Athens, which can lead to some local noise during busy times. The area's vibrant character is appreciated by many guests, but we understand preferences may vary. Please reach out directly if there's anything more we can do to improve for future visitors.",
   disputeText: "This guest's low rating is based on neighborhood noise, which is outside the host's control, and we respectfully request Airbnb's review for potential removal."
 };
 
 const DEMO_DATA_EL = {
   city: "Αθήνα",
+  region: "Γλυφάδα",
   guestReview: "Δεν μου άρεσε η περιοχή, είχε θόρυβο, γι' αυτό δίνω χαμηλή βαθμολογία στον οικοδεσπότη.",
-  date: "04-01-2026",
   suggestedReply: "Ευχαριστούμε που μοιραστήκατε τις σκέψεις σας για τη διαμονή σας. Η Γλυφάδα είναι ένα ζωντανό προάστιο της Αθήνας, που μπορεί να έχει τοπικό θόρυβο σε ώρες αιχμής. Ο ζωντανός χαρακτήρας της περιοχής εκτιμάται από πολλούς επισκέπτες, αλλά κατανοούμε ότι οι προτιμήσεις διαφέρουν.",
   disputeText: "Η χαμηλή βαθμολογία αυτού του επισκέπτη βασίζεται στον θόρυβο της γειτονιάς, ο οποίος είναι εκτός ελέγχου του οικοδεσπότη, και ζητάμε ευγενικά την αξιολόγηση της Airbnb για πιθανή αφαίρεση."
 };
@@ -28,9 +28,9 @@ type AnimationStep =
   | "move-to-city"
   | "click-city"
   | "type-city"
-  | "move-to-date"
-  | "click-date"
-  | "select-date"
+  | "move-to-region"
+  | "click-region"
+  | "fill-region"
   | "move-to-button"
   | "click-button"
   | "show-results"
@@ -40,7 +40,7 @@ type AnimationStep =
 const POSITIONS = {
   "review": { x: 50, y: 28 },
   "city": { x: 25, y: 58 },
-  "date": { x: 75, y: 58 },
+  "region": { x: 75, y: 58 },
   "button": { x: 50, y: 78 },
   "idle": { x: 85, y: 5 }
 };
@@ -54,8 +54,8 @@ const HeroMockupDemo = () => {
   const [step, setStep] = useState<AnimationStep>("idle");
   const [cursorPos, setCursorPos] = useState(POSITIONS.idle);
   const [city, setCity] = useState("");
+  const [region, setRegion] = useState("");
   const [guestReview, setGuestReview] = useState("");
-  const [dateValue, setDateValue] = useState("");
   const [showResults, setShowResults] = useState(false);
   const [activeField, setActiveField] = useState<string | null>(null);
   const [isClicking, setIsClicking] = useState(false);
@@ -63,6 +63,7 @@ const HeroMockupDemo = () => {
   // Update field values when language changes (translate on switch)
   useEffect(() => {
     if (city) setCity(DEMO_DATA.city);
+    if (region) setRegion(DEMO_DATA.region);
     if (guestReview) setGuestReview(DEMO_DATA.guestReview);
   }, [language]);
 
@@ -143,25 +144,26 @@ const HeroMockupDemo = () => {
       
       case "type-city":
         cleanup = typeText(DEMO_DATA.city, setCity, () => {
-          setTimeout(() => setStep("move-to-date"), 300);
+          setTimeout(() => setStep("move-to-region"), 300);
         });
         break;
       
-      case "move-to-date":
+      case "move-to-region":
         setActiveField(null);
-        moveCursor("date", () => setStep("click-date"));
+        moveCursor("region", () => setStep("click-region"));
         break;
       
-      case "click-date":
-        setActiveField("date");
-        simulateClick(() => setStep("select-date"));
+      case "click-region":
+        setActiveField("region");
+        simulateClick(() => setStep("fill-region"));
         break;
       
-      case "select-date":
+      case "fill-region":
+        // Auto-fill region with "Glyfada" instantly
         setTimeout(() => {
-          setDateValue(DEMO_DATA.date);
+          setRegion(DEMO_DATA.region);
           setTimeout(() => setStep("move-to-button"), 500);
-        }, 400);
+        }, 200);
         break;
       
       case "move-to-button":
@@ -184,8 +186,8 @@ const HeroMockupDemo = () => {
         // Reset after delay to loop the animation
         setTimeout(() => {
           setCity("");
+          setRegion("");
           setGuestReview("");
-          setDateValue("");
           setShowResults(false);
           setActiveField(null);
           setCursorPos(POSITIONS.idle);
@@ -282,19 +284,23 @@ const HeroMockupDemo = () => {
               </div>
             </div>
 
-            {/* Date of Stay Input */}
+            {/* Region Field */}
             <div>
               <label className="text-xs font-medium text-foreground mb-1 flex items-center gap-1">
-                {t.hero.mockup.dateOfStayLabel}
+                {t.hero.mockup.regionLabel}
                 <Info className="h-3 w-3 text-muted-foreground" />
               </label>
-              <div className={`bg-muted border rounded-lg px-3 py-2 flex items-center justify-between transition-all duration-200 ${
-                activeField === "date" ? "border-primary ring-2 ring-primary/20" : "border-border"
+              <div className={`bg-muted border rounded-lg px-3 py-2 transition-all duration-200 ${
+                activeField === "region" ? "border-primary ring-2 ring-primary/20" : "border-border"
               }`}>
-                <span className={`text-sm ${dateValue ? "text-foreground" : "text-muted-foreground"}`}>
-                  {dateValue || "DD-MM-YYYY"}
+                <span className="text-sm">
+                  {region || (
+                    <span className="text-muted-foreground">{t.hero.mockup.regionPlaceholder}</span>
+                  )}
+                  {activeField === "region" && (
+                    <span className="inline-block w-0.5 h-4 bg-primary ml-0.5 animate-pulse" />
+                  )}
                 </span>
-                <Calendar className="h-4 w-4 text-muted-foreground" />
               </div>
             </div>
           </div>
