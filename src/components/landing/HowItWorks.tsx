@@ -40,7 +40,30 @@ const HowItWorks = () => {
 
         {/* Fixed-height Mockup Container with Video + Steps */}
         <div className="animate-fade-in-up">
-          <div className="relative bg-card border border-border rounded-2xl shadow-xl overflow-hidden h-[500px] md:h-[720px]">
+          {/* Mobile Steps - Above mockup container */}
+          <div className="lg:hidden mb-4 border border-border rounded-xl bg-muted/30 p-4">
+            <div className="flex justify-around">
+              {t.howItWorks.steps.map((step, index) => {
+                const Icon = icons[index];
+                const stepNumber = String(index + 1).padStart(2, "0");
+                return (
+                  <div key={index} className="flex flex-col items-center text-center max-w-[100px]">
+                    <div className="relative mb-2">
+                      <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+                        <Icon className="h-4 w-4 text-primary" />
+                      </div>
+                      <span className="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-primary text-primary-foreground text-[8px] font-bold flex items-center justify-center">
+                        {stepNumber}
+                      </span>
+                    </div>
+                    <h3 className="text-xs font-semibold text-foreground">{step.title}</h3>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="relative bg-card border border-border rounded-2xl shadow-xl overflow-hidden h-[620px] md:h-[720px]">
             <div className="grid lg:grid-cols-[1fr,320px] h-full">
               {/* Left: Animated Demo Video */}
               <div className="flex items-center justify-center p-6 lg:p-8 h-full overflow-hidden">
@@ -86,29 +109,6 @@ const HowItWorks = () => {
                   );
                 })}
               </div>
-            </div>
-          </div>
-
-          {/* Mobile Steps - Outside mockup container */}
-          <div className="lg:hidden mt-6">
-            <div className="flex justify-around">
-              {t.howItWorks.steps.map((step, index) => {
-                const Icon = icons[index];
-                const stepNumber = String(index + 1).padStart(2, "0");
-                return (
-                  <div key={index} className="flex flex-col items-center text-center max-w-[100px]">
-                    <div className="relative mb-2">
-                      <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
-                        <Icon className="h-4 w-4 text-primary" />
-                      </div>
-                      <span className="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-primary text-primary-foreground text-[8px] font-bold flex items-center justify-center">
-                        {stepNumber}
-                      </span>
-                    </div>
-                    <h3 className="text-xs font-semibold text-foreground">{step.title}</h3>
-                  </div>
-                );
-              })}
             </div>
           </div>
         </div>
