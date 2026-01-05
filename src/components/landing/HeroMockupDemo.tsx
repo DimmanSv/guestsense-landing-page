@@ -226,24 +226,6 @@ const HeroMockupDemo = ({ isPlaying = true, onResultsVisibilityChange }: HeroMoc
     return language === "el" ? "Δημιουργία Απάντησης" : "Generate Response";
   };
 
-  // Allow user click to expand results (and reset when clicked again)
-  const handleButtonClick = () => {
-    if (!showResults) {
-      setShowResults(true);
-      // Jump to complete state so the auto-reset timer runs
-      setStep("complete");
-    } else {
-      // Reset demo to start over
-      setCity("");
-      setRegion("");
-      setGuestReview("");
-      setShowResults(false);
-      setActiveField(null);
-      setCursorPos(POSITIONS.idle);
-      setStep("move-to-review");
-    }
-  };
-
   return (
     <div className="relative">
       {/* Browser Mockup */}
@@ -347,7 +329,9 @@ const HeroMockupDemo = ({ isPlaying = true, onResultsVisibilityChange }: HeroMoc
               step === "click-button" ? "scale-95 opacity-90" : ""
             }`} 
             size="lg"
-            onClick={handleButtonClick}
+            disabled
+            aria-disabled={true}
+            tabIndex={-1}
           >
             {getButtonLabel()}
           </Button>
@@ -371,14 +355,14 @@ const HeroMockupDemo = ({ isPlaying = true, onResultsVisibilityChange }: HeroMoc
                         {t.hero.mockup.suggestedReplySubtitle}
                       </p>
                     </div>
-                    <button className="text-muted-foreground hover:text-foreground transition-colors">
+                    <button className="text-muted-foreground transition-colors pointer-events-none" disabled aria-disabled={true} tabIndex={-1}>
                       <Copy className="h-4 w-4" />
                     </button>
                   </div>
                   <div className="flex items-center gap-2 my-2">
                     <span className="text-xs text-muted-foreground">{t.hero.mockup.wasHelpful}</span>
-                    <ThumbsUp className="h-4 w-4 text-chart-4 cursor-pointer hover:scale-110 transition-transform" />
-                    <ThumbsDown className="h-4 w-4 text-chart-4 cursor-pointer hover:scale-110 transition-transform" />
+                    <ThumbsUp className="h-4 w-4 text-chart-4 pointer-events-none" />
+                    <ThumbsDown className="h-4 w-4 text-chart-4 pointer-events-none" />
                   </div>
                   <p className="text-sm text-primary">
                     {DEMO_DATA.suggestedReply}

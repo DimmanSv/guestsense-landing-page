@@ -66,8 +66,8 @@ const HeroStaticMockup = () => {
             </div>
           </div>
 
-          {/* Submit Button */}
-          <Button className="w-full" size="lg">
+          {/* Submit Button (disabled to prevent interaction) */}
+          <Button className="w-full" size="lg" disabled aria-disabled={true} tabIndex={-1}>
             {language === "el" ? "Δημιουργία Απάντησης" : "Generate Response"}
           </Button>
         </div>
