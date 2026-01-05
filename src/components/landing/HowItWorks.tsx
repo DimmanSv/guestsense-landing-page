@@ -38,49 +38,78 @@ const HowItWorks = () => {
           </p>
         </div>
 
-        {/* Video + Steps Layout */}
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-          {/* Left: Animated Demo Video */}
-          <div className="animate-fade-in-up order-2 lg:order-1">
-            <HeroMockupDemo isPlaying={isVisible} />
-          </div>
-
-          {/* Right: Vertical Steps */}
-          <div className="space-y-8 order-1 lg:order-2">
-            {t.howItWorks.steps.map((step, index) => {
-              const Icon = icons[index];
-              const stepNumber = String(index + 1).padStart(2, "0");
-              return (
-                <div
-                  key={index}
-                  className={`relative flex items-start gap-5 animate-fade-in-up animation-delay-${(index + 1) * 100}`}
-                >
-                  {/* Step Number & Icon */}
-                  <div className="relative flex-shrink-0">
-                    <div className="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center">
-                      <Icon className="h-7 w-7 text-primary" />
-                    </div>
-                    <span className="absolute -top-1 -right-1 w-6 h-6 rounded-full bg-primary text-primary-foreground text-xs font-bold flex items-center justify-center">
-                      {stepNumber}
-                    </span>
-                    {/* Connector Line */}
-                    {index < t.howItWorks.steps.length - 1 && (
-                      <div className="absolute top-16 left-1/2 -translate-x-1/2 w-0.5 h-8 bg-border"></div>
-                    )}
-                  </div>
-
-                  {/* Step Content */}
-                  <div className="pt-2">
-                    <h3 className="text-lg font-semibold text-foreground mb-2">
-                      {step.title}
-                    </h3>
-                    <p className="text-muted-foreground text-sm leading-relaxed max-w-sm">
-                      {step.description}
-                    </p>
-                  </div>
+        {/* Fixed-height Mockup Container with Video + Steps */}
+        <div className="animate-fade-in-up">
+          <div className="relative bg-card border border-border rounded-2xl shadow-xl overflow-hidden h-[600px] md:h-[650px]">
+            <div className="grid lg:grid-cols-[1fr,320px] h-full">
+              {/* Left: Animated Demo Video */}
+              <div className="flex items-center justify-center p-6 lg:p-8 h-full overflow-hidden">
+                <div className="w-full h-full flex items-center justify-center">
+                  <HeroMockupDemo isPlaying={isVisible} />
                 </div>
-              );
-            })}
+              </div>
+
+              {/* Right: Vertical Steps - Inside Mockup */}
+              <div className="hidden lg:flex flex-col justify-center gap-6 p-8 bg-muted/30 border-l border-border">
+                {t.howItWorks.steps.map((step, index) => {
+                  const Icon = icons[index];
+                  const stepNumber = String(index + 1).padStart(2, "0");
+                  return (
+                    <div
+                      key={index}
+                      className="relative flex items-start gap-4"
+                    >
+                      {/* Step Number & Icon */}
+                      <div className="relative flex-shrink-0">
+                        <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+                          <Icon className="h-5 w-5 text-primary" />
+                        </div>
+                        <span className="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-primary text-primary-foreground text-[10px] font-bold flex items-center justify-center">
+                          {stepNumber}
+                        </span>
+                        {/* Connector Line */}
+                        {index < t.howItWorks.steps.length - 1 && (
+                          <div className="absolute top-12 left-1/2 -translate-x-1/2 w-0.5 h-6 bg-border"></div>
+                        )}
+                      </div>
+
+                      {/* Step Content */}
+                      <div className="pt-1">
+                        <h3 className="text-sm font-semibold text-foreground mb-1">
+                          {step.title}
+                        </h3>
+                        <p className="text-muted-foreground text-xs leading-relaxed">
+                          {step.description}
+                        </p>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+
+            {/* Mobile Steps - Below video on small screens */}
+            <div className="lg:hidden border-t border-border bg-muted/30 p-4">
+              <div className="flex justify-around">
+                {t.howItWorks.steps.map((step, index) => {
+                  const Icon = icons[index];
+                  const stepNumber = String(index + 1).padStart(2, "0");
+                  return (
+                    <div key={index} className="flex flex-col items-center text-center max-w-[100px]">
+                      <div className="relative mb-2">
+                        <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+                          <Icon className="h-4 w-4 text-primary" />
+                        </div>
+                        <span className="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-primary text-primary-foreground text-[8px] font-bold flex items-center justify-center">
+                          {stepNumber}
+                        </span>
+                      </div>
+                      <h3 className="text-xs font-semibold text-foreground">{step.title}</h3>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
           </div>
         </div>
       </div>
