@@ -63,11 +63,11 @@ const HowItWorks = () => {
             </div>
           </div>
 
-          <div className="relative bg-card border border-border rounded-2xl shadow-xl overflow-hidden h-[620px] md:h-[720px]">
-            <div className="grid lg:grid-cols-[1fr,320px] h-full">
+          <div className="relative bg-card border border-border rounded-2xl shadow-xl h-[620px] md:h-[720px] overflow-y-auto lg:overflow-hidden">
+            <div className="grid lg:grid-cols-[1fr,320px] h-full lg:h-full">
               {/* Left: Animated Demo Video */}
-              <div className="flex items-center justify-center p-6 lg:p-8 h-full overflow-hidden">
-                <div className="w-full h-full flex items-center justify-center">
+              <div className="flex items-start lg:items-center justify-center p-6 lg:p-8 lg:h-full">
+                <div className="w-full flex items-center justify-center">
                   <HeroMockupDemo isPlaying={isVisible} />
                 </div>
               </div>

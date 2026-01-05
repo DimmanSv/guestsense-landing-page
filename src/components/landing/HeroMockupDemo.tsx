@@ -191,6 +191,7 @@ const HeroMockupDemo = ({ isPlaying = true }: HeroMockupDemoProps) => {
       
       case "complete":
         // Reset after delay to loop the animation (only if still visible)
+        // Extended wait time (12s) to give users time to scroll and read results on mobile
         setTimeout(() => {
           setCity("");
           setRegion("");
@@ -202,7 +203,7 @@ const HeroMockupDemo = ({ isPlaying = true }: HeroMockupDemoProps) => {
           if (isPlaying) {
             setTimeout(() => setStep("move-to-review"), 2000);
           }
-        }, 8000);
+        }, 12000);
         break;
     }
 
