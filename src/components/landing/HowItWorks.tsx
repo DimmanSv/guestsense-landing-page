@@ -9,6 +9,7 @@ const HowItWorks = () => {
   const { t } = useLanguage();
   const sectionRef = useRef<HTMLDivElement>(null);
   const [isVisible, setIsVisible] = useState(false);
+  const [resultsVisible, setResultsVisible] = useState(false);
 
   // Intersection Observer to detect when section is visible
   useEffect(() => {
@@ -66,9 +67,14 @@ const HowItWorks = () => {
           <div className="relative bg-card border border-border rounded-2xl shadow-xl h-[620px] md:h-[720px] overflow-y-auto lg:overflow-hidden">
             <div className="grid lg:grid-cols-[1fr,320px] h-full lg:h-full">
               {/* Left: Animated Demo Video */}
-              <div className="flex items-start lg:items-center justify-center p-6 lg:p-8 lg:h-full">
+              <div
+                className={`flex ${resultsVisible ? "items-start" : "items-center"} lg:items-center justify-center p-6 lg:p-8 lg:h-full transition-all duration-500`}
+              >
                 <div className="w-full flex items-center justify-center">
-                  <HeroMockupDemo isPlaying={isVisible} />
+                  <HeroMockupDemo
+                    isPlaying={isVisible}
+                    onResultsVisibilityChange={(visible) => setResultsVisible(visible)}
+                  />
                 </div>
               </div>
 

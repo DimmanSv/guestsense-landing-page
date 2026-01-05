@@ -47,9 +47,10 @@ const POSITIONS = {
 
 interface HeroMockupDemoProps {
   isPlaying?: boolean;
+  onResultsVisibilityChange?: (visible: boolean) => void;
 }
 
-const HeroMockupDemo = ({ isPlaying = true }: HeroMockupDemoProps) => {
+const HeroMockupDemo = ({ isPlaying = true, onResultsVisibilityChange }: HeroMockupDemoProps) => {
   const { t, language } = useLanguage();
   
   // Select demo data based on language
@@ -64,6 +65,13 @@ const HeroMockupDemo = ({ isPlaying = true }: HeroMockupDemoProps) => {
   const [activeField, setActiveField] = useState<string | null>(null);
   const [isClicking, setIsClicking] = useState(false);
   const [hasStarted, setHasStarted] = useState(false);
+
+  // Inform parent (for mobile alignment) when results are shown/hidden
+  useEffect(() => {
+    if (onResultsVisibilityChange) {
+      onResultsVisibilityChange(showResults);
+    }
+  }, [showResults, onResultsVisibilityChange]);
 
   // Update field values when language changes (translate on switch)
   useEffect(() => {
@@ -218,6 +226,24 @@ const HeroMockupDemo = ({ isPlaying = true }: HeroMockupDemoProps) => {
     return language === "el" ? "Δημιουργία Απάντησης" : "Generate Response";
   };
 
+  // Allow user click to expand results (and reset when clicked again)
+  const handleButtonClick = () => {
+    if (!showResults) {
+      setShowResults(true);
+      // Jump to complete state so the auto-reset timer runs
+      setStep("complete");
+    } else {
+      // Reset demo to start over
+      setCity("");
+      setRegion("");
+      setGuestReview("");
+      setShowResults(false);
+      setActiveField(null);
+      setCursorPos(POSITIONS.idle);
+      setStep("move-to-review");
+    }
+  };
+
   return (
     <div className="relative">
       {/* Browser Mockup */}
@@ -321,6 +347,7 @@ const HeroMockupDemo = ({ isPlaying = true }: HeroMockupDemoProps) => {
               step === "click-button" ? "scale-95 opacity-90" : ""
             }`} 
             size="lg"
+            onClick={handleButtonClick}
           >
             {getButtonLabel()}
           </Button>
