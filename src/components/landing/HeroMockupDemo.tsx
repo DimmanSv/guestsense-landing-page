@@ -237,7 +237,7 @@ const HeroMockupDemo = ({ isPlaying = true }: HeroMockupDemoProps) => {
         </div>
         
         {/* App Content */}
-        <div className="p-6 bg-background space-y-4 relative overflow-hidden">
+        <div className="p-6 bg-background space-y-4 relative max-h-[520px] overflow-y-auto overflow-x-hidden">
           {/* Animated Cursor */}
           <div 
             className="absolute z-50 pointer-events-none transition-all duration-500 ease-out"

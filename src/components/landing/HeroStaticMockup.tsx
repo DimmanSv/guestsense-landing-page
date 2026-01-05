@@ -24,7 +24,7 @@ const HeroStaticMockup = () => {
         </div>
         
         {/* App Content */}
-        <div className="p-6 bg-background space-y-4">
+        <div className="p-6 bg-background space-y-4 max-h-[420px] overflow-y-auto overflow-x-hidden">
           {/* Guest Review Input */}
           <div>
             <label className="text-sm font-medium text-foreground mb-2 block">
