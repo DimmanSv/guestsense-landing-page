@@ -40,7 +40,7 @@ const HowItWorks = () => {
 
         {/* Fixed-height Mockup Container with Video + Steps */}
         <div className="animate-fade-in-up">
-          <div className="relative bg-card border border-border rounded-2xl shadow-xl overflow-hidden h-[600px] md:h-[650px]">
+          <div className="relative bg-card border border-border rounded-2xl shadow-xl overflow-hidden h-[750px] md:h-[720px]">
             <div className="grid lg:grid-cols-[1fr,320px] h-full">
               {/* Left: Animated Demo Video */}
               <div className="flex items-center justify-center p-6 lg:p-8 h-full overflow-hidden">
