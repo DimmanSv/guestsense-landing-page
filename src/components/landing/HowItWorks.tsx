@@ -56,13 +56,13 @@ const HowItWorks = () => {
         </div>
 
         {/* Desktop: Side-by-side layout - Mockup + Infographics */}
-        <div className="animate-fade-in-up flex flex-col lg:flex-row lg:items-center lg:gap-12">
-          {/* Mockup Container with Video */}
-          <div className="relative bg-card border border-border rounded-2xl shadow-xl h-[620px] md:h-[720px] lg:h-[520px] lg:flex-1 overflow-y-auto lg:overflow-hidden">
+        <div className="animate-fade-in-up flex flex-col lg:flex-row lg:items-center lg:gap-16">
+          {/* Mockup - No container, just the demo */}
+          <div className="relative lg:flex-1">
             {/* Play Button Overlay */}
             {!isPlaying && (
               <div 
-                className="absolute inset-0 z-20 flex items-center justify-center bg-background/60 backdrop-blur-sm cursor-pointer transition-opacity duration-300 hover:bg-background/50"
+                className="absolute inset-0 z-20 flex items-center justify-center bg-background/40 backdrop-blur-sm cursor-pointer transition-opacity duration-300 hover:bg-background/30 rounded-xl"
                 onClick={handlePlay}
               >
                 <div className="w-20 h-20 rounded-full bg-primary flex items-center justify-center shadow-xl hover:scale-110 transition-transform duration-200">
@@ -71,40 +71,38 @@ const HowItWorks = () => {
               </div>
             )}
 
-            <div className="h-full">
-              {/* Animated Demo Video */}
-              <div
-                className={`flex ${resultsVisible ? "items-start" : "items-center"} lg:items-center justify-center p-6 lg:p-8 h-full transition-all duration-500`}
-              >
-                <div className="w-full flex items-center justify-center">
-                  <HeroMockupDemo
-                    isPlaying={isPlaying}
-                    onResultsVisibilityChange={(visible) => setResultsVisible(visible)}
-                    onAnimationComplete={handleAnimationComplete}
-                  />
-                </div>
-              </div>
+            <div className="flex items-center justify-center">
+              <HeroMockupDemo
+                isPlaying={isPlaying}
+                onResultsVisibilityChange={(visible) => setResultsVisible(visible)}
+                onAnimationComplete={handleAnimationComplete}
+              />
             </div>
           </div>
 
-          {/* Desktop Infographics - Right side, no container */}
-          <div className="hidden lg:flex flex-col gap-8 lg:w-[340px] flex-shrink-0">
+          {/* Desktop Infographics - Right side, no container, with connector lines */}
+          <div className="hidden lg:flex flex-col gap-0 lg:w-[340px] flex-shrink-0">
             {t.howItWorks.steps.map((step, index) => {
               const Icon = icons[index];
               const stepNumber = String(index + 1).padStart(2, "0");
+              const isLast = index === t.howItWorks.steps.length - 1;
               return (
                 <div key={index} className="flex items-start gap-4">
-                  {/* Icon with badge */}
-                  <div className="relative flex-shrink-0">
+                  {/* Icon with badge and connector line */}
+                  <div className="relative flex-shrink-0 flex flex-col items-center">
                     <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
                       <Icon className="h-5 w-5 text-primary" />
                     </div>
                     <span className="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-primary text-primary-foreground text-[10px] font-bold flex items-center justify-center">
                       {stepNumber}
                     </span>
+                    {/* Connector line */}
+                    {!isLast && (
+                      <div className="w-px h-24 bg-border mt-2"></div>
+                    )}
                   </div>
                   {/* Text content */}
-                  <div className="pt-1">
+                  <div className="pt-2">
                     <h3 className="text-base font-semibold text-foreground mb-1">
                       {step.title}
                     </h3>
