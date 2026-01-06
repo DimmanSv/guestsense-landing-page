@@ -32,35 +32,33 @@ const HowItWorks = () => {
           </p>
         </div>
 
-        {/* Steps - Above mockup container */}
-        <div className="animate-fade-in-up mb-6 border border-border rounded-xl bg-muted/30 p-4 lg:p-6">
-          <div className="flex justify-around lg:justify-center lg:gap-16">
+        {/* Mobile Steps - Above mockup */}
+        <div className="lg:hidden animate-fade-in-up mb-4 border border-border rounded-xl bg-muted/30 p-4">
+          <div className="flex justify-around">
             {t.howItWorks.steps.map((step, index) => {
               const Icon = icons[index];
               const stepNumber = String(index + 1).padStart(2, "0");
               return (
-                <div key={index} className="flex flex-col items-center text-center max-w-[100px] lg:max-w-[180px]">
+                <div key={index} className="flex flex-col items-center text-center max-w-[100px]">
                   <div className="relative mb-2">
-                    <div className="w-10 h-10 lg:w-12 lg:h-12 rounded-full bg-primary/10 flex items-center justify-center">
-                      <Icon className="h-4 w-4 lg:h-5 lg:w-5 text-primary" />
+                    <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+                      <Icon className="h-4 w-4 text-primary" />
                     </div>
-                    <span className="absolute -top-1 -right-1 w-4 h-4 lg:w-5 lg:h-5 rounded-full bg-primary text-primary-foreground text-[8px] lg:text-[10px] font-bold flex items-center justify-center">
+                    <span className="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-primary text-primary-foreground text-[8px] font-bold flex items-center justify-center">
                       {stepNumber}
                     </span>
                   </div>
-                  <h3 className="text-xs lg:text-sm font-semibold text-foreground">{step.title}</h3>
-                  <p className="hidden lg:block text-muted-foreground text-xs leading-relaxed mt-1">
-                    {step.description}
-                  </p>
+                  <h3 className="text-xs font-semibold text-foreground">{step.title}</h3>
                 </div>
               );
             })}
           </div>
         </div>
 
-        {/* Mockup Container with Video */}
-        <div className="animate-fade-in-up">
-          <div className="relative bg-card border border-border rounded-2xl shadow-xl h-[620px] md:h-[720px] lg:h-[600px] overflow-y-auto lg:overflow-hidden">
+        {/* Desktop: Side-by-side layout - Mockup + Infographics */}
+        <div className="animate-fade-in-up flex flex-col lg:flex-row lg:items-center lg:gap-12">
+          {/* Mockup Container with Video */}
+          <div className="relative bg-card border border-border rounded-2xl shadow-xl h-[620px] md:h-[720px] lg:h-[520px] lg:flex-1 overflow-y-auto lg:overflow-hidden">
             {/* Play Button Overlay */}
             {!isPlaying && (
               <div 
@@ -87,6 +85,36 @@ const HowItWorks = () => {
                 </div>
               </div>
             </div>
+          </div>
+
+          {/* Desktop Infographics - Right side, no container */}
+          <div className="hidden lg:flex flex-col gap-8 lg:w-[340px] flex-shrink-0">
+            {t.howItWorks.steps.map((step, index) => {
+              const Icon = icons[index];
+              const stepNumber = String(index + 1).padStart(2, "0");
+              return (
+                <div key={index} className="flex items-start gap-4">
+                  {/* Icon with badge */}
+                  <div className="relative flex-shrink-0">
+                    <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
+                      <Icon className="h-5 w-5 text-primary" />
+                    </div>
+                    <span className="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-primary text-primary-foreground text-[10px] font-bold flex items-center justify-center">
+                      {stepNumber}
+                    </span>
+                  </div>
+                  {/* Text content */}
+                  <div className="pt-1">
+                    <h3 className="text-base font-semibold text-foreground mb-1">
+                      {step.title}
+                    </h3>
+                    <p className="text-muted-foreground text-sm leading-relaxed">
+                      {step.description}
+                    </p>
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </div>
       </div>
