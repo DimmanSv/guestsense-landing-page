@@ -1,31 +1,24 @@
-import { ClipboardPaste, Wand2, Send } from "lucide-react";
+import { ClipboardPaste, Wand2, Send, Play } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import HeroMockupDemo from "./HeroMockupDemo";
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 
 const icons = [ClipboardPaste, Wand2, Send];
 
 const HowItWorks = () => {
   const { t } = useLanguage();
   const sectionRef = useRef<HTMLDivElement>(null);
-  const [isVisible, setIsVisible] = useState(false);
+  const [isPlaying, setIsPlaying] = useState(false);
   const [resultsVisible, setResultsVisible] = useState(false);
 
-  // Intersection Observer to detect when section is visible
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        setIsVisible(entry.isIntersecting);
-      },
-      { threshold: 0.2 }
-    );
+  const handlePlay = () => {
+    setIsPlaying(true);
+  };
 
-    if (sectionRef.current) {
-      observer.observe(sectionRef.current);
-    }
+  const handleAnimationComplete = () => {
+    setIsPlaying(false);
+  };
 
-    return () => observer.disconnect();
-  }, []);
 
   return (
     <section ref={sectionRef} id="how-it-works" className="py-16 md:py-24 bg-muted/30">
@@ -65,6 +58,18 @@ const HowItWorks = () => {
           </div>
 
           <div className="relative bg-card border border-border rounded-2xl shadow-xl h-[620px] md:h-[720px] overflow-y-auto lg:overflow-hidden">
+            {/* Play Button Overlay */}
+            {!isPlaying && (
+              <div 
+                className="absolute inset-0 z-20 flex items-center justify-center bg-background/60 backdrop-blur-sm cursor-pointer transition-opacity duration-300 hover:bg-background/50"
+                onClick={handlePlay}
+              >
+                <div className="w-20 h-20 rounded-full bg-primary flex items-center justify-center shadow-xl hover:scale-110 transition-transform duration-200">
+                  <Play className="h-8 w-8 text-primary-foreground ml-1" />
+                </div>
+              </div>
+            )}
+
             <div className="grid lg:grid-cols-[1fr,320px] h-full lg:h-full">
               {/* Left: Animated Demo Video */}
               <div
@@ -72,8 +77,9 @@ const HowItWorks = () => {
               >
                 <div className="w-full flex items-center justify-center">
                   <HeroMockupDemo
-                    isPlaying={isVisible}
+                    isPlaying={isPlaying}
                     onResultsVisibilityChange={(visible) => setResultsVisible(visible)}
+                    onAnimationComplete={handleAnimationComplete}
                   />
                 </div>
               </div>

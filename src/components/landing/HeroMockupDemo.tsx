@@ -48,9 +48,10 @@ const POSITIONS = {
 interface HeroMockupDemoProps {
   isPlaying?: boolean;
   onResultsVisibilityChange?: (visible: boolean) => void;
+  onAnimationComplete?: () => void;
 }
 
-const HeroMockupDemo = ({ isPlaying = true, onResultsVisibilityChange }: HeroMockupDemoProps) => {
+const HeroMockupDemo = ({ isPlaying = true, onResultsVisibilityChange, onAnimationComplete }: HeroMockupDemoProps) => {
   const { t, language } = useLanguage();
   
   // Select demo data based on language
@@ -198,7 +199,7 @@ const HeroMockupDemo = ({ isPlaying = true, onResultsVisibilityChange }: HeroMoc
         break;
       
       case "complete":
-        // Reset after delay to loop the animation (only if still visible)
+        // Reset after delay - no automatic looping, notify parent when done
         // Extended wait time (12s) to give users time to scroll and read results on mobile
         setTimeout(() => {
           setCity("");
@@ -208,8 +209,10 @@ const HeroMockupDemo = ({ isPlaying = true, onResultsVisibilityChange }: HeroMoc
           setActiveField(null);
           setCursorPos(POSITIONS.idle);
           setStep("idle");
-          if (isPlaying) {
-            setTimeout(() => setStep("move-to-review"), 2000);
+          setHasStarted(false);
+          // Notify parent that animation is complete
+          if (onAnimationComplete) {
+            onAnimationComplete();
           }
         }, 12000);
         break;
