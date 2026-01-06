@@ -32,23 +32,30 @@ const HowItWorks = () => {
           </p>
         </div>
 
-        {/* Mobile Steps - Above mockup */}
-        <div className="lg:hidden animate-fade-in-up mb-4 border border-border rounded-xl bg-muted/30 p-4">
-          <div className="flex justify-around">
+        {/* Mobile Steps - Above mockup, no container */}
+        <div className="lg:hidden animate-fade-in-up mb-6">
+          <div className="flex justify-center items-start gap-0">
             {t.howItWorks.steps.map((step, index) => {
               const Icon = icons[index];
               const stepNumber = String(index + 1).padStart(2, "0");
+              const isLast = index === t.howItWorks.steps.length - 1;
               return (
-                <div key={index} className="flex flex-col items-center text-center max-w-[100px]">
-                  <div className="relative mb-2">
-                    <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
-                      <Icon className="h-4 w-4 text-primary" />
+                <div key={index} className="flex items-start">
+                  <div className="flex flex-col items-center text-center max-w-[100px]">
+                    <div className="relative mb-2">
+                      <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
+                        <Icon className="h-4 w-4 text-primary" />
+                      </div>
+                      <span className="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-primary text-primary-foreground text-[8px] font-bold flex items-center justify-center">
+                        {stepNumber}
+                      </span>
                     </div>
-                    <span className="absolute -top-1 -right-1 w-4 h-4 rounded-full bg-primary text-primary-foreground text-[8px] font-bold flex items-center justify-center">
-                      {stepNumber}
-                    </span>
+                    <h3 className="text-xs font-semibold text-foreground">{step.title}</h3>
                   </div>
-                  <h3 className="text-xs font-semibold text-foreground">{step.title}</h3>
+                  {/* Horizontal connector line */}
+                  {!isLast && (
+                    <div className="h-px w-8 bg-border mt-5 mx-2"></div>
+                  )}
                 </div>
               );
             })}
