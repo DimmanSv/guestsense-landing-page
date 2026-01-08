@@ -12,3 +12,6 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+# Help search engines discover the latest URLs
+Sitemap: https://uprevue.com/sitemap.xml
