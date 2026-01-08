@@ -327,17 +327,22 @@ const HeroMockupDemo = ({ isPlaying = true, onResultsVisibilityChange, onAnimati
           </div>
 
           {/* Submit Button */}
-          <Button 
-            className={`w-full transition-all duration-200 ${
-              step === "click-button" ? "scale-95 opacity-90" : ""
-            }`} 
-            size="lg"
-            disabled
-            aria-disabled={true}
-            tabIndex={-1}
-          >
-            {getButtonLabel()}
-          </Button>
+          {(() => {
+            const isFormComplete = guestReview && city && region;
+            return (
+              <Button 
+                className={`w-full transition-all duration-200 ${
+                  step === "click-button" ? "scale-95 opacity-90" : ""
+                } ${!isFormComplete ? "bg-muted text-muted-foreground hover:bg-muted" : ""}`} 
+                size="lg"
+                disabled={!isFormComplete}
+                aria-disabled={!isFormComplete}
+                tabIndex={-1}
+              >
+                {getButtonLabel()}
+              </Button>
+            );
+          })()}
 
           {/* Results Section - smooth expand animation */}
           <div 
