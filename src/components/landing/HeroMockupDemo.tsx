@@ -333,10 +333,8 @@ const HeroMockupDemo = ({ isPlaying = true, onResultsVisibilityChange, onAnimati
               <Button 
                 className={`w-full transition-all duration-200 ${
                   step === "click-button" ? "scale-95 opacity-90" : ""
-                } ${!isFormComplete ? "bg-muted text-muted-foreground hover:bg-muted" : ""}`} 
+                } ${!isFormComplete ? "opacity-60 cursor-not-allowed hover:bg-primary" : ""}`} 
                 size="lg"
-                disabled={!isFormComplete}
-                aria-disabled={!isFormComplete}
                 tabIndex={-1}
               >
                 {getButtonLabel()}
