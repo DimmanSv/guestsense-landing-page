@@ -64,11 +64,26 @@ Resize-And-Save -srcBmp $cropped -size 16 -outPath $Out16
 Resize-And-Save -srcBmp $cropped -size 32 -outPath $Out32
 Resize-And-Save -srcBmp $cropped -size 48 -outPath $Out48
 
+# Additional requested sizes
+$Out64 =  "C:\Hustle Projects\guestsense-landing-page\public\favicon-64x64.png"
+$Out96 =  "C:\Hustle Projects\guestsense-landing-page\public\favicon-96x96.png"
+$Out192 = "C:\Hustle Projects\guestsense-landing-page\public\favicon-192x192.png"
+$Out512 = "C:\Hustle Projects\guestsense-landing-page\public\favicon-512x512.png"
+
+Resize-And-Save -srcBmp $cropped -size 64  -outPath $Out64
+Resize-And-Save -srcBmp $cropped -size 96  -outPath $Out96
+Resize-And-Save -srcBmp $cropped -size 192 -outPath $Out192
+Resize-And-Save -srcBmp $cropped -size 512 -outPath $Out512
+
 $cropped.Dispose(); $bmp.Dispose()
 Write-Host "Generated tight favicons:" -ForegroundColor Green
 Write-Host "  $Out16"
 Write-Host "  $Out32"
 Write-Host "  $Out48"
+Write-Host "  $Out64"
+Write-Host "  $Out96"
+Write-Host "  $Out192"
+Write-Host "  $Out512"
 
 # Build a multi-size ICO from the generated PNGs (16/32/48)
 function New-IcoFromPngs([string[]]$pngPaths, [string]$outIco) {
