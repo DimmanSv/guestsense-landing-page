@@ -18,7 +18,7 @@ const PrivacyPolicy = () => {
     // Numbered section headers (e.g., "1. Information We Collect")
     if (/^\d+\.\s/.test(text)) {
       return (
-        <h2 key={index} className="text-lg font-bold text-primary mt-8 mb-3">
+        <h2 key={index} className="text-lg font-bold text-foreground mt-8 mb-3">
           {text}
         </h2>
       );
@@ -44,7 +44,7 @@ const PrivacyPolicy = () => {
 
     if (isSubHeader) {
       return (
-        <h3 key={index} className="text-base font-semibold text-primary mt-4 mb-2">
+        <h3 key={index} className="text-base font-semibold text-foreground mt-4 mb-2">
           {text}
         </h3>
       );
@@ -67,8 +67,8 @@ const PrivacyPolicy = () => {
           </Link>
         </div>
         
-        {/* Title in primary blue */}
-        <h1 className="text-3xl md:text-4xl font-bold text-primary mb-2">
+        {/* Title */}
+        <h1 className="text-3xl md:text-4xl font-bold text-foreground mb-2">
           {t.privacyPage.title}
         </h1>
         
