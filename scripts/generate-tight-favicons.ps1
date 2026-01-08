@@ -1,7 +1,8 @@
 Param(
   [string]$Source = "C:\Hustle Projects\guestsense-landing-page\public\brand-logo.png",
   [string]$Out16 = "C:\Hustle Projects\guestsense-landing-page\public\favicon-16x16.png",
-  [string]$Out32 = "C:\Hustle Projects\guestsense-landing-page\public\favicon-32x32.png"
+  [string]$Out32 = "C:\Hustle Projects\guestsense-landing-page\public\favicon-32x32.png",
+  [string]$Out48 = "C:\Hustle Projects\guestsense-landing-page\public\favicon-48x48.png"
 )
 
 Add-Type -AssemblyName System.Drawing
@@ -61,8 +62,68 @@ function Resize-And-Save([System.Drawing.Bitmap]$srcBmp, [int]$size, [string]$ou
 
 Resize-And-Save -srcBmp $cropped -size 16 -outPath $Out16
 Resize-And-Save -srcBmp $cropped -size 32 -outPath $Out32
+Resize-And-Save -srcBmp $cropped -size 48 -outPath $Out48
 
 $cropped.Dispose(); $bmp.Dispose()
 Write-Host "Generated tight favicons:" -ForegroundColor Green
 Write-Host "  $Out16"
 Write-Host "  $Out32"
+Write-Host "  $Out48"
+
+# Build a multi-size ICO from the generated PNGs (16/32/48)
+function New-IcoFromPngs([string[]]$pngPaths, [string]$outIco) {
+  $fs = [System.IO.File]::Create($outIco)
+  $bw = New-Object System.IO.BinaryWriter($fs)
+  try {
+    $count = $pngPaths.Count
+    # ICONDIR
+    $bw.Write([UInt16]0)      # Reserved
+    $bw.Write([UInt16]1)      # Type: 1 = icon
+    $bw.Write([UInt16]$count) # Image count
+
+    # Preload PNG bytes
+    $imgBytes = @()
+    foreach ($p in $pngPaths) { $imgBytes += ,([System.IO.File]::ReadAllBytes($p)) }
+
+    # Calculate offsets: header (6) + dir entries (16 * count)
+    $offset = 6 + (16 * $count)
+
+    for ($i=0; $i -lt $count; $i++) {
+      $bytes = $imgBytes[$i]
+      # Load image to get width/height
+      $ms = [System.IO.MemoryStream]::new([byte[]]$bytes)
+      $img = [System.Drawing.Image]::FromStream($ms)
+      $width = [byte]([Math]::Min(255, [int]$img.Width))
+      $height = [byte]([Math]::Min(255, [int]$img.Height))
+      $ms.Dispose(); $img.Dispose()
+
+      $bw.Write([byte]$width)     # bWidth
+      $bw.Write([byte]$height)    # bHeight
+      $bw.Write([byte]0)          # bColorCount
+      $bw.Write([byte]0)          # bReserved
+      $bw.Write([UInt16]0)        # wPlanes (unused for PNG)
+      $bw.Write([UInt16]32)       # wBitCount (hint)
+      $bw.Write([UInt32]$bytes.Length) # dwBytesInRes
+      $bw.Write([UInt32]$offset)  # dwImageOffset
+
+      $offset += $bytes.Length
+    }
+
+    # Write image blobs
+    foreach ($bytes in $imgBytes) {
+      $bw.Write($bytes)
+    }
+  }
+  finally {
+    $bw.Flush(); $bw.Dispose(); $fs.Dispose()
+  }
+}
+
+$icoPath = "C:\\Hustle Projects\\guestsense-landing-page\\public\\favicon.ico"
+New-IcoFromPngs -pngPaths @($Out16,$Out32,$Out48) -outIco $icoPath
+Write-Host "  $icoPath"
+
+# Also emit an alternate-named ICO to bust stubborn Chrome favicon caches
+$altIcoPath = "C:\\Hustle Projects\\guestsense-landing-page\\public\\tab-icon.ico"
+New-IcoFromPngs -pngPaths @($Out16,$Out32,$Out48) -outIco $altIcoPath
+Write-Host "  $altIcoPath"

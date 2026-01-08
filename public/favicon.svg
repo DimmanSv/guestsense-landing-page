@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <!-- Background circle fills the canvas to appear larger -->
-  <circle cx="16" cy="16" r="15" fill="#3C83F6" />
-  <!-- Simple check mark for strong visibility -->
-  <path d="M11.2 16.6l3.2 3.2 6.4-6.4" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
-</svg>
