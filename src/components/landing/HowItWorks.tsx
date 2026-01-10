@@ -1,9 +1,9 @@
-import { ClipboardPaste, Wand2, Send, Play } from "lucide-react";
+import { ClipboardPaste, Wand2, Send, FileText, Play } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import HeroMockupDemo from "./HeroMockupDemo";
 import { useRef, useState } from "react";
 
-const icons = [ClipboardPaste, Wand2, Send];
+const icons = [ClipboardPaste, Wand2, Send, FileText];
 
 const HowItWorks = () => {
   const { t } = useLanguage();
@@ -93,6 +93,8 @@ const HowItWorks = () => {
               const Icon = icons[index];
               const stepNumber = String(index + 1).padStart(2, "0");
               const isLast = index === t.howItWorks.steps.length - 1;
+              // Increase spacing after Step 2 (index 1)
+              const connectorHeight = index === 1 ? "h-32" : "h-20";
               return (
                 <div key={index} className="flex items-start gap-4">
                   {/* Icon with badge and connector line */}
@@ -105,7 +107,7 @@ const HowItWorks = () => {
                     </span>
                     {/* Connector line */}
                     {!isLast && (
-                      <div className="w-px h-24 bg-border mt-2"></div>
+                      <div className={`w-px ${connectorHeight} bg-border mt-2`}></div>
                     )}
                   </div>
                   {/* Text content */}
