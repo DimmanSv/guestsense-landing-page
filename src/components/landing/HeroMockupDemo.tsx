@@ -34,6 +34,12 @@ type AnimationStep =
   | "move-to-button"
   | "click-button"
   | "show-results"
+  | "move-to-copy-reply"
+  | "click-copy-reply"
+  | "show-reply-tooltip"
+  | "move-to-copy-dispute"
+  | "click-copy-dispute"
+  | "show-dispute-tooltip"
   | "complete";
 
 // Field positions (relative percentages within the mockup) - adjusted for better cursor alignment
@@ -42,6 +48,8 @@ const POSITIONS = {
   "city": { x: 25, y: 58 },
   "region": { x: 75, y: 58 },
   "button": { x: 50, y: 78 },
+  "copy-reply": { x: 95, y: 88 },
+  "copy-dispute": { x: 95, y: 115 },
   "idle": { x: 85, y: 5 }
 };
 
@@ -66,6 +74,8 @@ const HeroMockupDemo = ({ isPlaying = true, onResultsVisibilityChange, onAnimati
   const [activeField, setActiveField] = useState<string | null>(null);
   const [isClicking, setIsClicking] = useState(false);
   const [hasStarted, setHasStarted] = useState(false);
+  const [showReplyTooltip, setShowReplyTooltip] = useState(false);
+  const [showDisputeTooltip, setShowDisputeTooltip] = useState(false);
 
   // Inform parent (for mobile alignment) when results are shown/hidden
   useEffect(() => {
@@ -194,13 +204,46 @@ const HeroMockupDemo = ({ isPlaying = true, onResultsVisibilityChange, onAnimati
       case "show-results":
         setTimeout(() => {
           setShowResults(true);
-          setStep("complete");
+          // Wait for results to expand, then move to copy reply
+          setTimeout(() => setStep("move-to-copy-reply"), 1500);
         }, 300);
+        break;
+      
+      case "move-to-copy-reply":
+        moveCursor("copy-reply", () => setStep("click-copy-reply"));
+        break;
+      
+      case "click-copy-reply":
+        simulateClick(() => setStep("show-reply-tooltip"));
+        break;
+      
+      case "show-reply-tooltip":
+        setShowReplyTooltip(true);
+        setTimeout(() => {
+          setShowReplyTooltip(false);
+          setTimeout(() => setStep("move-to-copy-dispute"), 500);
+        }, 1500);
+        break;
+      
+      case "move-to-copy-dispute":
+        moveCursor("copy-dispute", () => setStep("click-copy-dispute"));
+        break;
+      
+      case "click-copy-dispute":
+        simulateClick(() => setStep("show-dispute-tooltip"));
+        break;
+      
+      case "show-dispute-tooltip":
+        setShowDisputeTooltip(true);
+        setTimeout(() => {
+          setShowDisputeTooltip(false);
+          setStep("complete");
+        }, 1500);
         break;
       
       case "complete":
         // Reset after delay - no automatic looping, notify parent when done
-        // Extended wait time (12s) to give users time to scroll and read results on mobile
+        // Extended wait time (8s) to give users time to scroll and read results on mobile
         setTimeout(() => {
           setCity("");
           setRegion("");
@@ -214,7 +257,7 @@ const HeroMockupDemo = ({ isPlaying = true, onResultsVisibilityChange, onAnimati
           if (onAnimationComplete) {
             onAnimationComplete();
           }
-        }, 12000);
+        }, 8000);
         break;
     }
 
@@ -361,9 +404,24 @@ const HeroMockupDemo = ({ isPlaying = true, onResultsVisibilityChange, onAnimati
                         {t.hero.mockup.suggestedReplySubtitle}
                       </p>
                     </div>
-                    <button className="text-muted-foreground transition-colors pointer-events-none" disabled aria-disabled={true} tabIndex={-1}>
-                      <Copy className="h-4 w-4" />
-                    </button>
+                    <div className="relative">
+                      <button 
+                        className={`text-muted-foreground transition-all pointer-events-none ${
+                          step === "click-copy-reply" ? "scale-90 text-primary" : ""
+                        }`} 
+                        disabled 
+                        aria-disabled={true} 
+                        tabIndex={-1}
+                      >
+                        <Copy className="h-4 w-4" />
+                      </button>
+                      {/* Copied Tooltip */}
+                      {showReplyTooltip && (
+                        <div className="absolute -top-8 right-0 bg-foreground text-background text-xs px-2 py-1 rounded shadow-lg whitespace-nowrap animate-fade-in">
+                          {language === "el" ? "Αντιγράφηκε!" : "Copied!"}
+                        </div>
+                      )}
+                    </div>
                   </div>
                   <div className="flex items-center gap-2 my-2">
                     <span className="text-xs text-muted-foreground">{t.hero.mockup.wasHelpful}</span>
@@ -386,9 +444,24 @@ const HeroMockupDemo = ({ isPlaying = true, onResultsVisibilityChange, onAnimati
                         {t.hero.mockup.disputeSubtitle}
                       </p>
                     </div>
-                    <button className="text-muted-foreground hover:text-foreground transition-colors">
-                      <Copy className="h-4 w-4" />
-                    </button>
+                    <div className="relative">
+                      <button 
+                        className={`text-muted-foreground transition-all pointer-events-none ${
+                          step === "click-copy-dispute" ? "scale-90 text-primary" : ""
+                        }`}
+                        disabled
+                        aria-disabled={true}
+                        tabIndex={-1}
+                      >
+                        <Copy className="h-4 w-4" />
+                      </button>
+                      {/* Copied Tooltip */}
+                      {showDisputeTooltip && (
+                        <div className="absolute -top-8 right-0 bg-foreground text-background text-xs px-2 py-1 rounded shadow-lg whitespace-nowrap animate-fade-in">
+                          {language === "el" ? "Αντιγράφηκε!" : "Copied!"}
+                        </div>
+                      )}
+                    </div>
                   </div>
                   <p className="text-sm text-primary mt-2">
                     {DEMO_DATA.disputeText}
