@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, useRef } from "react";
 import { Copy, ThumbsUp, ThumbsDown, Info, MousePointer2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useLanguage } from "@/i18n/LanguageContext";
@@ -34,6 +34,7 @@ type AnimationStep =
   | "move-to-button"
   | "click-button"
   | "show-results"
+  | "scroll-down"
   | "move-to-copy-reply"
   | "click-copy-reply"
   | "show-reply-tooltip"
@@ -48,8 +49,8 @@ const POSITIONS = {
   "city": { x: 25, y: 58 },
   "region": { x: 75, y: 58 },
   "button": { x: 50, y: 78 },
-  "copy-reply": { x: 95, y: 88 },
-  "copy-dispute": { x: 95, y: 115 },
+  "copy-reply": { x: 93, y: 42 },
+  "copy-dispute": { x: 93, y: 72 },
   "idle": { x: 85, y: 5 }
 };
 
@@ -76,6 +77,7 @@ const HeroMockupDemo = ({ isPlaying = true, onResultsVisibilityChange, onAnimati
   const [hasStarted, setHasStarted] = useState(false);
   const [showReplyTooltip, setShowReplyTooltip] = useState(false);
   const [showDisputeTooltip, setShowDisputeTooltip] = useState(false);
+  const scrollContainerRef = useRef<HTMLDivElement>(null);
 
   // Inform parent (for mobile alignment) when results are shown/hidden
   useEffect(() => {
@@ -204,9 +206,21 @@ const HeroMockupDemo = ({ isPlaying = true, onResultsVisibilityChange, onAnimati
       case "show-results":
         setTimeout(() => {
           setShowResults(true);
-          // Wait for results to expand, then move to copy reply
-          setTimeout(() => setStep("move-to-copy-reply"), 1500);
+          // Wait for results to expand, then scroll down
+          setTimeout(() => setStep("scroll-down"), 1000);
         }, 300);
+        break;
+      
+      case "scroll-down":
+        // Scroll the container down to reveal the results
+        if (scrollContainerRef.current) {
+          scrollContainerRef.current.scrollTo({
+            top: scrollContainerRef.current.scrollHeight,
+            behavior: 'smooth'
+          });
+        }
+        // Wait for scroll to complete, then move to copy reply
+        setTimeout(() => setStep("move-to-copy-reply"), 800);
         break;
       
       case "move-to-copy-reply":
@@ -251,6 +265,10 @@ const HeroMockupDemo = ({ isPlaying = true, onResultsVisibilityChange, onAnimati
           setShowResults(false);
           setActiveField(null);
           setCursorPos(POSITIONS.idle);
+          // Reset scroll position
+          if (scrollContainerRef.current) {
+            scrollContainerRef.current.scrollTo({ top: 0, behavior: 'auto' });
+          }
           setStep("idle");
           setHasStarted(false);
           // Notify parent that animation is complete
@@ -291,7 +309,7 @@ const HeroMockupDemo = ({ isPlaying = true, onResultsVisibilityChange, onAnimati
         </div>
         
         {/* App Content */}
-        <div className="p-6 bg-background space-y-4 relative max-h-[520px] overflow-y-auto overflow-x-hidden">
+        <div ref={scrollContainerRef} className="p-6 bg-background space-y-4 relative max-h-[520px] overflow-y-auto overflow-x-hidden">
           {/* Animated Cursor */}
           <div 
             className="absolute z-50 pointer-events-none transition-all duration-500 ease-out"
