@@ -65,7 +65,7 @@ export const translations = {
     // How It Works
     howItWorks: {
       title: "How It Works",
-      subtitle: "Three simple steps to craft the perfect response to any guest review.",
+      subtitle: "Four simple steps to craft the perfect response to any guest review.",
       steps: [
         {
           title: "Paste the Review",
@@ -78,6 +78,10 @@ export const translations = {
         {
           title: "Copy Reply & Post",
           description: "Copy your generated reply, make any personal tweaks, and post it to Airbnb. Done in under a minute.",
+        },
+        {
+          title: "Submit Dispute (if needed)",
+          description: "If the review is unfair, copy the dispute text and submit it to Airbnb through the Resolution Center for possible removal.",
         },
       ],
     },
@@ -477,7 +481,7 @@ export const translations = {
     // How It Works
     howItWorks: {
       title: "Πώς Λειτουργεί",
-      subtitle: "Τρία απλά βήματα για να δημιουργήσεις την τέλεια απάντηση.",
+      subtitle: "Τέσσερα απλά βήματα για να δημιουργήσεις την τέλεια απάντηση.",
       steps: [
         {
           title: "Επικόλλησε την Κριτική",
@@ -490,6 +494,10 @@ export const translations = {
         {
           title: "Αντέγραψε την Απάντηση & Δημοσίευσε",
           description: "Αντέγραψε την απάντηση, κάνε τυχόν προσαρμογές και δημοσίευσε. Έτοιμο σε λιγότερο από ένα λεπτό.",
+        },
+        {
+          title: "Υπόβαλε Προσφυγή (αν χρειάζεται)",
+          description: "Εάν η κριτική είναι άδικη, αντέγραψε το κείμενο προσφυγής και υπόβαλέ το στην Airbnb μέσω του Κέντρου Επίλυσης για πιθανή αφαίρεση.",
         },
       ],
     },
