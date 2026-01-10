@@ -93,10 +93,13 @@ const HowItWorks = () => {
               const Icon = icons[index];
               const stepNumber = String(index + 1).padStart(2, "0");
               const isLast = index === t.howItWorks.steps.length - 1;
-              // Increase spacing after Step 2 (index 1)
-              const connectorHeight = index === 1 ? "h-32" : "h-20";
+              // Slightly increase spacing after Step 2 and Step 3
+              const connectorHeight = index === 1 || index === 2 ? "h-28" : "h-20";
               return (
-                <div key={index} className="flex items-start gap-4">
+                <div
+                  key={index}
+                  className={`flex items-start gap-4 ${index === 1 ? "mt-2" : index === 2 ? "mt-6" : index === 3 ? "mt-2" : ""}`}
+                >
                   {/* Icon with badge and connector line */}
                   <div className="relative flex-shrink-0 flex flex-col items-center">
                     <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
