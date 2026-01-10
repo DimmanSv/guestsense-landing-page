@@ -72,11 +72,11 @@ export const translations = {
           description: "Copy the guest review from Airbnb and paste it into UpRevue. That's all we need to get started.",
         },
         {
-          title: "AI Generates Your Reply",
-          description: "Our AI analyzes the review and creates a calm, professional response that protects your reputation.",
+          title: "AI Generates Your Reply & Dispute Text (if needed)",
+          description: "The AI analyzes the review and generates a calm, professional response. Additionally, if the review is unfair, it also creates an appeal text for Airbnb requesting its possible removal.",
         },
         {
-          title: "Review & Post",
+          title: "Copy Reply & Post",
           description: "Copy your generated reply, make any personal tweaks, and post it to Airbnb. Done in under a minute.",
         },
       ],
@@ -484,11 +484,11 @@ export const translations = {
           description: "Αντέγραψε την κριτική του επισκέπτη από το Airbnb και επικόλλησέ την στο UpRevue.",
         },
         {
-          title: "Το AI Δημιουργεί την Απάντηση",
-          description: "Η τεχνητή νοημοσύνη αναλύει την κριτική και δημιουργεί μια ήρεμη, επαγγελματική απάντηση.",
+          title: "Το AI Δημιουργεί την Απάντηση και Αίτημα Αφαίρεσης (αν χρειάζεται)",
+          description: "Η τεχνητή νοημοσύνη αναλύει την κριτική και δημιουργεί μια ήρεμη, επαγγελματική απάντηση. Επιπλέον, εάν η κριτική είναι άδικη, δημιουργεί και ένα κείμενο προσφυγής για την Airbnb για πιθανή αφαίρεσή της.",
         },
         {
-          title: "Έλεγξε & Δημοσίευσε",
+          title: "Αντέγραψε την Απάντηση & Δημοσίευσε",
           description: "Αντέγραψε την απάντηση, κάνε τυχόν προσαρμογές και δημοσίευσε. Έτοιμο σε λιγότερο από ένα λεπτό.",
         },
       ],
