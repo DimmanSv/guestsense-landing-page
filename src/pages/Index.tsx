@@ -2,6 +2,7 @@ import Header from "@/components/landing/Header";
 import Hero from "@/components/landing/Hero";
 import ProblemSolution from "@/components/landing/ProblemSolution";
 import Features from "@/components/landing/Features";
+import BeforeAfter from "@/components/landing/BeforeAfter";
 import HowItWorks from "@/components/landing/HowItWorks";
 import Testimonials from "@/components/landing/Testimonials";
 import WhyHostTrained from "@/components/landing/WhyHostTrained";
@@ -18,6 +19,7 @@ const Index = () => {
         <Hero />
         <ProblemSolution />
         <Features />
+        <BeforeAfter />
         <HowItWorks />
         <WhyHostTrained />
         <Testimonials />
