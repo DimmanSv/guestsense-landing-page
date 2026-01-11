@@ -6,8 +6,7 @@ const BeforeAfter = () => {
 
   const content = {
     en: {
-      title: "Before / After",
-      subtitle: "The Sales Moment",
+      title: "What you actually get",
       without: {
         title: "Without UpRevue",
         items: [
@@ -33,8 +32,7 @@ const BeforeAfter = () => {
       },
     },
     el: {
-      title: "Πριν / Μετά",
-      subtitle: "Η Στιγμή της Αλήθειας",
+      title: "Τι πραγματικά παίρνεις",
       without: {
         title: "Χωρίς UpRevue",
         items: [
@@ -56,7 +54,7 @@ const BeforeAfter = () => {
           "Στοιχεία προσαρμοσμένα στις ελληνικές περιοχές",
           "Ένα κείμενο προσφυγής έτοιμο για το Airbnb",
         ],
-        conclusion: 'Αυτό σημαίνει πραγματικά "ασφαλές για hosts".',
+        conclusion: 'Αυτό σημαίνει πραγματικά "ασφαλές για οικοδεσπότες".',
       },
     },
   };
@@ -70,7 +68,6 @@ const BeforeAfter = () => {
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-3">
             {t.title}
           </h2>
-          <p className="text-lg text-muted-foreground">{t.subtitle}</p>
         </div>
 
         <div className="grid md:grid-cols-2 gap-6 md:gap-8 max-w-5xl mx-auto">
