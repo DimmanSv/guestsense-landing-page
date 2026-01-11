@@ -1,7 +1,7 @@
-import { ShieldCheck, Zap, Handshake, Brain } from "lucide-react";
+import { Gavel, Zap, Handshake, Brain } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 
-const icons = [ShieldCheck, Zap, Handshake, Brain];
+const icons = [Gavel, Zap, Handshake, Brain];
 
 const Features = () => {
   const { t } = useLanguage();
