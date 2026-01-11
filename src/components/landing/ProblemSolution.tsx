@@ -1,4 +1,7 @@
+import { useLanguage } from "@/i18n/LanguageContext";
+
 const ProblemSolution = () => {
+  const { t } = useLanguage();
   return (
     <>
       {/* The Problem */}
@@ -6,21 +9,16 @@ const ProblemSolution = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12 md:mb-16 animate-fade-in-up">
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-              The Problem
+              {t.problemSolution.problemTitle}
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Every host knows the feeling
+              {t.problemSolution.problemIntro}
             </p>
           </div>
 
           <div className="max-w-3xl mx-auto">
             <div className="grid sm:grid-cols-2 gap-6 md:gap-8 mb-12">
-              {[
-                "A guest leaves an unfair review",
-                "You spend 20–40 minutes crafting a safe reply",
-                "You worry if your tone sounds defensive or apologetic",
-                "You wonder whether you should dispute it",
-              ].map((item, index) => (
+              {t.problemSolution.problemItems.map((item: string, index: number) => (
                 <div
                   key={index}
                   className={`bg-card rounded-xl p-6 border border-border animate-fade-in-up animation-delay-${(index + 1) * 100}`}
@@ -32,13 +30,13 @@ const ProblemSolution = () => {
 
             <div className="text-center animate-fade-in-up animation-delay-500">
               <p className="text-lg font-medium text-foreground mb-2">
-                And generic AI tools?
+                {t.problemSolution.genericAiHeading}
               </p>
               <p className="text-muted-foreground mb-4">
-                They often make things worse — apologizing unnecessarily, accepting blame, or using risky language.
+                {t.problemSolution.genericAiText}
               </p>
               <p className="text-lg font-semibold text-primary">
-                You shouldn't have to gamble with your reputation.
+                {t.problemSolution.genericAiPunch}
               </p>
             </div>
           </div>
@@ -50,16 +48,16 @@ const ProblemSolution = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center animate-fade-in-up">
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
-              The Solution
+              {t.problemSolution.solutionTitle}
             </h2>
             <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-6">
-              UpRevue is the first AI built specifically for Airbnb hosts.
+              {t.problemSolution.solutionIntro}
             </p>
             <p className="text-muted-foreground mb-6">
-              Not a chatbot. Not a generic assistant.
+              {t.problemSolution.solutionTagline1}
             </p>
             <p className="text-xl md:text-2xl font-semibold text-foreground max-w-2xl mx-auto">
-              A precision tool designed to protect your listing, your tone, and your reputation.
+              {t.problemSolution.solutionTagline2}
             </p>
           </div>
         </div>

@@ -66,6 +66,26 @@ export const translations = {
         },
       ],
     },
+    // Problem & Solution
+    problemSolution: {
+      problemTitle: "When reviews go wrong",
+      problemIntro: "Every host knows the feeling",
+      problemItems: [
+        "A guest leaves an unfair review",
+        "You spend 20–40 minutes crafting a safe reply",
+        "You worry if your tone sounds defensive or apologetic",
+        "You wonder whether you should dispute it",
+      ],
+      genericAiHeading: "And generic AI tools?",
+      genericAiText:
+        "They often make things worse — apologizing unnecessarily, accepting blame, or using risky language.",
+      genericAiPunch: "You shouldn't have to gamble with your reputation.",
+      solutionTitle: "The Solution",
+      solutionIntro: "UpRevue is the first AI built specifically for Airbnb hosts.",
+      solutionTagline1: "Not a chatbot. Not a generic assistant.",
+      solutionTagline2:
+        "A precision tool designed to protect your listing, your tone, and your reputation.",
+    },
     // How It Works
     howItWorks: {
       title: "How It Works",
@@ -485,6 +505,26 @@ export const translations = {
           description: "Επαγγελματικές απαντήσεις σε δευτερόλεπτα αντί για 20–30 λεπτά ανά κριτική.",
         },
       ],
+    },
+    // Problem & Solution
+    problemSolution: {
+      problemTitle: "Όταν οι κριτικές γίνονται αγχωτικές",
+      problemIntro: "Κάθε οικοδεσπότης το έχει ζήσει",
+      problemItems: [
+        "Ένας επισκέπτης αφήνει άδικη κριτική",
+        "Ξοδεύεις 20–40 λεπτά για να γράψεις ασφαλή απάντηση",
+        "Ανησυχείς αν ο τόνος ακούγεται αμυντικός ή απολογητικός",
+        "Αναρωτιέσαι αν πρέπει να κάνεις προσφυγή",
+      ],
+      genericAiHeading: "Και τα γενικά εργαλεία AI;",
+      genericAiText:
+        "Συχνά κάνουν τα πράγματα χειρότερα — ζητούν συγγνώμη άσκοπα, αποδέχονται ευθύνη ή χρησιμοποιούν επισφαλή διατύπωση.",
+      genericAiPunch: "Η φήμη σου δεν πρέπει να μπαίνει σε τζόγο.",
+      solutionTitle: "Η Λύση",
+      solutionIntro: "Το UpRevue είναι το πρώτο AI σχεδιασμένο ειδικά για οικοδεσπότες Airbnb.",
+      solutionTagline1: "Όχι chatbot. Όχι γενικός βοηθός.",
+      solutionTagline2:
+        "Ένα εργαλείο ακριβείας που προστατεύει την καταχώρισή σου, τον τόνο σου και τη φήμη σου.",
     },
     // How It Works
     howItWorks: {
