@@ -7,7 +7,7 @@ import { useLanguage } from "@/i18n/LanguageContext";
 // 2: Generates Airbnb-ready dispute text -> document icon
 // 3: Works with zero prompting -> reuse zap icon
 // 4: Saves you hours every week -> brain (fallback ok)
-const icons = [Gavel, ShieldCheck, FileText, Zap, Brain];
+const icons = [Gavel, ShieldCheck, FileText, Brain, Zap];
 
 const Features = () => {
   const { t } = useLanguage();
