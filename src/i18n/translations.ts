@@ -171,7 +171,7 @@ export const translations = {
     // Why Host-Trained Section
     hostVsGeneric: {
       title: "Why UpRevue outperforms generic AI tools",
-      subtitle: "Purpose‑built for hosting: context‑aware, calm, and platform‑safe.",
+      subtitle: "",
       points: [
         {
           title: "Trained for Host Context",
@@ -611,7 +611,7 @@ export const translations = {
     // Why Host-Trained Section
     hostVsGeneric: {
       title: "Γιατί το UpRevue υπερτερεί σε σχέση με το κοινό AI",
-      subtitle: "Σχεδιασμένο για φιλοξενία: με επίγνωση context, ήρεμο και συμβατό με κανόνες πλατφόρμας.",
+      subtitle: "",
       points: [
         {
           title: "Εκπαίδευση στο Πλαίσιο Φιλοξενίας",

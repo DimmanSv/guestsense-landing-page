@@ -1,4 +1,4 @@
-import { ShieldCheck, Scale, BookCheck, AlignLeft, Gauge, ArrowRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 import {
   Table,
@@ -14,8 +14,6 @@ import { appUrl } from "@/lib/utils";
 const WhyHostTrained = () => {
   const { t } = useLanguage();
 
-  const iconMap = [ShieldCheck, Scale, BookCheck, AlignLeft];
-
   return (
     <section id="why-host-trained" className="py-16 md:py-24 bg-muted/30">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -23,29 +21,10 @@ const WhyHostTrained = () => {
           <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
             {t.hostVsGeneric.title}
           </h2>
-          <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-            {t.hostVsGeneric.subtitle}
-          </p>
+          {/* Subtitle removed per request */}
         </div>
 
-        {/* Key Points */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 mb-10 animate-fade-in-up animation-delay-100">
-          {t.hostVsGeneric.points.map((point: { title: string; description: string }, index: number) => {
-            const Icon = iconMap[index] ?? Gauge;
-            return (
-              <div
-                key={index}
-                className={`bg-card rounded-xl p-6 border border-border hover:border-primary/30 hover:shadow-lg transition-all duration-300`}
-              >
-                <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4">
-                  <Icon className="h-6 w-6 text-primary" />
-                </div>
-                <h3 className="text-lg font-semibold text-foreground mb-2">{point.title}</h3>
-                <p className="text-muted-foreground">{point.description}</p>
-              </div>
-            );
-          })}
-        </div>
+        {/* Key Points removed per request */}
 
         {/* Comparison Table */}
         <div className="bg-card rounded-xl p-6 md:p-8 border border-border animate-fade-in-up animation-delay-200">
