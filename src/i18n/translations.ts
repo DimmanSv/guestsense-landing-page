@@ -41,24 +41,28 @@ export const translations = {
     },
     // Features
     features: {
-      title: "Everything You Need to Respond with Confidence",
+      title: "What UpRevue does for you",
       subtitle: "UpRevue handles the hard part so you can focus on what matters most—being a great host.",
       items: [
         {
-          title: "Reputation Protection",
-          description: "Calm, structured, dispute‑ready phrasing you can confidently submit to Airbnb for review‑removal requests — especially when dealing with unfair or inaccurate reviews.",
+          title: "Spots unfair reviews instantly",
+          description: "Automatic unfair‑review detection so you know exactly when a guest crossed the line.",
         },
         {
-          title: "Save Hours Weekly",
-          description: "Generate professional responses in seconds instead of spending 20+ minutes crafting the perfect reply.",
+          title: "Produces host‑safe replies engineered for Airbnb",
+          description: "Calm, neutral, and liability‑aware — avoiding apology traps, blame, and risky phrasing that generic AI often introduces.",
         },
         {
-          title: "Safe, Professional Tone",
-          description: "Emotionally neutral, legally safe responses that acknowledge concerns without admitting fault.",
+          title: "Generates Airbnb‑ready dispute text on the spot",
+          description: "Concise, factual removal requests crafted specifically for Airbnb’s review team.",
         },
         {
-          title: "AI-Powered Intelligence",
-          description: "Trained on thousands of successful host responses to understand what works and what doesn't.",
+          title: "Works with zero prompting",
+          description: "Paste the review and you’re done. No instructions, no templates, no tweaking, no “write me a reply that…”. UpRevue already knows what to do.",
+        },
+        {
+          title: "Saves you hours every week",
+          description: "Professional replies in seconds instead of 20–30 minutes per review.",
         },
       ],
     },
@@ -457,24 +461,28 @@ export const translations = {
     },
     // Features
     features: {
-      title: "Όλα Όσα Χρειάζεσαι για Σίγουρες Απαντήσεις",
-      subtitle: "Το UpRevue αναλαμβάνει το δύσκολο κομμάτι ώστε να εστιάσεις σε αυτό που μετράει—να είσαι εξαιρετικός οικοδεσπότης.",
+      title: "Τι κάνει το UpRevue για εσένα",
+      subtitle: "Το UpRevue αναλαμβάνει το δύσκολο κομμάτι ώστε να εστιάσεις σε αυτό που μετράει — να είσαι εξαιρετικός/ή οικοδεσπότης/ισσα.",
       items: [
         {
-          title: "Προστασία Αξιολόγησης",
-          description: "Ήρεμη και δομημένη φρασεολογία, την οποία μπορείς να υποβάλεις με σιγουριά στην Airbnb για αιτήματα αφαίρεσης αξιολογήσεων — ιδιαίτερα όταν αντιμετωπίζεις άδικες ή ανακριβείς κριτικές.",
+          title: "Εντοπίζει άδικες κριτικές στη στιγμή",
+          description: "Αυτόματος εντοπισμός άδικων κριτικών ώστε να ξέρεις ακριβώς πότε ο επισκέπτης ξεπέρασε το όριο.",
         },
         {
-          title: "Εξοικονόμηση Χρόνου",
-          description: "Δημιούργησε επαγγελματικές απαντήσεις σε δευτερόλεπτα αντί να ξοδεύεις 20+ λεπτά.",
+          title: "Παράγει ασφαλείς απαντήσεις για οικοδεσπότες, σχεδιασμένες για Airbnb",
+          description: "Ήρεμες, ουδέτερες και με επίγνωση ευθύνης — αποφεύγουν παγίδες συγγνώμης, απόδοση ευθύνης και επισφαλείς διατυπώσεις που συχνά εισάγουν τα γενικά εργαλεία AI.",
         },
         {
-          title: "Επαγγελματικός Τόνος",
-          description: "Ουδέτερες, ασφαλείς απαντήσεις που αναγνωρίζουν τις ανησυχίες χωρίς να παραδέχονται σφάλμα.",
+          title: "Δημιουργεί επιτόπου κείμενο προσφυγής έτοιμο για Airbnb",
+          description: "Συνοπτικά, πραγματολογικά αιτήματα αφαίρεσης, ειδικά για την ομάδα κριτικών της Airbnb.",
         },
         {
-          title: "Τεχνητή Νοημοσύνη",
-          description: "Εκπαιδευμένη σε χιλιάδες επιτυχημένες απαντήσεις για να κατανοεί τι λειτουργεί.",
+          title: "Λειτουργεί χωρίς καθοδήγηση",
+          description: "Επικόλλησε την κριτική και είσαι έτοιμος/η. Χωρίς οδηγίες, χωρίς πρότυπα, χωρίς tweaking.",
+        },
+        {
+          title: "Σου εξοικονομεί ώρες κάθε εβδομάδα",
+          description: "Επαγγελματικές απαντήσεις σε δευτερόλεπτα αντί για 20–30 λεπτά ανά κριτική.",
         },
       ],
     },
