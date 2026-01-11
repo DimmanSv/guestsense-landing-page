@@ -209,9 +209,9 @@ export const translations = {
             host: "Balanced; acknowledges concerns without blame; protects reputation.",
           },
           {
-            label: "Platform Rules",
-            generic: "Not optimized for hosting platform guidelines.",
-            host: "Aligns with platform policies and review etiquette.",
+            label: "Effort Required",
+            generic: "Needs constant prompting and tweaking; you must guide tone and context every time.",
+            host: "Already knows what hosts need; safe, structured replies with no setup.",
           },
           {
             label: "Reply Length",
@@ -649,9 +649,9 @@ export const translations = {
             host: "Ισορροπημένο· αναγνωρίζει χωρίς να αποδίδει ευθύνη και προστατεύει την αξιολόγηση.",
           },
           {
-            label: "Κανόνες Πλατφόρμας",
-            generic: "Δεν είναι βελτιστοποιημένα για οδηγίες πλατφόρμας φιλοξενίας.",
-            host: "Ευθυγραμμίζεται με πολιτικές πλατφόρμας και εθιμοτυπία κριτικών.",
+            label: "Απαιτούμενη προσπάθεια",
+            generic: "Χρειάζεται συνεχές prompting και ρυθμίσεις· πρέπει να καθοδηγείς τον τόνο και το πλαίσιο κάθε φορά.",
+            host: "Ξέρει ήδη τι χρειάζονται οι hosts· ασφαλείς, δομημένες απαντήσεις χωρίς ρύθμιση.",
           },
           {
             label: "Μήκος Απάντησης",
