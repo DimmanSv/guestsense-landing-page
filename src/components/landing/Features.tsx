@@ -1,7 +1,13 @@
 import { Gavel, Zap, Handshake, Brain } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 
-const icons = [Gavel, Zap, Handshake, Brain];
+// Icon mapping by feature order:
+// 0: Spots unfair reviews instantly -> justice-themed
+// 1: Produces host-safe replies -> zap
+// 2: Generates Airbnb-ready dispute text -> handshake
+// 3: Works with zero prompting -> reuse zap icon
+// 4: Saves you hours every week -> brain (fallback ok)
+const icons = [Gavel, Zap, Handshake, Zap, Brain];
 
 const Features = () => {
   const { t } = useLanguage();
