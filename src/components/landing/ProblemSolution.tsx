@@ -1,81 +1,70 @@
-import { AlertTriangle, CheckCircle } from "lucide-react";
-
 const ProblemSolution = () => {
   return (
-    <section className="py-16 md:py-24">
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8 md:space-y-12">
-        {/* The Problem */}
-        <div className="bg-destructive/5 border border-destructive/20 rounded-2xl p-8 md:p-10 animate-fade-in-up">
-          <div className="flex items-center gap-3 mb-6">
-            <div className="w-10 h-10 rounded-full bg-destructive/10 flex items-center justify-center">
-              <AlertTriangle className="h-5 w-5 text-destructive" />
-            </div>
-            <h2 className="text-2xl md:text-3xl font-bold text-foreground">
+    <>
+      {/* The Problem */}
+      <section className="py-16 md:py-24 bg-muted/30">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12 md:mb-16 animate-fade-in-up">
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
               The Problem
             </h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              Every host knows the feeling
+            </p>
           </div>
-          
-          <p className="text-lg font-medium text-foreground mb-6">
-            Every host knows the feeling:
-          </p>
-          
-          <ul className="space-y-3 mb-8">
-            <li className="flex items-start gap-3 text-muted-foreground">
-              <span className="text-destructive mt-1">•</span>
-              <span>A guest leaves an unfair review</span>
-            </li>
-            <li className="flex items-start gap-3 text-muted-foreground">
-              <span className="text-destructive mt-1">•</span>
-              <span>You spend 20–40 minutes crafting a safe reply</span>
-            </li>
-            <li className="flex items-start gap-3 text-muted-foreground">
-              <span className="text-destructive mt-1">•</span>
-              <span>You worry if your tone sounds defensive or apologetic</span>
-            </li>
-            <li className="flex items-start gap-3 text-muted-foreground">
-              <span className="text-destructive mt-1">•</span>
-              <span>You wonder whether you should dispute it</span>
-            </li>
-          </ul>
-          
-          <div className="border-t border-destructive/20 pt-6">
-            <p className="text-foreground font-medium mb-3">
-              And generic AI tools?
-            </p>
-            <p className="text-muted-foreground mb-4">
-              They often make things worse — apologizing unnecessarily, accepting blame, or using risky language.
-            </p>
-            <p className="text-foreground font-semibold text-lg">
-              You shouldn't have to gamble with your reputation.
-            </p>
+
+          <div className="max-w-3xl mx-auto">
+            <div className="grid sm:grid-cols-2 gap-6 md:gap-8 mb-12">
+              {[
+                "A guest leaves an unfair review",
+                "You spend 20–40 minutes crafting a safe reply",
+                "You worry if your tone sounds defensive or apologetic",
+                "You wonder whether you should dispute it",
+              ].map((item, index) => (
+                <div
+                  key={index}
+                  className={`bg-card rounded-xl p-6 border border-border animate-fade-in-up animation-delay-${(index + 1) * 100}`}
+                >
+                  <p className="text-foreground">{item}</p>
+                </div>
+              ))}
+            </div>
+
+            <div className="text-center animate-fade-in-up animation-delay-500">
+              <p className="text-lg font-medium text-foreground mb-2">
+                And generic AI tools?
+              </p>
+              <p className="text-muted-foreground mb-4">
+                They often make things worse — apologizing unnecessarily, accepting blame, or using risky language.
+              </p>
+              <p className="text-lg font-semibold text-primary">
+                You shouldn't have to gamble with your reputation.
+              </p>
+            </div>
           </div>
         </div>
+      </section>
 
-        {/* The Solution */}
-        <div className="bg-primary/5 border border-primary/20 rounded-2xl p-8 md:p-10 animate-fade-in-up animation-delay-200">
-          <div className="flex items-center gap-3 mb-6">
-            <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center">
-              <CheckCircle className="h-5 w-5 text-primary" />
-            </div>
-            <h2 className="text-2xl md:text-3xl font-bold text-foreground">
+      {/* The Solution */}
+      <section className="py-16 md:py-24">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center animate-fade-in-up">
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">
               The Solution
             </h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto mb-6">
+              UpRevue is the first AI built specifically for Airbnb hosts.
+            </p>
+            <p className="text-muted-foreground mb-6">
+              Not a chatbot. Not a generic assistant.
+            </p>
+            <p className="text-xl md:text-2xl font-semibold text-foreground max-w-2xl mx-auto">
+              A precision tool designed to protect your listing, your tone, and your reputation.
+            </p>
           </div>
-          
-          <p className="text-lg md:text-xl text-foreground font-medium mb-4">
-            UpRevue is the first AI built specifically for Airbnb hosts.
-          </p>
-          
-          <p className="text-muted-foreground mb-6">
-            Not a chatbot. Not a generic assistant.
-          </p>
-          
-          <p className="text-foreground font-semibold text-lg md:text-xl">
-            A precision tool designed to protect your listing, your tone, and your reputation.
-          </p>
         </div>
-      </div>
-    </section>
+      </section>
+    </>
   );
 };
 
