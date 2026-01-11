@@ -49,8 +49,8 @@ const POSITIONS = {
   "city": { x: 25, y: 58 },
   "region": { x: 75, y: 58 },
   "button": { x: 50, y: 78 },
-  "copy-reply": { x: 93, y: 58 },
-  "copy-dispute": { x: 93, y: 88 },
+  "copy-reply": { x: 93, y: 32 },
+  "copy-dispute": { x: 93, y: 68 },
   "idle": { x: 85, y: 5 }
 };
 
