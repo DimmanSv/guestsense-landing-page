@@ -1,7 +1,7 @@
-import { Shield, Clock, MessageSquare, Sparkles } from "lucide-react";
+import { ShieldCheck, Zap, Handshake, Brain } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
 
-const icons = [Shield, Clock, MessageSquare, Sparkles];
+const icons = [ShieldCheck, Zap, Handshake, Brain];
 
 const Features = () => {
   const { t } = useLanguage();
@@ -21,10 +21,10 @@ const Features = () => {
           </p>
         </div>
 
-        {/* First row (up to 3 items) */}
+        {/* First row (3 items) */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
           {firstRow.map((feature, index) => {
-            const Icon = icons[index] ?? Sparkles;
+            const Icon = icons[index] ?? Brain;
             return (
               <div
                 key={`first-${index}`}
@@ -40,26 +40,27 @@ const Features = () => {
           })}
         </div>
 
-        {/* Last row (remaining items, centered) */}
+        {/* Last row (2 items, centered) */}
         {lastRow.length > 0 && (
-          <div className="mt-6 grid md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 justify-center">
-            {lastRow.map((feature, index) => {
-              const globalIndex = index + 3;
-              const Icon = icons[globalIndex] ?? Sparkles;
-              const centerTwo = lastRow.length === 2 && index === 0;
-              return (
-                <div
-                  key={`last-${index}`}
-                  className={`bg-card rounded-xl p-6 border border-border hover:border-primary/30 hover:shadow-lg transition-all duration-300 animate-fade-in-up animation-delay-${(globalIndex + 1) * 100} ${centerTwo ? "lg:col-start-2" : ""}`}
-                >
-                  <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4">
-                    <Icon className="h-6 w-6 text-primary" />
+          <div className="mt-6 md:mt-8 flex justify-center">
+            <div className="grid md:grid-cols-2 gap-6 md:gap-8 w-full max-w-2xl lg:max-w-3xl">
+              {lastRow.map((feature, index) => {
+                const globalIndex = index + 3;
+                const Icon = icons[globalIndex] ?? Brain;
+                return (
+                  <div
+                    key={`last-${index}`}
+                    className={`bg-card rounded-xl p-6 border border-border hover:border-primary/30 hover:shadow-lg transition-all duration-300 animate-fade-in-up animation-delay-${(globalIndex + 1) * 100}`}
+                  >
+                    <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4">
+                      <Icon className="h-6 w-6 text-primary" />
+                    </div>
+                    <h3 className="text-lg font-semibold text-foreground mb-2">{feature.title}</h3>
+                    <p className="text-muted-foreground">{feature.description}</p>
                   </div>
-                  <h3 className="text-lg font-semibold text-foreground mb-2">{feature.title}</h3>
-                  <p className="text-muted-foreground">{feature.description}</p>
-                </div>
-              );
-            })}
+                );
+              })}
+            </div>
           </div>
         )}
       </div>
