@@ -125,7 +125,7 @@ export const translations = {
           location: "Thessaloniki",
         },
         {
-          quote: "I found the suggestions helpful for keeping a professional tone.",
+          quote: "I got an unfair review and it helped me reply properly and file a dispute.",
           author: "Giorgos D.",
           location: "Heraklion",
         },
@@ -565,7 +565,7 @@ export const translations = {
           location: "Θεσσαλονίκη",
         },
         {
-          quote: "Βρήκα τις προτάσεις χρήσιμες για να διατηρήσω επαγγελματικό τόνο.",
+          quote: "Είχα μια άδικη κριτική και με βοήθησε να απαντήσω σωστά και να κάνω ένσταση.",
           author: "Γιώργος Δ.",
           location: "Ηράκλειο",
         },
