@@ -54,7 +54,7 @@ export const translations = {
         },
         {
           title: "Generates Airbnb‑ready dispute text on the spot",
-          description: "Concise, factual removal requests crafted specifically for Airbnb’s review team.",
+          description: "If the review is unfair, it creates an appeal text for Airbnb requesting its possible removal",
         },
         {
           title: "Works with zero prompting",
@@ -474,7 +474,7 @@ export const translations = {
         },
         {
           title: "Δημιουργεί επιτόπου κείμενο προσφυγής έτοιμο για Airbnb",
-          description: "Συνοπτικά, πραγματολογικά αιτήματα αφαίρεσης, ειδικά για την ομάδα κριτικών της Airbnb.",
+          description: "Εάν η κριτική είναι άδικη, δημιουργεί ένα κείμενο προσφυγής για την Airbnb για πιθανή αφαίρεσή της.",
         },
         {
           title: "Λειτουργεί χωρίς καθοδήγηση",
