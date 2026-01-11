@@ -46,11 +46,11 @@ type AnimationStep =
 // Field positions (relative percentages within the mockup) - adjusted for better cursor alignment
 const POSITIONS = {
   "review": { x: 50, y: 28 },
-  "city": { x: 25, y: 58 },
-  "region": { x: 75, y: 58 },
+  "city": { x: 25, y: 60 },
+  "region": { x: 75, y: 60 },
   "button": { x: 50, y: 78 },
-  "copy-reply": { x: 93, y: 32 },
-  "copy-dispute": { x: 93, y: 68 },
+  "copy-reply": { x: 93, y: 68 },
+  "copy-dispute": { x: 93, y: 108 },
   "idle": { x: 85, y: 5 }
 };
 
