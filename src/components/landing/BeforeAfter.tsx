@@ -57,7 +57,7 @@ const BeforeAfter = () => {
         youGet: "You get:",
         items: [
           "You get a ready, safe reply with zero prompting or edits",
-          "You automatically receive a platform-ready dispute text when needed",
+          "If the review is unfair, it creates an appeal text which you can use when you request Airbnb for potential removal of that review",
           "You save time — UpRevue handles the entire review workflow for you",
           "Replies remain neutral, steady, and reputation-safe by design",
           "It’s designed to weave unfair points into the reply in a persuasive, structured, friendly way — and also present them separately as a distinct evidence section",
@@ -86,7 +86,7 @@ const BeforeAfter = () => {
         youGet: "Τι Παίρνεις:",
         items: [
           "Παίρνεις έτοιμη, ασφαλή απάντηση χωρίς προτροπές ή διορθώσεις",
-          "Λαμβάνεις αυτόματα κείμενο ένστασης έτοιμο για την πλατφόρμα όταν χρειάζεται",
+          "Αν η κριτική είναι άδικη, δημιουργείται κείμενο ένστασης που μπορείς να χρησιμοποιήσεις όταν ζητήσεις από το Airbnb την πιθανή αφαίρεση αυτής της κριτικής",
           "Εξοικονομείς χρόνο — το UpRevue αναλαμβάνει όλη τη ροή εργασίας της κριτικής για σένα",
           "Οι απαντήσεις παραμένουν ουδέτερες, σταθερές και ασφαλείς για τη φήμη από σχεδιασμό εξ'ορισμού",
           "Ειναι σχεδιασμένο ειδικά να ενσωματώνει στην απάντηση τα άδικα σημεία με πειστικό, δομημένο και φιλικό τρόπο. Επίσης παρουσιάζει και ξεχωριστά τα άδικα σημεία ως ξεχωριστή ενότητα τεκμηρίων.",
