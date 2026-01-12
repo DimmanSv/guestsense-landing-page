@@ -191,7 +191,7 @@ const BeforeAfter = () => {
             size="lg"
             className="group px-8 py-6 text-lg font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300"
           >
-            <a href={appUrlForLanguage(language)}>
+            <a href={appUrlForLanguage(language)} target="_blank" rel="noopener noreferrer">
               {t.cta}
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </a>
