@@ -1,6 +1,7 @@
 import { useLanguage } from "@/i18n/LanguageContext";
-import { Fragment, useEffect, useRef } from "react";
-import { X, Check } from "lucide-react";
+import { useEffect, useRef } from "react";
+import { X, Check, ArrowRight } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 const BeforeAfter = () => {
   const { language } = useLanguage();
@@ -9,27 +10,34 @@ const BeforeAfter = () => {
 
   useEffect(() => {
     const alignHeights = () => {
-      const left = leftListRef.current?.querySelectorAll<HTMLLIElement>('li[data-bullet="true"]');
-      const right = rightListRef.current?.querySelectorAll<HTMLLIElement>('li[data-bullet="true"]');
-      if (!left || !right) return;
+      const leftItems = leftListRef.current?.querySelectorAll<HTMLLIElement>('li[data-bullet="true"]');
+      const rightItems = rightListRef.current?.querySelectorAll<HTMLLIElement>('li[data-bullet="true"]');
+      if (!leftItems || !rightItems) return;
 
-      // Reset first
-      right.forEach((el) => (el.style.minHeight = ""));
+      // Reset heights first
+      leftItems.forEach((el) => (el.style.minHeight = ""));
+      rightItems.forEach((el) => (el.style.minHeight = ""));
 
-      const count = Math.min(left.length, right.length);
+      const count = Math.min(leftItems.length, rightItems.length);
       for (let i = 0; i < count; i++) {
-        const lh = left[i].getBoundingClientRect().height;
-        right[i].style.minHeight = `${lh}px`;
+        const leftHeight = leftItems[i].getBoundingClientRect().height;
+        const rightHeight = rightItems[i].getBoundingClientRect().height;
+        const maxHeight = Math.max(leftHeight, rightHeight);
+        leftItems[i].style.minHeight = `${maxHeight}px`;
+        rightItems[i].style.minHeight = `${maxHeight}px`;
       }
     };
 
-    alignHeights();
+    // Small delay to ensure rendering is complete
+    const timeoutId = setTimeout(alignHeights, 50);
 
     const ro = new ResizeObserver(() => alignHeights());
     if (leftListRef.current) ro.observe(leftListRef.current);
     if (rightListRef.current) ro.observe(rightListRef.current);
     window.addEventListener('resize', alignHeights);
+
     return () => {
+      clearTimeout(timeoutId);
       ro.disconnect();
       window.removeEventListener('resize', alignHeights);
     };
@@ -48,7 +56,7 @@ const BeforeAfter = () => {
           "You spend time managing AI instead of just handling the review",
           "It may over-apologize or accept blame, even when parts of the review are unfair",
           "Unfair points end up mixed into the reply instead of being leveraged as clear, host‑safe evidence",
-          "It’s inconsistent — tone may be defensive, overly apologetic, or emotionally off",
+          "It's inconsistent — tone may be defensive, overly apologetic, or emotionally off",
           "Replies are often long and diffuse, making them hard to read and understand",
         ],
       },
@@ -61,19 +69,21 @@ const BeforeAfter = () => {
           "If the review is unfair, it creates an appeal text which you can use when you request Airbnb for potential removal of that review",
           "You save time — UpRevue handles the entire review workflow for you",
           "Replies remain neutral, steady, and reputation-safe by design",
-          "It’s designed to weave unfair points into the reply in a persuasive, structured, friendly way — and also present them separately as a distinct evidence section",
+          "It's designed to weave unfair points into the reply in a persuasive, structured, friendly way — and also present them separately as a distinct evidence section",
           "Tone is consistent — always calm and emotionally calibrated for hosts",
-          "Replies are concise, easy to read, and right‑sized — they don’t tire the reader yet still provide all the necessary information",
+          "Replies are concise, easy to read, and right‑sized — they don't tire the reader yet still provide all the necessary information",
         ],
       },
+      cta: "Try it now — it's free",
+      ctaSubtext: "No credit card required",
     },
     el: {
       title: "UpRevue vs Γενικό AI Εργαλείο",
       without: {
         title: "Χωρίς UpRevue",
-          intro: "Επικολλάς την κριτική σε ένα γενικό εργαλείο AI",
-          whatHappens: "Τι συμβαίνει",
-          items: [
+        intro: "Επικολλάς την κριτική σε ένα γενικό εργαλείο AI",
+        whatHappens: "Τι συμβαίνει",
+        items: [
           "Πρέπει να ξαναπροτρέψεις, να διευκρινίσεις και να διορθώσεις για να πάρεις ασφαλή απάντηση",
           "Λαμβάνεις βοήθεια για ένσταση μόνο αν ήδη ξέρεις πώς να τη ζητήσεις",
           "Χάνεις χρόνο διαχειριζόμενος το AI αντί να χειριστείς την κριτική",
@@ -97,6 +107,8 @@ const BeforeAfter = () => {
           "Οι απαντήσεις είναι συνοπτικές, ευανάγνωστες και με σωστό μέγεθος χωρίς να κουράζουν αλλα ταυτόχρονα παρέχουν όλες τις απαραίτητες πληροφορίες",
         ],
       },
+      cta: "Δοκίμασέ το τώρα — είναι δωρεάν",
+      ctaSubtext: "Δεν απαιτείται πιστωτική κάρτα",
     },
   };
 
@@ -128,18 +140,14 @@ const BeforeAfter = () => {
               <p className="text-foreground font-medium">{t.without.whatHappens}</p>
               <ul ref={leftListRef} className="space-y-3">
                 {t.without.items.map((item, index) => (
-                  <Fragment key={index}>
-                    <li
-                      data-bullet="true"
-                      className={`flex items-start gap-3 ${language === 'el' && index === 4 ? 'mt-1 md:mt-2' : ''}`}
-                    >
-                      <X className="w-4 h-4 text-destructive mt-1 flex-shrink-0" />
-                      <span className="text-muted-foreground">{item}</span>
-                    </li>
-                    {index < t.without.items.length - 1 && (
-                      <li aria-hidden className="list-none h-2 md:h-3 p-0 m-0" />
-                    )}
-                  </Fragment>
+                  <li
+                    key={index}
+                    data-bullet="true"
+                    className="flex items-start gap-3"
+                  >
+                    <X className="w-4 h-4 text-destructive mt-1 flex-shrink-0" />
+                    <span className="text-muted-foreground">{item}</span>
+                  </li>
                 ))}
               </ul>
             </div>
@@ -161,19 +169,33 @@ const BeforeAfter = () => {
               <p className="text-foreground font-medium">{t.with.youGet}</p>
               <ul ref={rightListRef} className="space-y-3">
                 {t.with.items.map((item, index) => (
-                  <Fragment key={index}>
-                    <li data-bullet="true" className="flex items-start gap-3">
-                      <Check className="w-4 h-4 text-primary mt-1 flex-shrink-0" />
-                      <span className="text-muted-foreground">{item}</span>
-                    </li>
-                    {index < t.with.items.length - 1 && (
-                      <li aria-hidden className="list-none h-2 md:h-3 p-0 m-0" />
-                    )}
-                  </Fragment>
+                  <li
+                    key={index}
+                    data-bullet="true"
+                    className="flex items-start gap-3"
+                  >
+                    <Check className="w-4 h-4 text-primary mt-1 flex-shrink-0" />
+                    <span className="text-muted-foreground">{item}</span>
+                  </li>
                 ))}
               </ul>
             </div>
           </div>
+        </div>
+
+        {/* CTA Section */}
+        <div className="mt-12 text-center">
+          <Button
+            asChild
+            size="lg"
+            className="group px-8 py-6 text-lg font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300"
+          >
+            <a href="https://app.guestsense.net">
+              {t.cta}
+              <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
+            </a>
+          </Button>
+          <p className="mt-3 text-sm text-muted-foreground">{t.ctaSubtext}</p>
         </div>
       </div>
     </section>
