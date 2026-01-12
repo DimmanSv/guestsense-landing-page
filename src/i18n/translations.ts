@@ -50,7 +50,7 @@ export const translations = {
         },
         {
           title: "Produces host‑safe replies engineered for Airbnb",
-          description: "Calm, neutral, and liability‑aware — avoiding apology traps, blame, and risky phrasing that generic AI often introduces.",
+          description: "Always calm, neutral, and structured replies — avoiding apology traps, blame, and risky phrasing that generic AI often introduces.",
         },
         {
           title: "Generates Airbnb‑ready dispute text on the spot",
@@ -490,7 +490,7 @@ export const translations = {
         },
         {
           title: "Παράγει ασφαλείς απαντήσεις για οικοδεσπότες, σχεδιασμένες για Airbnb",
-          description: "Ήρεμες, ουδέτερες και με επίγνωση ευθύνης — αποφεύγουν παγίδες συγγνώμης, απόδοση ευθύνης και επισφαλείς διατυπώσεις που συχνά εισάγουν τα γενικά εργαλεία AI.",
+          description: "Πάντα ήρεμες, ουδέτερες και δομημένες απαντήσεις — αποφεύγουν παγίδες συγγνώμης, απόδοση ευθύνης και επισφαλείς διατυπώσεις που συχνά εισάγουν τα γενικά εργαλεία AI.",
         },
         {
           title: "Δημιουργεί επιτόπου κείμενο προσφυγής έτοιμο για Airbnb",
