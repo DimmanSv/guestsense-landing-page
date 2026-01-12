@@ -29,7 +29,7 @@ const BeforeAfter = () => {
           "You automatically receive a platform-ready dispute text when needed",
           "You save time — UpRevue handles the entire review workflow for you",
           "Replies stay neutral, steady, and reputation-safe by design",
-          "Unfair points are separated into a clean evidence section you can rely on",
+          "It’s designed to weave unfair points into the reply in a persuasive, structured, friendly way — and also list them separately in a clear evidence section",
           "Tone is consistent, calm, and emotionally calibrated for hosts",
         ],
         conclusion: 'This is what "host-safe" actually means.',
