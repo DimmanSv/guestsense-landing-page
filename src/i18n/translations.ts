@@ -115,12 +115,12 @@ export const translations = {
       subtitle: "See what other hosts are saying about UpRevue.",
       items: [
         {
-          quote: "It helped me respond more calmly to a difficult comment.",
+          quote: "“The reply was very good, spot on, and accurate.",
           author: "Nikos K.",
           location: "Athens",
         },
         {
-          quote: "Simple and quick. It saves me time on every response.",
+          quote: "“It was easy and I liked it. The reply was diplomatic.",
           author: "Maria P.",
           location: "Thessaloniki",
         },
@@ -555,12 +555,12 @@ export const translations = {
       subtitle: "Δες τι λένε άλλοι οικοδεσπότες για το UpRevue.",
       items: [
         {
-          quote: "Με βοήθησε να απαντήσω πιο ήρεμα σε ένα δύσκολο σχόλιο.",
+          quote: "Η απάντηση ήταν πολύ καλή, spot on και ακριβής.",
           author: "Νίκος Κ.",
           location: "Αθήνα",
         },
         {
-          quote: "Απλό και γρήγορο. Μου εξοικονομεί χρόνο σε κάθε απάντηση.",
+          quote: "Ήταν εύκολο και μου άρεσε. Η απάντηση ήταν διπλωματική.",
           author: "Μαρία Π.",
           location: "Θεσσαλονίκη",
         },
