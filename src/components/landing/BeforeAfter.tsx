@@ -1,4 +1,5 @@
 import { useLanguage } from "@/i18n/LanguageContext";
+import { Fragment } from "react";
 import { X, Check } from "lucide-react";
 
 const BeforeAfter = () => {
@@ -41,7 +42,7 @@ const BeforeAfter = () => {
       without: {
         title: "Χωρίς UpRevue",
           intro: "Επικολλάς την κριτική σε ένα γενικό εργαλείο AI",
-          whatHappens: "Τι συμβαίνει@",
+          whatHappens: "Τι συμβαίνει",
           items: [
           "Πρέπει να ξαναπροτρέψεις, να διευκρινίσεις και να διορθώσεις για να πάρεις ασφαλή απάντηση",
           "Λαμβάνεις βοήθεια για ένσταση μόνο αν ήδη ξέρεις πώς να τη ζητήσεις",
@@ -53,8 +54,8 @@ const BeforeAfter = () => {
       },
       with: {
         title: "Με UpRevue",
-        intro: "Επικολλάς την ίδια κριτική.",
-        youGet: "Παίρνεις:",
+        intro: "Επικολλάς την ίδια κριτική στο UpRevue",
+        youGet: "Τι Παίρνεις:",
         items: [
           "Επικολλάς την κριτική και παίρνεις αμέσως δομημένο, «ασφαλές για οικοδεσπότες» αποτέλεσμα",
           "Παίρνεις έτοιμη, ασφαλή απάντηση χωρίς προτροπές ή διορθώσεις",
@@ -97,10 +98,15 @@ const BeforeAfter = () => {
               <p className="text-foreground font-medium">{t.without.whatHappens}</p>
               <ul className="space-y-3">
                 {t.without.items.map((item, index) => (
-                  <li key={index} className="flex items-start gap-3">
-                    <X className="w-4 h-4 text-destructive mt-1 flex-shrink-0" />
-                    <span className="text-muted-foreground">{item}</span>
-                  </li>
+                  <Fragment key={index}>
+                    <li className="flex items-start gap-3">
+                      <X className="w-4 h-4 text-destructive mt-1 flex-shrink-0" />
+                      <span className="text-muted-foreground">{item}</span>
+                    </li>
+                    {index < t.without.items.length - 1 && (
+                      <li aria-hidden className="list-none h-3 md:h-4 p-0 m-0" />
+                    )}
+                  </Fragment>
                 ))}
               </ul>
             </div>
