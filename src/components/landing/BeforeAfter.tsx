@@ -68,7 +68,7 @@ const BeforeAfter = () => {
       },
     },
     el: {
-      title: "UpRevue vs Γενικό AI εργαλείο",
+      title: "UpRevue vs Γενικό AI Εργαλείο",
       without: {
         title: "Χωρίς UpRevue",
           intro: "Επικολλάς την κριτική σε ένα γενικό εργαλείο AI",
