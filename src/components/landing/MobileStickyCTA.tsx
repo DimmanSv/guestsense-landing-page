@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
-import { appUrl } from "@/lib/utils";
+import { appUrlForLanguage } from "@/lib/utils";
 import { useLanguage } from "@/i18n/LanguageContext";
 
 const MobileStickyCTA = () => {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -37,7 +37,7 @@ const MobileStickyCTA = () => {
   }, []);
 
   const handleClick = () => {
-    window.location.href = appUrl();
+    window.location.href = appUrlForLanguage(language);
   };
 
   return (

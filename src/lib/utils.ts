@@ -1,5 +1,6 @@
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
+import type { Language } from "@/i18n/translations";
 
 export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
@@ -11,4 +12,12 @@ export function appUrl(): string {
   if (!envUrl) return "http://localhost:8081/";
   const hasProtocol = /^https?:\/\//i.test(envUrl);
   return hasProtocol ? envUrl : `https://${envUrl.replace(/^\/+/, "")}`;
+}
+
+// Returns the app URL based on selected language per product specification
+// If language is Greek ("el"), go to /gr, otherwise go to /el
+export function appUrlForLanguage(language: Language): string {
+  return language === "el"
+    ? "https://app.uprevue.com/gr"
+    : "https://app.uprevue.com/el";
 }

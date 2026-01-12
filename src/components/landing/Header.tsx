@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
-import { appUrl } from "@/lib/utils";
+import { appUrlForLanguage } from "@/lib/utils";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -62,7 +62,7 @@ const Header = () => {
               </button>
             </div>
             <Button asChild>
-              <a href={appUrl()} target="_blank" rel="noopener noreferrer">{t.nav.getStarted}</a>
+              <a href={appUrlForLanguage(language)} target="_blank" rel="noopener noreferrer">{t.nav.getStarted}</a>
             </Button>
           </div>
 

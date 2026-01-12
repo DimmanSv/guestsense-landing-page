@@ -2,6 +2,7 @@ import { useLanguage } from "@/i18n/LanguageContext";
 import { useEffect, useRef } from "react";
 import { X, Check, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { appUrlForLanguage } from "@/lib/utils";
 
 const BeforeAfter = () => {
   const { language } = useLanguage();
@@ -190,7 +191,7 @@ const BeforeAfter = () => {
             size="lg"
             className="group px-8 py-6 text-lg font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300"
           >
-            <a href="https://app.guestsense.net">
+            <a href={appUrlForLanguage(language)}>
               {t.cta}
               <ArrowRight className="ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" />
             </a>

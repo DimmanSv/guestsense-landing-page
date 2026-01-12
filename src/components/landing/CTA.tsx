@@ -1,10 +1,10 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
-import { appUrl } from "@/lib/utils";
+import { appUrlForLanguage } from "@/lib/utils";
 
 const CTA = () => {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
 
   return (
     <section className="py-16 md:py-24">
@@ -22,7 +22,7 @@ const CTA = () => {
             asChild
             className="group bg-white text-primary hover:bg-white/90"
           >
-            <a href={appUrl()} target="_blank" rel="noopener noreferrer">
+            <a href={appUrlForLanguage(language)} target="_blank" rel="noopener noreferrer">
               {t.cta.button}
               <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
             </a>

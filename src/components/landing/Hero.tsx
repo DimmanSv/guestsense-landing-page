@@ -2,11 +2,11 @@ import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { ArrowRight } from "lucide-react";
 import { useLanguage } from "@/i18n/LanguageContext";
-import { appUrl } from "@/lib/utils";
+import { appUrlForLanguage } from "@/lib/utils";
 import HeroStaticMockup from "./HeroStaticMockup";
 
 const Hero = () => {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
 
   return (
     <section id="hero" className="pt-28 pb-20 sm:pt-32 sm:pb-24">
@@ -31,7 +31,7 @@ const Hero = () => {
             )}
             <div className="flex flex-col sm:flex-row gap-4">
               <Button size="lg" asChild className="group shadow-lg shadow-primary/20">
-                <a href={appUrl()} target="_blank" rel="noopener noreferrer">
+                <a href={appUrlForLanguage(language)} target="_blank" rel="noopener noreferrer">
                   {t.hero.cta}
                   <ArrowRight className="ml-2 h-4 w-4 group-hover:translate-x-1 transition-transform" />
                 </a>
