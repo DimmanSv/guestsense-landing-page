@@ -1,9 +1,39 @@
 import { useLanguage } from "@/i18n/LanguageContext";
-import { Fragment } from "react";
+import { Fragment, useEffect, useRef } from "react";
 import { X, Check } from "lucide-react";
 
 const BeforeAfter = () => {
   const { language } = useLanguage();
+  const leftListRef = useRef<HTMLUListElement | null>(null);
+  const rightListRef = useRef<HTMLUListElement | null>(null);
+
+  useEffect(() => {
+    const alignHeights = () => {
+      const left = leftListRef.current?.querySelectorAll<HTMLLIElement>('li[data-bullet="true"]');
+      const right = rightListRef.current?.querySelectorAll<HTMLLIElement>('li[data-bullet="true"]');
+      if (!left || !right) return;
+
+      // Reset first
+      right.forEach((el) => (el.style.minHeight = ""));
+
+      const count = Math.min(left.length, right.length);
+      for (let i = 0; i < count; i++) {
+        const lh = left[i].getBoundingClientRect().height;
+        right[i].style.minHeight = `${lh}px`;
+      }
+    };
+
+    alignHeights();
+
+    const ro = new ResizeObserver(() => alignHeights());
+    if (leftListRef.current) ro.observe(leftListRef.current);
+    if (rightListRef.current) ro.observe(rightListRef.current);
+    window.addEventListener('resize', alignHeights);
+    return () => {
+      ro.disconnect();
+      window.removeEventListener('resize', alignHeights);
+    };
+  }, [language]);
 
   const content = {
     en: {
@@ -93,10 +123,13 @@ const BeforeAfter = () => {
             <div className="space-y-4">
               <p className="text-muted-foreground">{t.without.intro}</p>
               <p className="text-foreground font-medium">{t.without.whatHappens}</p>
-              <ul className="space-y-3">
+              <ul ref={leftListRef} className="space-y-3">
                 {t.without.items.map((item, index) => (
                   <Fragment key={index}>
-                    <li className="flex items-start gap-3">
+                    <li
+                      data-bullet="true"
+                      className={`flex items-start gap-3 ${language === 'el' && index === 4 ? 'mt-1 md:mt-2' : ''}`}
+                    >
                       <X className="w-4 h-4 text-destructive mt-1 flex-shrink-0" />
                       <span className="text-muted-foreground">{item}</span>
                     </li>
@@ -123,10 +156,10 @@ const BeforeAfter = () => {
             <div className="space-y-4">
               <p className="text-muted-foreground">{t.with.intro}</p>
               <p className="text-foreground font-medium">{t.with.youGet}</p>
-              <ul className="space-y-3">
+              <ul ref={rightListRef} className="space-y-3">
                 {t.with.items.map((item, index) => (
                   <Fragment key={index}>
-                    <li className="flex items-start gap-3">
+                    <li data-bullet="true" className="flex items-start gap-3">
                       <Check className="w-4 h-4 text-primary mt-1 flex-shrink-0" />
                       <span className="text-muted-foreground">{item}</span>
                     </li>
