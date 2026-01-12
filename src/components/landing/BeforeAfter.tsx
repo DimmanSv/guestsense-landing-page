@@ -9,8 +9,9 @@ const BeforeAfter = () => {
       title: "What you actually get",
       without: {
         title: "Without UpRevue",
+        intro: "You paste the review into a generic AI tool",
+        whatHappens: "What happens:",
         items: [
-          "You paste the review into a generic AI tool",
           "You have to reprompt, clarify, and tweak to get a safe reply",
           "You only get dispute help if you already know how to ask for it",
           "You spend time managing AI instead of just handling the review",
@@ -39,8 +40,9 @@ const BeforeAfter = () => {
       title: "Τι πραγματικά παίρνεις",
       without: {
         title: "Χωρίς UpRevue",
-        items: [
-          "Επικολλάς την κριτική σε ένα γενικό εργαλείο AI",
+          intro: "Επικολλάς την κριτική σε ένα γενικό εργαλείο AI",
+          whatHappens: "Τι συμβαίνει@",
+          items: [
           "Πρέπει να ξαναπροτρέψεις, να διευκρινίσεις και να διορθώσεις για να πάρεις ασφαλή απάντηση",
           "Λαμβάνεις βοήθεια για ένσταση μόνο αν ήδη ξέρεις πώς να τη ζητήσεις",
           "Χάνεις χρόνο διαχειριζόμενος το AI αντί να χειριστείς την κριτική",
@@ -90,14 +92,18 @@ const BeforeAfter = () => {
                 {t.without.title}
               </h3>
             </div>
-            <ul className="space-y-3">
-              {t.without.items.map((item, index) => (
-                <li key={index} className="flex items-start gap-3">
-                  <X className="w-4 h-4 text-destructive mt-1 flex-shrink-0" />
-                  <span className="text-muted-foreground">{item}</span>
-                </li>
-              ))}
-            </ul>
+            <div className="space-y-4">
+              <p className="text-muted-foreground">{t.without.intro}</p>
+              <p className="text-foreground font-medium">{t.without.whatHappens}</p>
+              <ul className="space-y-3">
+                {t.without.items.map((item, index) => (
+                  <li key={index} className="flex items-start gap-3">
+                    <X className="w-4 h-4 text-destructive mt-1 flex-shrink-0" />
+                    <span className="text-muted-foreground">{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
           </div>
 
           {/* With UpRevue Card */}
