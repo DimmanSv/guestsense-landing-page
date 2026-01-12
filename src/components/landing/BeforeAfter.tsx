@@ -37,7 +37,7 @@ const BeforeAfter = () => {
 
   const content = {
     en: {
-      title: "What you actually get",
+      title: "UpRevue vs Generic AI Tool",
       without: {
         title: "Without UpRevue",
         intro: "You paste the review into a generic AI tool",
@@ -68,7 +68,7 @@ const BeforeAfter = () => {
       },
     },
     el: {
-      title: "Τι πραγματικά παίρνεις",
+      title: "UpRevue vs Γενικό AI εργαλείο",
       without: {
         title: "Χωρίς UpRevue",
           intro: "Επικολλάς την κριτική σε ένα γενικό εργαλείο AI",
