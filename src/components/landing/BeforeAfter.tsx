@@ -49,6 +49,7 @@ const BeforeAfter = () => {
           "It may over-apologize or accept blame, even when parts of the review are unfair",
           "Unfair points end up mixed into the reply instead of being leveraged as clear, host‑safe evidence",
           "It’s inconsistent — tone may be defensive, overly apologetic, or emotionally off",
+          "Replies are often long and diffuse, making them hard to read and understand",
         ],
       },
       with: {
@@ -62,6 +63,7 @@ const BeforeAfter = () => {
           "Replies remain neutral, steady, and reputation-safe by design",
           "It’s designed to weave unfair points into the reply in a persuasive, structured, friendly way — and also present them separately as a distinct evidence section",
           "Tone is consistent — always calm and emotionally calibrated for hosts",
+          "Replies are concise, easy to read, and right‑sized — they don’t tire the reader yet still provide all the necessary information",
         ],
       },
     },
@@ -78,6 +80,7 @@ const BeforeAfter = () => {
           "Μπορεί να υπεραπολογηθεί ή να αποδεχθεί ευθύνη, ακόμη κι όταν μέρη της κριτικής είναι άδικα",
           "Τα σημεία αδικίας της κριτικής αναμειγνύονται στην απάντηση χωρίς να αξιοποιούνται στο μέγιστο για την ασφάλεια του οικοδεσπότη",
           "Είναι ασυνεπές — ο τόνος μπορεί να είναι αμυντικός, υπερβολικά απολογητικός ή συναισθηματικά άστοχος",
+          "Οι απαντήσεις είναι συχνά μακροσκελείς και διάχυτες, καθιστώντας δύσκολη την ανάγνωση και την κατανόηση",
         ],
       },
       with: {
@@ -91,6 +94,7 @@ const BeforeAfter = () => {
           "Οι απαντήσεις παραμένουν ουδέτερες, σταθερές και ασφαλείς για τη φήμη από σχεδιασμό εξ'ορισμού",
           "Ειναι σχεδιασμένο ειδικά να ενσωματώνει στην απάντηση τα άδικα σημεία με πειστικό, δομημένο και φιλικό τρόπο. Επίσης παρουσιάζει και ξεχωριστά τα άδικα σημεία ως ξεχωριστή ενότητα τεκμηρίων.",
           "Ο τόνος είναι συνεπής- πάντα ήρεμος και συναισθηματικά προσαρμοσμένος για οικοδεσπότες",
+          "Οι απαντήσεις είναι συνοπτικές, ευανάγνωστες και με σωστό μέγεθος χωρίς να κουράζουν αλλα ταυτόχρονα παρέχουν όλες τις απαραίτητες πληροφορίες",
         ],
       },
     },
