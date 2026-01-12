@@ -46,7 +46,7 @@ export const translations = {
       items: [
         {
           title: "Spots unfair reviews instantly",
-          description: "Automatic unfair‑review detection so you know exactly when a guest crossed the line.",
+          description: "It is specifically designed to identify the unfair parts of a review and incorporate them into the reply in a persuasive, structured, and friendly way.",
         },
         {
           title: "Produces host‑safe replies engineered for Airbnb",
@@ -486,7 +486,7 @@ export const translations = {
       items: [
         {
           title: "Εντοπίζει άδικες κριτικές στη στιγμή",
-          description: "Αυτόματος εντοπισμός άδικων κριτικών ώστε να ξέρεις ακριβώς πότε ο επισκέπτης ξεπέρασε το όριο.",
+          description: "Ειναι σχεδιασμένο ειδικά να εντοπίζει τα άδικα σημεία της κριτικής και να τα ενσωματώνει στην απάντηση με πειστικό, δομημένο και φιλικό τρόπο.",
         },
         {
           title: "Παράγει ασφαλείς απαντήσεις για οικοδεσπότες, σχεδιασμένες για Airbnb",
