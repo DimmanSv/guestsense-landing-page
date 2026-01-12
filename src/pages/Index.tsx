@@ -5,7 +5,6 @@ import Features from "@/components/landing/Features";
 import BeforeAfter from "@/components/landing/BeforeAfter";
 import HowItWorks from "@/components/landing/HowItWorks";
 import Testimonials from "@/components/landing/Testimonials";
-import WhyHostTrained from "@/components/landing/WhyHostTrained";
 import FAQ from "@/components/landing/FAQ";
 import CTA from "@/components/landing/CTA";
 import Footer from "@/components/landing/Footer";
@@ -21,7 +20,6 @@ const Index = () => {
         <Features />
         <BeforeAfter />
         <HowItWorks />
-        <WhyHostTrained />
         <Testimonials />
         <FAQ />
         <CTA />
