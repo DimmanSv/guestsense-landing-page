@@ -34,7 +34,6 @@ const BeforeAfter = () => {
           "It’s designed to weave unfair points into the reply in a persuasive, structured, friendly way — and also list them separately in a clear evidence section",
           "Tone is consistent, calm, and emotionally calibrated for hosts",
         ],
-        conclusion: 'This is what "host-safe" actually means.',
       },
     },
     el: {
@@ -57,7 +56,6 @@ const BeforeAfter = () => {
         intro: "Επικολλάς την ίδια κριτική στο UpRevue",
         youGet: "Τι Παίρνεις:",
         items: [
-          "Επικολλάς την κριτική και παίρνεις αμέσως δομημένο, «ασφαλές για οικοδεσπότες» αποτέλεσμα",
           "Παίρνεις έτοιμη, ασφαλή απάντηση χωρίς προτροπές ή διορθώσεις",
           "Λαμβάνεις αυτόματα κείμενο ένστασης έτοιμο για την πλατφόρμα όταν χρειάζεται",
           "Εξοικονομείς χρόνο — το UpRevue αναλαμβάνει όλη τη ροή εργασίας της κριτικής για σένα",
@@ -65,7 +63,6 @@ const BeforeAfter = () => {
           "Ειναι σχεδιασμένο ειδικά να ενσωματώνει στην απάντηση τα άδικα σημεία με πειστικό, δομημένο και φιλικό τρόπο. Επίσης παρουσιάζει και ξεχωριστά τα άδικα σημεία ως ξεχωριστή ενότητα τεκμηρίων.",
           "Ο τόνος είναι συνεπής- πάντα ήρεμος και συναισθηματικά προσαρμοσμένος για οικοδεσπότες",
         ],
-        conclusion: 'Αυτό σημαίνει πραγματικά "ασφαλές για οικοδεσπότες".',
       },
     },
   };
@@ -104,7 +101,7 @@ const BeforeAfter = () => {
                       <span className="text-muted-foreground">{item}</span>
                     </li>
                     {index < t.without.items.length - 1 && (
-                      <li aria-hidden className="list-none h-3 md:h-4 p-0 m-0" />
+                      <li aria-hidden className="list-none h-2 md:h-3 p-0 m-0" />
                     )}
                   </Fragment>
                 ))}
@@ -128,15 +125,17 @@ const BeforeAfter = () => {
               <p className="text-foreground font-medium">{t.with.youGet}</p>
               <ul className="space-y-3">
                 {t.with.items.map((item, index) => (
-                  <li key={index} className="flex items-start gap-3">
-                    <Check className="w-4 h-4 text-primary mt-1 flex-shrink-0" />
-                    <span className="text-muted-foreground">{item}</span>
-                  </li>
+                  <Fragment key={index}>
+                    <li className="flex items-start gap-3">
+                      <Check className="w-4 h-4 text-primary mt-1 flex-shrink-0" />
+                      <span className="text-muted-foreground">{item}</span>
+                    </li>
+                    {index < t.with.items.length - 1 && (
+                      <li aria-hidden className="list-none h-2 md:h-3 p-0 m-0" />
+                    )}
+                  </Fragment>
                 ))}
               </ul>
-              <p className="text-foreground font-medium pt-2 border-t border-border mt-4">
-                {t.with.conclusion}
-              </p>
             </div>
           </div>
         </div>
