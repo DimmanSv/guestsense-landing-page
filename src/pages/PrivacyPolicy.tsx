@@ -1,8 +1,9 @@
 import { Link } from "react-router-dom";
 import { useLanguage } from "@/i18n/LanguageContext";
+import { landingPathForLanguage } from "@/lib/utils";
 
 const PrivacyPolicy = () => {
-  const { t } = useLanguage();
+  const { language, t } = useLanguage();
 
   // Helper to determine paragraph type and render accordingly
   const renderParagraph = (text: string, index: number) => {
@@ -62,7 +63,7 @@ const PrivacyPolicy = () => {
     <div className="min-h-screen bg-background text-foreground">
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="mb-6">
-          <Link to="/" className="text-sm text-muted-foreground hover:text-foreground">
+          <Link to={landingPathForLanguage(language)} className="text-sm text-muted-foreground hover:text-foreground">
             {t.privacyPage.back}
           </Link>
         </div>

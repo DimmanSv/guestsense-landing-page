@@ -1,7 +1,7 @@
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { useEffect } from "react";
+import { useEffect, type ReactNode } from "react";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import Index from "./pages/Index";
@@ -18,11 +18,24 @@ const queryClient = new QueryClient();
 // Route wrapper to set language based on explicit route
 const LanguageRoute = ({ lang }: { lang: "en" | "el" }) => {
   const { setLanguage } = useLanguage();
-  // Set the language when this route mounts
   useEffect(() => {
     setLanguage(lang);
   }, [lang, setLanguage]);
   return <Index />;
+};
+
+const LegalLanguageRoute = ({
+  lang,
+  children,
+}: {
+  lang: "en" | "el";
+  children: ReactNode;
+}) => {
+  const { setLanguage } = useLanguage();
+  useEffect(() => {
+    setLanguage(lang);
+  }, [lang, setLanguage]);
+  return children;
 };
 
 const App = () => (
@@ -41,8 +54,12 @@ const App = () => (
             <Route path="/gr" element={<LanguageRoute lang="el" />} />
             <Route path="/en" element={<LanguageRoute lang="en" />} />
             <Route path="/el" element={<Navigate to="/en" replace />} />
-            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-            <Route path="/terms-of-service" element={<TermsOfService />} />
+            <Route path="/privacy-policy/gr" element={<LegalLanguageRoute lang="el"><PrivacyPolicy /></LegalLanguageRoute>} />
+            <Route path="/privacy-policy/en" element={<LegalLanguageRoute lang="en"><PrivacyPolicy /></LegalLanguageRoute>} />
+            <Route path="/privacy-policy" element={<Navigate to="/privacy-policy/gr" replace />} />
+            <Route path="/terms-of-service/gr" element={<LegalLanguageRoute lang="el"><TermsOfService /></LegalLanguageRoute>} />
+            <Route path="/terms-of-service/en" element={<LegalLanguageRoute lang="en"><TermsOfService /></LegalLanguageRoute>} />
+            <Route path="/terms-of-service" element={<Navigate to="/terms-of-service/gr" replace />} />
             <Route path="/cookies-policy" element={<CookiesPolicy />} />
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
