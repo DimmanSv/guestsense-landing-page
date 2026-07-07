@@ -11,12 +11,22 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://uprevue.com/privacy-policy</loc>
+    <loc>https://uprevue.com/privacy-policy/gr</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://uprevue.com/terms-of-service</loc>
+    <loc>https://uprevue.com/privacy-policy/en</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://uprevue.com/terms-of-service/gr</loc>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://uprevue.com/terms-of-service/en</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

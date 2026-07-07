@@ -3,10 +3,8 @@ import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { useLanguage } from "@/i18n/LanguageContext";
-import { appUrlForLanguage } from "@/lib/utils";
+import { appUrlForLanguage, landingPathForLanguage } from "@/lib/utils";
 import type { Language } from "@/i18n/translations";
-
-const landingPathForLanguage = (lang: Language) => (lang === "el" ? "/gr" : "/en");
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);

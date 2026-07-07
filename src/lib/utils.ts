@@ -14,6 +14,24 @@ export function appUrl(): string {
   return hasProtocol ? envUrl : `https://${envUrl.replace(/^\/+/, "")}`;
 }
 
+export type LocaleSlug = "gr" | "en";
+
+export function localeSlugForLanguage(language: Language): LocaleSlug {
+  return language === "el" ? "gr" : "en";
+}
+
+export function landingPathForLanguage(language: Language): string {
+  return `/${localeSlugForLanguage(language)}`;
+}
+
+export function privacyPolicyPath(language: Language): string {
+  return `/privacy-policy/${localeSlugForLanguage(language)}`;
+}
+
+export function termsOfServicePath(language: Language): string {
+  return `/terms-of-service/${localeSlugForLanguage(language)}`;
+}
+
 // Returns the app URL based on selected language per product specification
 // If language is Greek ("el"), go to /gr, otherwise go to /el
 export function appUrlForLanguage(language: Language): string {

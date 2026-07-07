@@ -1,9 +1,10 @@
 import { useLanguage } from "@/i18n/LanguageContext";
 import { Badge } from "@/components/ui/badge";
 import { Link } from "react-router-dom";
+import { privacyPolicyPath, termsOfServicePath } from "@/lib/utils";
 
 const Footer = () => {
-  const { t } = useLanguage();
+  const { language, t } = useLanguage();
 
   return (
     <footer className="bg-foreground text-background py-12">
@@ -55,7 +56,7 @@ const Footer = () => {
             <ul className="space-y-2">
               <li>
                 <Link
-                  to="/privacy-policy"
+                  to={privacyPolicyPath(language)}
                   className="text-background/70 hover:text-background transition-colors"
                 >
                   {t.footer.privacy}
@@ -63,7 +64,7 @@ const Footer = () => {
               </li>
               <li>
                 <Link
-                  to="/terms-of-service"
+                  to={termsOfServicePath(language)}
                   className="text-background/70 hover:text-background transition-colors"
                 >
                   {t.footer.terms}
