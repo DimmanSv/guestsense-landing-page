@@ -1,12 +1,22 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
+import { useLocation, useNavigate } from "react-router-dom";
 import { useLanguage } from "@/i18n/LanguageContext";
 import { appUrlForLanguage } from "@/lib/utils";
+import type { Language } from "@/i18n/translations";
+
+const landingPathForLanguage = (lang: Language) => (lang === "el" ? "/gr" : "/en");
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const { language, setLanguage, t } = useLanguage();
+  const { language, t } = useLanguage();
+  const navigate = useNavigate();
+  const location = useLocation();
+
+  const switchLanguage = (lang: Language) => {
+    navigate(`${landingPathForLanguage(lang)}${location.hash}`);
+  };
 
   const navLinks = [
     { label: t.nav.features, href: "#features" },
@@ -19,7 +29,7 @@ const Header = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo using PNG mask to inherit color */}
-          <a href="/" aria-label="UpRevue home" className="flex items-center space-x-2">
+          <a href={landingPathForLanguage(language)} aria-label="UpRevue home" className="flex items-center space-x-2">
             <span aria-hidden className="brand-logo h-10 w-10 text-primary" />
             <span className="text-xl font-bold text-primary">UpRevue</span>
           </a>
@@ -41,7 +51,7 @@ const Header = () => {
           <div className="hidden md:flex items-center space-x-4">
             <div className="flex items-center border border-border rounded-md overflow-hidden divide-x divide-border shadow-sm">
               <button
-                onClick={() => setLanguage("el")}
+                onClick={() => switchLanguage("el")}
                 className={`px-3 py-2 text-sm font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-primary ${
                   language === "el"
                     ? "bg-primary text-primary-foreground"
@@ -51,7 +61,7 @@ const Header = () => {
                 ΕΛ
               </button>
               <button
-                onClick={() => setLanguage("en")}
+                onClick={() => switchLanguage("en")}
                 className={`px-3 py-2 text-sm font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-primary ${
                   language === "en"
                     ? "bg-primary text-primary-foreground"
@@ -70,7 +80,7 @@ const Header = () => {
           <div className="md:hidden flex items-center gap-2">
             <div className="flex items-center border border-border rounded-md overflow-hidden divide-x divide-border">
               <button
-                onClick={() => setLanguage("el")}
+                onClick={() => switchLanguage("el")}
                 className={`px-3 py-2 text-sm font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-primary ${
                   language === "el"
                     ? "bg-primary text-primary-foreground"
@@ -80,7 +90,7 @@ const Header = () => {
                 ΕΛ
               </button>
               <button
-                onClick={() => setLanguage("en")}
+                onClick={() => switchLanguage("en")}
                 className={`px-3 py-2 text-sm font-semibold transition-colors focus:outline-none focus:ring-2 focus:ring-primary ${
                   language === "en"
                     ? "bg-primary text-primary-foreground"

@@ -39,7 +39,8 @@ const App = () => (
             <Route path="/" element={<Navigate to="/gr" replace />} />
             {/* Explicit language routes */}
             <Route path="/gr" element={<LanguageRoute lang="el" />} />
-            <Route path="/el" element={<LanguageRoute lang="en" />} />
+            <Route path="/en" element={<LanguageRoute lang="en" />} />
+            <Route path="/el" element={<Navigate to="/en" replace />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
             <Route path="/terms-of-service" element={<TermsOfService />} />
             <Route path="/cookies-policy" element={<CookiesPolicy />} />
